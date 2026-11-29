@@ -1330,7 +1330,7 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
+          "actual_result": 1.0,
           "status": "PENDING",
           "edge_percent": 58.41
         },

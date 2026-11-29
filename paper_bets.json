@@ -2004,6 +2004,94 @@
       "payout_multiplier": 1.5,
       "slip_number": 23,
       "discord_message_id": "1575919630445322404"
+    },
+    {
+      "id": "3a4d8588",
+      "date_placed": "2026-11-29 01:45:13 PM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 21:44:52. Avg win rate: 57.92%. Threshold: 57.8%.",
+      "legs": [
+        {
+          "leg_id": "5c6c40",
+          "player_name": "Aaron Gordon",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Toronto Raptors",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.16
+        },
+        {
+          "leg_id": "98aa76",
+          "player_name": "Herbert Jones",
+          "sport": "NBA",
+          "game": "New Orleans Pelicans @ Portland Trail Blazers",
+          "stat_type": "Rebounds",
+          "line": 3.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.83
+        },
+        {
+          "leg_id": "7caa93",
+          "player_name": "Jordan Goodwin",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.83
+        },
+        {
+          "leg_id": "bdba6b",
+          "player_name": "Desmond Bane",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Detroit Pistons",
+          "stat_type": "Points",
+          "line": 18.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.96
+        },
+        {
+          "leg_id": "b670a9",
+          "player_name": "Paul Reed",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Detroit Pistons",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.9
+        },
+        {
+          "leg_id": "cf3d7d",
+          "player_name": "Trey Lyles",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Sacramento Kings",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 24,
+      "discord_message_id": "1576715702319063100"
     }
   ],
   "version": "1.0"
