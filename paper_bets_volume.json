@@ -1313,6 +1313,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 15,
       "discord_message_id": "1576289647158362296"
+    },
+    {
+      "id": "39812d8a",
+      "date_placed": "2026-11-29 09:03:08 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-11-29. Avg win rate: 57.77%.",
+      "legs": [
+        {
+          "leg_id": "ecb3f9",
+          "player_name": "Taylor Hendricks",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ Memphis Grizzlies",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "0db94d",
+          "player_name": "Jordan Goodwin",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "a27adb",
+          "player_name": "Devin Booker",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Utah Jazz",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "01859d",
+          "player_name": "De'Andre Hunter",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Sacramento Kings",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "3f3479",
+          "player_name": "Bones Hyland",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Sacramento Kings",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "f54d38",
+          "player_name": "Aaron Gordon",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Toronto Raptors",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 16,
+      "discord_message_id": "1576644729725124628"
     }
   ],
   "version": "1.0"
