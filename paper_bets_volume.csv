@@ -83,9 +83,9 @@ d5ea16f9,2026-11-27 12:42:40 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 d5ea16f9,2026-11-27 12:42:40 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Yaxel Lendeborg,Rebounds,7.0,UNDER,7.0,PUSH,56.51,Golden State Warriors @ Portland Trail Blazers
 d5ea16f9,2026-11-27 12:42:40 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,VJ Edgecombe,Assists,4.0,UNDER,7.0,MISS,55.82,Philadelphia 76ers @ Indiana Pacers
 d5ea16f9,2026-11-27 12:42:40 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Jake LaRavia,Pts+Rebs,10.0,UNDER,13.0,MISS,55.48,Los Angeles Lakers @ San Antonio Spurs
-9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Jalen Smith,Rebounds,8.0,UNDER,,PENDING,62.92,Indiana Pacers @ Chicago Bulls
-9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Desmond Bane,Rebounds,4.0,UNDER,,PENDING,60.05,Orlando Magic @ Washington Wizards
-9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Anthony Black,Assists,4.0,OVER,,PENDING,56.84,Orlando Magic @ Washington Wizards
-9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Danny Wolf,Rebounds,4.0,OVER,,PENDING,55.77,Brooklyn Nets @ Charlotte Hornets
-9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Kenrich Williams,Rebounds,5.0,OVER,,PENDING,55.44,Oklahoma City Thunder @ Milwaukee Bucks
-9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Tyler Herro,Assists,4.0,OVER,,PENDING,55.34,Oklahoma City Thunder @ Milwaukee Bucks
+9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Jalen Smith,Rebounds,8.0,UNDER,12.0,MISS,62.92,Indiana Pacers @ Chicago Bulls
+9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Desmond Bane,Rebounds,4.0,UNDER,3.0,HIT,60.05,Orlando Magic @ Washington Wizards
+9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Anthony Black,Assists,4.0,OVER,DNP,PUSH,56.84,Orlando Magic @ Washington Wizards
+9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Danny Wolf,Rebounds,4.0,OVER,2.0,MISS,55.77,Brooklyn Nets @ Charlotte Hornets
+9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Kenrich Williams,Rebounds,5.0,OVER,4.0,MISS,55.44,Oklahoma City Thunder @ Milwaukee Bucks
+9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Tyler Herro,Assists,4.0,OVER,DNP,PUSH,55.34,Oklahoma City Thunder @ Milwaukee Bucks
