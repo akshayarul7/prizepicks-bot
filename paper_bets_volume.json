@@ -1489,6 +1489,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 17,
       "discord_message_id": "1577007261233053909"
+    },
+    {
+      "id": "711de528",
+      "date_placed": "2026-11-30 12:16:10 PM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #2 for 2026-11-30. Avg win rate: 58.77%.",
+      "legs": [
+        {
+          "leg_id": "e4107e",
+          "player_name": "Tyler Herro",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Milwaukee Bucks",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 67.62
+        },
+        {
+          "leg_id": "a2db45",
+          "player_name": "Ryan Rollins",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Milwaukee Bucks",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.11
+        },
+        {
+          "leg_id": "1c3193",
+          "player_name": "Devin Vassell",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Milwaukee Bucks",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "7c3458",
+          "player_name": "Trey Murphy III",
+          "sport": "NBA",
+          "game": "New Orleans Pelicans @ Sacramento Kings",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.39
+        },
+        {
+          "leg_id": "bd6757",
+          "player_name": "Kevin Durant",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ Houston Rockets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.34
+        },
+        {
+          "leg_id": "fe6c24",
+          "player_name": "Tari Eason",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ Houston Rockets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.34
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 18,
+      "discord_message_id": "1577055691015987244"
     }
   ],
   "version": "1.0"
