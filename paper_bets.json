@@ -2021,8 +2021,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 5.0,
+          "status": "PUSH",
           "edge_percent": 61.16
         },
         {
@@ -2033,8 +2033,8 @@
           "stat_type": "Rebounds",
           "line": 3.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 5.0,
+          "status": "HIT",
           "edge_percent": 57.83
         },
         {
@@ -2045,8 +2045,8 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 4.0,
+          "status": "PUSH",
           "edge_percent": 57.83
         },
         {
@@ -2057,8 +2057,8 @@
           "stat_type": "Points",
           "line": 18.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 27.0,
+          "status": "MISS",
           "edge_percent": 56.96
         },
         {
@@ -2069,8 +2069,8 @@
           "stat_type": "Rebounds",
           "line": 7.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 4.0,
+          "status": "HIT",
           "edge_percent": 56.9
         },
         {
@@ -2081,15 +2081,15 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 6.0,
+          "status": "HIT",
           "edge_percent": 56.84
         }
       ],
-      "status": "PENDING",
-      "return_payout": 0.0,
-      "net_profit": 0.0,
-      "payout_multiplier": 0.0,
+      "status": "WON",
+      "return_payout": 15.0,
+      "net_profit": 5.0,
+      "payout_multiplier": 1.5,
       "slip_number": 24,
       "discord_message_id": "1576715702319063100"
     }

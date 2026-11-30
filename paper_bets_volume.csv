@@ -89,9 +89,9 @@ d5ea16f9,2026-11-27 12:42:40 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Danny Wolf,Rebounds,4.0,OVER,2.0,MISS,55.77,Brooklyn Nets @ Charlotte Hornets
 9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Kenrich Williams,Rebounds,5.0,OVER,4.0,MISS,55.44,Oklahoma City Thunder @ Milwaukee Bucks
 9270cede,2026-11-28 09:32:12 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Tyler Herro,Assists,4.0,OVER,DNP,PUSH,55.34,Oklahoma City Thunder @ Milwaukee Bucks
-39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Taylor Hendricks,Rebounds,4.0,OVER,1.0,PENDING,58.41,Los Angeles Lakers @ Memphis Grizzlies
-39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Jordan Goodwin,Rebounds,4.0,OVER,,PENDING,58.41,Phoenix Suns @ Utah Jazz
-39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Devin Booker,Assists,5.0,OVER,,PENDING,57.92,Phoenix Suns @ Utah Jazz
-39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,De'Andre Hunter,Rebounds,5.0,UNDER,,PENDING,57.29,Minnesota Timberwolves @ Sacramento Kings
-39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Bones Hyland,Assists,4.0,OVER,,PENDING,57.29,Minnesota Timberwolves @ Sacramento Kings
-39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Aaron Gordon,Rebounds,5.0,UNDER,,PENDING,57.29,Denver Nuggets @ Toronto Raptors
+39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Taylor Hendricks,Rebounds,4.0,OVER,3.0,MISS,58.41,Los Angeles Lakers @ Memphis Grizzlies
+39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Jordan Goodwin,Rebounds,4.0,OVER,4.0,PUSH,58.41,Phoenix Suns @ Utah Jazz
+39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Devin Booker,Assists,5.0,OVER,2.0,MISS,57.92,Phoenix Suns @ Utah Jazz
+39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,De'Andre Hunter,Rebounds,5.0,UNDER,5.0,PUSH,57.29,Minnesota Timberwolves @ Sacramento Kings
+39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Bones Hyland,Assists,4.0,OVER,4.0,PUSH,57.29,Minnesota Timberwolves @ Sacramento Kings
+39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Aaron Gordon,Rebounds,5.0,UNDER,5.0,PUSH,57.29,Denver Nuggets @ Toronto Raptors
