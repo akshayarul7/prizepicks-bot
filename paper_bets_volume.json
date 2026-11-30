@@ -1401,6 +1401,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 16,
       "discord_message_id": "1576644729725124628"
+    },
+    {
+      "id": "ba7c6bda",
+      "date_placed": "2026-11-30 09:03:43 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-11-30. Avg win rate: 57.91%.",
+      "legs": [
+        {
+          "leg_id": "a26f27",
+          "player_name": "Domantas Sabonis",
+          "sport": "NBA",
+          "game": "New Orleans Pelicans @ Sacramento Kings",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "4f66d4",
+          "player_name": "Jamal Murray",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Detroit Pistons",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "453a02",
+          "player_name": "Fred VanVleet",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ Houston Rockets",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "a1ba83",
+          "player_name": "Ajay Mitchell",
+          "sport": "NBA",
+          "game": "Oklahoma City Thunder @ Brooklyn Nets",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.93
+        },
+        {
+          "leg_id": "723001",
+          "player_name": "Kyrie Irving",
+          "sport": "NBA",
+          "game": "Boston Celtics @ Dallas Mavericks",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "47a6e7",
+          "player_name": "Stephon Castle",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Milwaukee Bucks",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.98
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 17,
+      "discord_message_id": "1577007261233053909"
     }
   ],
   "version": "1.0"
