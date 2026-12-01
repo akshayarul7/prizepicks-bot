@@ -1577,6 +1577,94 @@
       "payout_multiplier": 10.0,
       "slip_number": 18,
       "discord_message_id": "1577055691015987244"
+    },
+    {
+      "id": "48b3d581",
+      "date_placed": "2026-12-01 10:24:41 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-01. Avg win rate: 57.00%.",
+      "legs": [
+        {
+          "leg_id": "2dc28a",
+          "player_name": "Terrence Shannon Jr.",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Portland Trail Blazers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "19945a",
+          "player_name": "James Harden",
+          "sport": "NBA",
+          "game": "Indiana Pacers @ Cleveland Cavaliers",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "b8b9ae",
+          "player_name": "Max Strus",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "91e5c6",
+          "player_name": "Tyrese Maxey",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Philadelphia 76ers",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.89
+        },
+        {
+          "leg_id": "fbe9c5",
+          "player_name": "Dyson Daniels",
+          "sport": "NBA",
+          "game": "Atlanta Hawks @ Miami Heat",
+          "stat_type": "Rebounds",
+          "line": 7.5,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.48
+        },
+        {
+          "leg_id": "d44d26",
+          "player_name": "Kris Dunn",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ Phoenix Suns",
+          "stat_type": "Assists",
+          "line": 3.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.34
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 19,
+      "discord_message_id": "1577390028970004662"
     }
   ],
   "version": "1.0"
