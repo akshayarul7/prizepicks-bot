@@ -95,15 +95,15 @@ d5ea16f9,2026-11-27 12:42:40 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,De'Andre Hunter,Rebounds,5.0,UNDER,5.0,PUSH,57.29,Minnesota Timberwolves @ Sacramento Kings
 39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Bones Hyland,Assists,4.0,OVER,4.0,PUSH,57.29,Minnesota Timberwolves @ Sacramento Kings
 39812d8a,2026-11-29 09:03:08 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Aaron Gordon,Rebounds,5.0,UNDER,5.0,PUSH,57.29,Denver Nuggets @ Toronto Raptors
-ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Domantas Sabonis,Assists,5.0,UNDER,1.0,PENDING,58.41,New Orleans Pelicans @ Sacramento Kings
-ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Jamal Murray,Rebounds,4.0,OVER,DNP,PUSH,58.41,Denver Nuggets @ Detroit Pistons
-ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Fred VanVleet,Assists,5.0,UNDER,10.0,MISS,58.41,Los Angeles Lakers @ Houston Rockets
-ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Ajay Mitchell,Assists,4.0,UNDER,7.0,MISS,57.93,Oklahoma City Thunder @ Brooklyn Nets
-ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Kyrie Irving,Assists,4.0,OVER,4.0,PUSH,57.29,Boston Celtics @ Dallas Mavericks
-ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Stephon Castle,Rebounds,5.0,OVER,11.0,HIT,56.98,San Antonio Spurs @ Milwaukee Bucks
-711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Tyler Herro,Assists,4.0,OVER,6.0,HIT,67.62,San Antonio Spurs @ Milwaukee Bucks
-711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Ryan Rollins,Assists,4.0,OVER,8.0,HIT,61.11,San Antonio Spurs @ Milwaukee Bucks
-711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Devin Vassell,Rebounds,5.0,UNDER,4.0,HIT,56.84,San Antonio Spurs @ Milwaukee Bucks
-711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Trey Murphy III,Rebounds,5.0,UNDER,,PENDING,56.39,New Orleans Pelicans @ Sacramento Kings
-711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Kevin Durant,Rebounds,5.0,UNDER,4.0,HIT,55.34,Los Angeles Lakers @ Houston Rockets
-711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Tari Eason,Rebounds,5.0,UNDER,4.0,HIT,55.34,Los Angeles Lakers @ Houston Rockets
+ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Domantas Sabonis,Assists,5.0,UNDER,2.0,HIT,58.41,New Orleans Pelicans @ Sacramento Kings
+ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Jamal Murray,Rebounds,4.0,OVER,DNP,PUSH,58.41,Denver Nuggets @ Detroit Pistons
+ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Fred VanVleet,Assists,5.0,UNDER,10.0,MISS,58.41,Los Angeles Lakers @ Houston Rockets
+ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Ajay Mitchell,Assists,4.0,UNDER,7.0,MISS,57.93,Oklahoma City Thunder @ Brooklyn Nets
+ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Kyrie Irving,Assists,4.0,OVER,4.0,PUSH,57.29,Boston Celtics @ Dallas Mavericks
+ba7c6bda,2026-11-30 09:03:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Stephon Castle,Rebounds,5.0,OVER,11.0,HIT,56.98,San Antonio Spurs @ Milwaukee Bucks
+711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,WON,100.0,90.0,1,Tyler Herro,Assists,4.0,OVER,6.0,HIT,67.62,San Antonio Spurs @ Milwaukee Bucks
+711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,WON,100.0,90.0,2,Ryan Rollins,Assists,4.0,OVER,8.0,HIT,61.11,San Antonio Spurs @ Milwaukee Bucks
+711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,WON,100.0,90.0,3,Devin Vassell,Rebounds,5.0,UNDER,4.0,HIT,56.84,San Antonio Spurs @ Milwaukee Bucks
+711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,WON,100.0,90.0,4,Trey Murphy III,Rebounds,5.0,UNDER,DNP,PUSH,56.39,New Orleans Pelicans @ Sacramento Kings
+711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,WON,100.0,90.0,5,Kevin Durant,Rebounds,5.0,UNDER,4.0,HIT,55.34,Los Angeles Lakers @ Houston Rockets
+711de528,2026-11-30 12:16:10 PM PT,accelerated_volume_3,flex_6,10.0,WON,100.0,90.0,6,Tari Eason,Rebounds,5.0,UNDER,4.0,HIT,55.34,Los Angeles Lakers @ Houston Rockets
