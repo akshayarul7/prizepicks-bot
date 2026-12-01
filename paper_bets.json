@@ -2180,6 +2180,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 25,
       "discord_message_id": "1577007231663214715"
+    },
+    {
+      "id": "d1ef42a5",
+      "date_placed": "2026-12-01 03:59:31 PM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 23:59:10. Avg win rate: 57.41%. Threshold: 57.0%.",
+      "legs": [
+        {
+          "leg_id": "8acd6c",
+          "player_name": "Ja'Kobe Walter",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ Houston Rockets",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.97
+        },
+        {
+          "leg_id": "801b6e",
+          "player_name": "Joel Embiid",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Philadelphia 76ers",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.3
+        },
+        {
+          "leg_id": "43e59b",
+          "player_name": "Dominick Barlow",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Philadelphia 76ers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.35
+        },
+        {
+          "leg_id": "aa500c",
+          "player_name": "Deni Avdija",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Portland Trail Blazers",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.99
+        },
+        {
+          "leg_id": "5473da",
+          "player_name": "Max Strus",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.89
+        },
+        {
+          "leg_id": "1a1122",
+          "player_name": "Tyrese Maxey",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Philadelphia 76ers",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.94
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 26,
+      "discord_message_id": "1577474288477409383"
     }
   ],
   "version": "1.0"
