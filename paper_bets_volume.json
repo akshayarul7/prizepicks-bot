@@ -1665,6 +1665,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 19,
       "discord_message_id": "1577390028970004662"
+    },
+    {
+      "id": "70d0a02e",
+      "date_placed": "2026-12-02 09:03:43 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-02. Avg win rate: 58.05%.",
+      "legs": [
+        {
+          "leg_id": "04af46",
+          "player_name": "Daniel Gafford",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.08
+        },
+        {
+          "leg_id": "b77d9f",
+          "player_name": "Zion Williamson",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ New Orleans Pelicans",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.08
+        },
+        {
+          "leg_id": "cfdaef",
+          "player_name": "Precious Achiuwa",
+          "sport": "NBA",
+          "game": "Sacramento Kings @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        },
+        {
+          "leg_id": "9bdf58",
+          "player_name": "Jamal Murray",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Philadelphia 76ers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "1d79b6",
+          "player_name": "Scottie Barnes",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ San Antonio Spurs",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "344c6d",
+          "player_name": "Jeremiah Fears",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ New Orleans Pelicans",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.98
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 20,
+      "discord_message_id": "1577732031532498944"
     }
   ],
   "version": "1.0"
