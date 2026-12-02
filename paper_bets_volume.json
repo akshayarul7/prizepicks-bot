@@ -1753,6 +1753,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 20,
       "discord_message_id": "1577732031532498944"
+    },
+    {
+      "id": "b1a1f3b8",
+      "date_placed": "2026-12-02 10:05:30 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #2 for 2026-12-02. Avg win rate: 58.47%.",
+      "legs": [
+        {
+          "leg_id": "dee574",
+          "player_name": "Daniss Jenkins",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Detroit Pistons",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 70.27
+        },
+        {
+          "leg_id": "bfc61e",
+          "player_name": "Aaron Nesmith",
+          "sport": "NBA",
+          "game": "Indiana Pacers @ Atlanta Hawks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "031ac9",
+          "player_name": "Keegan Murray",
+          "sport": "NBA",
+          "game": "Sacramento Kings @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.39
+        },
+        {
+          "leg_id": "b39595",
+          "player_name": "Desmond Bane",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.77
+        },
+        {
+          "leg_id": "be9406",
+          "player_name": "Jalen Suggs",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.77
+        },
+        {
+          "leg_id": "01882b",
+          "player_name": "Ja'Kobe Walter",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.77
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 21,
+      "discord_message_id": "1577747580715147444"
     }
   ],
   "version": "1.0"
