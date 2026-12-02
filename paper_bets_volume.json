@@ -1841,6 +1841,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 21,
       "discord_message_id": "1577747580715147444"
+    },
+    {
+      "id": "f826e254",
+      "date_placed": "2026-12-02 01:38:23 PM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #3 for 2026-12-02. Avg win rate: 58.10%.",
+      "legs": [
+        {
+          "leg_id": "ae4b4f",
+          "player_name": "Neemias Queta",
+          "sport": "NBA",
+          "game": "Charlotte Hornets @ Boston Celtics",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.88
+        },
+        {
+          "leg_id": "fc738f",
+          "player_name": "Coby White",
+          "sport": "NBA",
+          "game": "Charlotte Hornets @ Boston Celtics",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.16
+        },
+        {
+          "leg_id": "db0700",
+          "player_name": "Zaccharie Risacher",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.83
+        },
+        {
+          "leg_id": "3227e7",
+          "player_name": "Isaiah Hartenstein",
+          "sport": "NBA",
+          "game": "Brooklyn Nets @ Oklahoma City Thunder",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.89
+        },
+        {
+          "leg_id": "6aa857",
+          "player_name": "Jaime Jaquez Jr.",
+          "sport": "NBA",
+          "game": "New York Knicks @ Milwaukee Bucks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.82
+        },
+        {
+          "leg_id": "c66c96",
+          "player_name": "Anthony Black",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Dallas Mavericks",
+          "stat_type": "Rebs+Asts",
+          "line": 7.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.02
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 22,
+      "discord_message_id": "1577801149803798629"
     }
   ],
   "version": "1.0"
