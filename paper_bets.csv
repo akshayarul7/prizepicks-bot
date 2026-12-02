@@ -149,9 +149,9 @@ d2139857,2026-11-27 09:01:54 AM PT,automated_ev_bot,flex_6,10.0,WON,15.0,5.0,6,G
 6ceb0932,2026-11-30 09:03:38 AM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,4,Alex Sarr,Rebounds,6.0,UNDER,5.0,HIT,59.08,Washington Wizards @ Charlotte Hornets
 6ceb0932,2026-11-30 09:03:38 AM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,5,Kenrich Williams,Rebounds,5.0,UNDER,6.0,MISS,58.89,Oklahoma City Thunder @ Brooklyn Nets
 6ceb0932,2026-11-30 09:03:38 AM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,6,P.J. Washington,Rebounds,5.0,OVER,7.0,HIT,58.59,Boston Celtics @ Dallas Mavericks
-d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,Ja'Kobe Walter,Rebounds,4.0,UNDER,,PENDING,58.97,Toronto Raptors @ Houston Rockets
-d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,2,Joel Embiid,Assists,4.0,OVER,,PENDING,58.3,Memphis Grizzlies @ Philadelphia 76ers
-d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,3,Dominick Barlow,Rebounds,4.0,OVER,,PENDING,57.35,Memphis Grizzlies @ Philadelphia 76ers
-d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Deni Avdija,Rebounds,7.0,UNDER,,PENDING,56.99,Minnesota Timberwolves @ Portland Trail Blazers
-d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Max Strus,Rebounds,4.0,UNDER,,PENDING,56.89,Los Angeles Clippers @ Phoenix Suns
-d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,6,Tyrese Maxey,Assists,5.0,OVER,,PENDING,55.94,Memphis Grizzlies @ Philadelphia 76ers
+d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,1,Ja'Kobe Walter,Rebounds,4.0,UNDER,2.0,HIT,58.97,Toronto Raptors @ Houston Rockets
+d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,2,Joel Embiid,Assists,4.0,OVER,9.0,HIT,58.3,Memphis Grizzlies @ Philadelphia 76ers
+d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,3,Dominick Barlow,Rebounds,4.0,OVER,9.0,HIT,57.35,Memphis Grizzlies @ Philadelphia 76ers
+d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,4,Deni Avdija,Rebounds,7.0,UNDER,15.0,MISS,56.99,Minnesota Timberwolves @ Portland Trail Blazers
+d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,5,Max Strus,Rebounds,4.0,UNDER,5.0,MISS,56.89,Los Angeles Clippers @ Phoenix Suns
+d1ef42a5,2026-12-01 03:59:31 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,6,Tyrese Maxey,Assists,5.0,OVER,4.0,MISS,55.94,Memphis Grizzlies @ Philadelphia 76ers
