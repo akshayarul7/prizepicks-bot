@@ -2356,6 +2356,94 @@
       "payout_multiplier": 0.4,
       "slip_number": 27,
       "discord_message_id": "1577747169572688015"
+    },
+    {
+      "id": "69aeea0f",
+      "date_placed": "2026-12-04 02:51:35 PM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 22:51:27. Avg win rate: 58.12%. Threshold: 57.8%.",
+      "legs": [
+        {
+          "leg_id": "9402a1",
+          "player_name": "Dylan Harper",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.96
+        },
+        {
+          "leg_id": "0d4d7f",
+          "player_name": "Jalen Johnson",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Atlanta Hawks",
+          "stat_type": "Assists",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.75
+        },
+        {
+          "leg_id": "1f12a2",
+          "player_name": "Dominick Barlow",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Atlanta Hawks",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.99
+        },
+        {
+          "leg_id": "150db2",
+          "player_name": "Devin Vassell",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.89
+        },
+        {
+          "leg_id": "f65a2a",
+          "player_name": "De'Aaron Fox",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Dallas Mavericks",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.87
+        },
+        {
+          "leg_id": "23ccef",
+          "player_name": "Kingston Flemings",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Atlanta Hawks",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.26
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 28,
+      "discord_message_id": "1578544348688031835"
     }
   ],
   "version": "1.0"
