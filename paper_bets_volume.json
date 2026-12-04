@@ -1929,6 +1929,94 @@
       "payout_multiplier": 0.4,
       "slip_number": 22,
       "discord_message_id": "1577801149803798629"
+    },
+    {
+      "id": "0eb33ef9",
+      "date_placed": "2026-12-04 09:18:34 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-04. Avg win rate: 57.24%.",
+      "legs": [
+        {
+          "leg_id": "c9d7fe",
+          "player_name": "Dominick Barlow",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Atlanta Hawks",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        },
+        {
+          "leg_id": "cfd26d",
+          "player_name": "Tyrese Maxey",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Atlanta Hawks",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        },
+        {
+          "leg_id": "99dea0",
+          "player_name": "De'Aaron Fox",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Dallas Mavericks",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.45
+        },
+        {
+          "leg_id": "89ebef",
+          "player_name": "Devin Vassell",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "b2f45f",
+          "player_name": "Morez Johnson Jr.",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.1
+        },
+        {
+          "leg_id": "d7748c",
+          "player_name": "Dyson Daniels",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Atlanta Hawks",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.44
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 23,
+      "discord_message_id": "1578460543650365542"
     }
   ],
   "version": "1.0"
