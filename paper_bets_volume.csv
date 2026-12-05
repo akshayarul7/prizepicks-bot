@@ -131,9 +131,9 @@ f826e254,2026-12-02 01:38:23 PM PT,accelerated_volume_3,flex_6,10.0,LOST,4.0,-6.
 f826e254,2026-12-02 01:38:23 PM PT,accelerated_volume_3,flex_6,10.0,LOST,4.0,-6.0,4,Isaiah Hartenstein,Assists,4.0,UNDER,3.0,HIT,56.89,Brooklyn Nets @ Oklahoma City Thunder
 f826e254,2026-12-02 01:38:23 PM PT,accelerated_volume_3,flex_6,10.0,LOST,4.0,-6.0,5,Jaime Jaquez Jr.,Rebounds,4.0,OVER,3.0,MISS,55.82,New York Knicks @ Milwaukee Bucks
 f826e254,2026-12-02 01:38:23 PM PT,accelerated_volume_3,flex_6,10.0,LOST,4.0,-6.0,6,Anthony Black,Rebs+Asts,7.0,OVER,16.0,HIT,55.02,Orlando Magic @ Dallas Mavericks
-0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Dominick Barlow,Rebounds,6.0,UNDER,,PENDING,58.59,Philadelphia 76ers @ Atlanta Hawks
-0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Tyrese Maxey,Assists,6.0,UNDER,,PENDING,58.59,Philadelphia 76ers @ Atlanta Hawks
-0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,De'Aaron Fox,Assists,5.0,OVER,,PENDING,57.45,San Antonio Spurs @ Dallas Mavericks
-0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Devin Vassell,Rebounds,4.0,UNDER,,PENDING,57.29,San Antonio Spurs @ Dallas Mavericks
-0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Morez Johnson Jr.,Rebounds,4.0,UNDER,,PENDING,56.1,San Antonio Spurs @ Dallas Mavericks
-0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Dyson Daniels,Assists,6.0,UNDER,,PENDING,55.44,Philadelphia 76ers @ Atlanta Hawks
+0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,WON,250.0,240.0,1,Dominick Barlow,Rebounds,6.0,UNDER,5.0,HIT,58.59,Philadelphia 76ers @ Atlanta Hawks
+0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,WON,250.0,240.0,2,Tyrese Maxey,Assists,6.0,UNDER,4.0,HIT,58.59,Philadelphia 76ers @ Atlanta Hawks
+0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,WON,250.0,240.0,3,De'Aaron Fox,Assists,5.0,OVER,13.0,HIT,57.45,San Antonio Spurs @ Dallas Mavericks
+0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,WON,250.0,240.0,4,Devin Vassell,Rebounds,4.0,UNDER,2.0,HIT,57.29,San Antonio Spurs @ Dallas Mavericks
+0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,WON,250.0,240.0,5,Morez Johnson Jr.,Rebounds,4.0,UNDER,2.0,HIT,56.1,San Antonio Spurs @ Dallas Mavericks
+0eb33ef9,2026-12-04 09:18:34 AM PT,accelerated_volume_3,flex_6,10.0,WON,250.0,240.0,6,Dyson Daniels,Assists,6.0,UNDER,3.0,HIT,55.44,Philadelphia 76ers @ Atlanta Hawks
