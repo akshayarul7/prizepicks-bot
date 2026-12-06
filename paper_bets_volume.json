@@ -2017,6 +2017,94 @@
       "payout_multiplier": 25.0,
       "slip_number": 23,
       "discord_message_id": "1578460543650365542"
+    },
+    {
+      "id": "527c6c3e",
+      "date_placed": "2026-12-06 09:02:53 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-06. Avg win rate: 57.52%.",
+      "legs": [
+        {
+          "leg_id": "3dec53",
+          "player_name": "Aaron Gordon",
+          "sport": "NBA",
+          "game": "Sacramento Kings @ Denver Nuggets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "2e3bc4",
+          "player_name": "Desmond Bane",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Cleveland Cavaliers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.93
+        },
+        {
+          "leg_id": "e62a49",
+          "player_name": "Amen Thompson",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Houston Rockets",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.49
+        },
+        {
+          "leg_id": "2b2ea2",
+          "player_name": "Shai Gilgeous-Alexander",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "a6a18f",
+          "player_name": "Tyler Herro",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Utah Jazz",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.39
+        },
+        {
+          "leg_id": "acbc40",
+          "player_name": "Donovan Mitchell",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Cleveland Cavaliers",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.39
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 24,
+      "discord_message_id": "1579181369492504656"
     }
   ],
   "version": "1.0"
