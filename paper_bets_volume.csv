@@ -143,9 +143,9 @@ f826e254,2026-12-02 01:38:23 PM PT,accelerated_volume_3,flex_6,10.0,LOST,4.0,-6.
 527c6c3e,2026-12-06 09:02:53 AM PT,accelerated_volume_3,flex_6,10.0,LOST,4.0,-6.0,4,Shai Gilgeous-Alexander,Rebounds,4.0,OVER,5.0,HIT,56.84,Los Angeles Lakers @ Oklahoma City Thunder
 527c6c3e,2026-12-06 09:02:53 AM PT,accelerated_volume_3,flex_6,10.0,LOST,4.0,-6.0,5,Tyler Herro,Assists,5.0,UNDER,3.0,HIT,56.39,Milwaukee Bucks @ Utah Jazz
 527c6c3e,2026-12-06 09:02:53 AM PT,accelerated_volume_3,flex_6,10.0,LOST,4.0,-6.0,6,Donovan Mitchell,Assists,5.0,UNDER,8.0,MISS,56.39,Orlando Magic @ Cleveland Cavaliers
-e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Saddiq Bey,Rebounds,4.0,OVER,,PENDING,58.41,Golden State Warriors @ New Orleans Pelicans
-e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Julius Randle,Assists,5.0,UNDER,,PENDING,58.41,Brooklyn Nets @ Chicago Bulls
-e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Coby White,Assists,4.0,UNDER,,PENDING,57.29,Charlotte Hornets @ Toronto Raptors
-e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Brandin Podziemski,Rebounds,5.0,UNDER,,PENDING,57.29,Golden State Warriors @ New Orleans Pelicans
-e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Zion Williamson,Rebounds,6.0,UNDER,,PENDING,56.98,Golden State Warriors @ New Orleans Pelicans
-e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Jeremiah Fears,Assists,6.0,UNDER,,PENDING,56.98,Golden State Warriors @ New Orleans Pelicans
+e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Saddiq Bey,Rebounds,4.0,OVER,3.0,MISS,58.41,Golden State Warriors @ New Orleans Pelicans
+e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Julius Randle,Assists,5.0,UNDER,4.0,HIT,58.41,Brooklyn Nets @ Chicago Bulls
+e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Coby White,Assists,4.0,UNDER,3.0,HIT,57.29,Charlotte Hornets @ Toronto Raptors
+e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Brandin Podziemski,Rebounds,5.0,UNDER,10.0,MISS,57.29,Golden State Warriors @ New Orleans Pelicans
+e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Zion Williamson,Rebounds,6.0,UNDER,9.0,MISS,56.98,Golden State Warriors @ New Orleans Pelicans
+e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Jeremiah Fears,Assists,6.0,UNDER,3.0,HIT,56.98,Golden State Warriors @ New Orleans Pelicans
