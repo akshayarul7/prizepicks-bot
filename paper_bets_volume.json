@@ -2369,6 +2369,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 27,
       "discord_message_id": "1580637753513611296"
+    },
+    {
+      "id": "2e2d7a3d",
+      "date_placed": "2026-12-10 09:58:18 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #3 for 2026-12-10. Avg win rate: 57.45%.",
+      "legs": [
+        {
+          "leg_id": "3f80b6",
+          "player_name": "Max Strus",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Los Angeles Clippers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "047935",
+          "player_name": "Daniel Gafford",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.46
+        },
+        {
+          "leg_id": "c10437",
+          "player_name": "Jonathan Kuminga",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Sacramento Kings",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.98
+        },
+        {
+          "leg_id": "b78862",
+          "player_name": "Rui Hachimura",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Los Angeles Clippers",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "c6f909",
+          "player_name": "Kyrie Irving",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "bec0b4",
+          "player_name": "P.J. Washington",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.51
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 28,
+      "discord_message_id": "1580644864263983298"
     }
   ],
   "version": "1.0"
