@@ -2532,6 +2532,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 29,
       "discord_message_id": "1579622346229031032"
+    },
+    {
+      "id": "7eefb32a",
+      "date_placed": "2026-12-10 09:01:35 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:01:07. Avg win rate: 59.10%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "6ec7d5",
+          "player_name": "Ajay Mitchell",
+          "sport": "NBA",
+          "game": "Oklahoma City Thunder @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "ac50e7",
+          "player_name": "Scottie Barnes",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ Milwaukee Bucks",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.08
+        },
+        {
+          "leg_id": "c79907",
+          "player_name": "Jamal Murray",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Golden State Warriors",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.08
+        },
+        {
+          "leg_id": "c237d9",
+          "player_name": "Jeremiah Fears",
+          "sport": "NBA",
+          "game": "New Orleans Pelicans @ Brooklyn Nets",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "e574b1",
+          "player_name": "Brandin Podziemski",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Golden State Warriors",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "6b0f91",
+          "player_name": "Zion Williamson",
+          "sport": "NBA",
+          "game": "New Orleans Pelicans @ Brooklyn Nets",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 30,
+      "discord_message_id": "1580630600342180031"
     }
   ],
   "version": "1.0"
