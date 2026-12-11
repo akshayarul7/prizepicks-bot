@@ -149,21 +149,21 @@ e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Brandin Podziemski,Rebounds,5.0,UNDER,10.0,MISS,57.29,Golden State Warriors @ New Orleans Pelicans
 e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Zion Williamson,Rebounds,6.0,UNDER,9.0,MISS,56.98,Golden State Warriors @ New Orleans Pelicans
 e3e368fc,2026-12-07 09:00:16 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Jeremiah Fears,Assists,6.0,UNDER,3.0,HIT,56.98,Golden State Warriors @ New Orleans Pelicans
-b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Jaime Jaquez Jr.,Rebounds,4.0,OVER,7.0,HIT,58.41,Toronto Raptors @ Milwaukee Bucks
-b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Aaron Gordon,Rebounds,5.0,UNDER,3.0,HIT,58.41,Denver Nuggets @ Golden State Warriors
-b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Domantas Sabonis,Assists,5.0,UNDER,1.0,PENDING,58.41,Minnesota Timberwolves @ Sacramento Kings
-b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Desmond Bane,Rebounds,4.0,UNDER,2.0,HIT,58.41,Chicago Bulls @ Orlando Magic
-b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Tyrese Maxey,Assists,5.0,UNDER,4.0,HIT,58.41,Detroit Pistons @ Philadelphia 76ers
-b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Kyshawn George,Assists,4.0,OVER,2.0,MISS,57.93,Indiana Pacers @ Washington Wizards
+b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,WON,20.0,10.0,1,Jaime Jaquez Jr.,Rebounds,4.0,OVER,7.0,HIT,58.41,Toronto Raptors @ Milwaukee Bucks
+b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,WON,20.0,10.0,2,Aaron Gordon,Rebounds,5.0,UNDER,3.0,HIT,58.41,Denver Nuggets @ Golden State Warriors
+b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,WON,20.0,10.0,3,Domantas Sabonis,Assists,5.0,UNDER,1.0,HIT,58.41,Minnesota Timberwolves @ Sacramento Kings
+b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,WON,20.0,10.0,4,Desmond Bane,Rebounds,4.0,UNDER,2.0,HIT,58.41,Chicago Bulls @ Orlando Magic
+b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,WON,20.0,10.0,5,Tyrese Maxey,Assists,5.0,UNDER,4.0,HIT,58.41,Detroit Pistons @ Philadelphia 76ers
+b7108132,2026-12-10 09:01:43 AM PT,accelerated_volume_3,flex_6,10.0,WON,20.0,10.0,6,Kyshawn George,Assists,4.0,OVER,2.0,MISS,57.93,Indiana Pacers @ Washington Wizards
 c5c082f8,2026-12-10 09:30:00 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Tari Eason,Rebounds,5.0,UNDER,5.0,PENDING,57.29,Houston Rockets @ Los Angeles Clippers
 c5c082f8,2026-12-10 09:30:00 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Brandon Ingram,Assists,4.0,UNDER,7.0,PENDING,57.29,Houston Rockets @ Los Angeles Clippers
 c5c082f8,2026-12-10 09:30:00 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Daniss Jenkins,Assists,5.0,UNDER,6.0,MISS,57.29,Detroit Pistons @ Philadelphia 76ers
 c5c082f8,2026-12-10 09:30:00 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,RJ Barrett,Rebounds,5.0,UNDER,3.0,HIT,56.84,Toronto Raptors @ Milwaukee Bucks
 c5c082f8,2026-12-10 09:30:00 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Kyle Kuzma,Rebounds,4.0,OVER,2.0,MISS,56.84,Toronto Raptors @ Milwaukee Bucks
 c5c082f8,2026-12-10 09:30:00 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Jalen Suggs,Rebounds,4.0,OVER,6.0,HIT,56.84,Chicago Bulls @ Orlando Magic
-2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Max Strus,Rebounds,4.0,UNDER,3.0,PENDING,60.05,Houston Rockets @ Los Angeles Clippers
+2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Max Strus,Rebounds,4.0,UNDER,4.0,PENDING,60.05,Houston Rockets @ Los Angeles Clippers
 2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Daniel Gafford,Rebounds,7.0,UNDER,9.0,MISS,57.46,Portland Trail Blazers @ Dallas Mavericks
-2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Jonathan Kuminga,Rebounds,6.0,UNDER,4.0,PENDING,56.98,Minnesota Timberwolves @ Sacramento Kings
+2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Jonathan Kuminga,Rebounds,6.0,UNDER,4.0,HIT,56.98,Minnesota Timberwolves @ Sacramento Kings
 2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Rui Hachimura,Rebounds,5.0,UNDER,9.0,PENDING,56.84,Houston Rockets @ Los Angeles Clippers
 2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Kyrie Irving,Rebounds,4.0,UNDER,4.0,PUSH,56.84,Portland Trail Blazers @ Dallas Mavericks
 2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,P.J. Washington,Rebounds,6.0,OVER,5.0,MISS,56.51,Portland Trail Blazers @ Dallas Mavericks
