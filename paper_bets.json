@@ -2620,6 +2620,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 30,
       "discord_message_id": "1580630600342180031"
+    },
+    {
+      "id": "7e633bf0",
+      "date_placed": "2026-12-12 09:03:04 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:02:49. Avg win rate: 58.98%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "08af7a",
+          "player_name": "Nate Ament",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Memphis Grizzlies",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.11
+        },
+        {
+          "leg_id": "36153c",
+          "player_name": "Christian Braun",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "7f4aeb",
+          "player_name": "Tyler Herro",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Memphis Grizzlies",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "641310",
+          "player_name": "Darryn Peterson",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.93
+        },
+        {
+          "leg_id": "5a08d6",
+          "player_name": "Jusuf Nurki\u0107",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Utah Jazz",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "9b9fe6",
+          "player_name": "Cam Spencer",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Memphis Grizzlies",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 31,
+      "discord_message_id": "1581355740302671998"
     }
   ],
   "version": "1.0"
