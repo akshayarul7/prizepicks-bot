@@ -167,9 +167,9 @@ c5c082f8,2026-12-10 09:30:00 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Rui Hachimura,Rebounds,5.0,UNDER,11.0,MISS,56.84,Houston Rockets @ Los Angeles Clippers
 2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Kyrie Irving,Rebounds,4.0,UNDER,4.0,PUSH,56.84,Portland Trail Blazers @ Dallas Mavericks
 2e2d7a3d,2026-12-10 09:58:18 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,P.J. Washington,Rebounds,6.0,OVER,5.0,MISS,56.51,Portland Trail Blazers @ Dallas Mavericks
-fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Bones Hyland,Assists,4.0,OVER,6.0,HIT,62.65,Minnesota Timberwolves @ Phoenix Suns
-fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Ayo Dosunmu,Rebounds,4.0,OVER,2.0,MISS,58.89,Minnesota Timberwolves @ Phoenix Suns
-fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,James Harden,Assists,7.0,UNDER,9.0,MISS,57.46,Golden State Warriors @ Cleveland Cavaliers
-fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Jordan Goodwin,Rebounds,4.0,OVER,2.0,MISS,56.84,Minnesota Timberwolves @ Phoenix Suns
-fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Kingston Flemings,Assists,4.0,OVER,10.0,PENDING,55.34,Atlanta Hawks @ Portland Trail Blazers
-fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Ryan Rollins,Rebounds,4.0,UNDER,2.0,HIT,55.34,Milwaukee Bucks @ Memphis Grizzlies
+fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Bones Hyland,Assists,4.0,OVER,6.0,HIT,62.65,Minnesota Timberwolves @ Phoenix Suns
+fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Ayo Dosunmu,Rebounds,4.0,OVER,2.0,MISS,58.89,Minnesota Timberwolves @ Phoenix Suns
+fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,James Harden,Assists,7.0,UNDER,9.0,MISS,57.46,Golden State Warriors @ Cleveland Cavaliers
+fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Jordan Goodwin,Rebounds,4.0,OVER,2.0,MISS,56.84,Minnesota Timberwolves @ Phoenix Suns
+fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Kingston Flemings,Assists,4.0,OVER,17.0,HIT,55.34,Atlanta Hawks @ Portland Trail Blazers
+fd2ae6ea,2026-12-12 10:07:40 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Ryan Rollins,Rebounds,4.0,UNDER,2.0,HIT,55.34,Milwaukee Bucks @ Memphis Grizzlies
