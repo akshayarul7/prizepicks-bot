@@ -2708,6 +2708,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 31,
       "discord_message_id": "1581355740302671998"
+    },
+    {
+      "id": "c5ff5de0",
+      "date_placed": "2026-12-13 10:17:38 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 18:17:27. Avg win rate: 58.53%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "8b7e72",
+          "player_name": "Brook Lopez",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "2a78ac",
+          "player_name": "Julius Randle",
+          "sport": "NBA",
+          "game": "Boston Celtics @ Brooklyn Nets",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.46
+        },
+        {
+          "leg_id": "b76240",
+          "player_name": "Ausar Thompson",
+          "sport": "NBA",
+          "game": "Detroit Pistons @ Indiana Pacers",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.5
+        },
+        {
+          "leg_id": "8c958b",
+          "player_name": "Brandon Ingram",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ San Antonio Spurs",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.93
+        },
+        {
+          "leg_id": "006f9d",
+          "player_name": "Derik Queen",
+          "sport": "NBA",
+          "game": "New Orleans Pelicans @ Sacramento Kings",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "95f08b",
+          "player_name": "Shai Gilgeous-Alexander",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ Oklahoma City Thunder",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.35
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 32,
+      "discord_message_id": "1581736895837372448"
     }
   ],
   "version": "1.0"
