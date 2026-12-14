@@ -2796,6 +2796,93 @@
       "payout_multiplier": 0.4,
       "slip_number": 32,
       "discord_message_id": "1581736895837372448"
+    },
+    {
+      "id": "58396e97",
+      "date_placed": "2026-12-14 09:04:39 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:04:10. Avg win rate: 58.76%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "7486a4",
+          "player_name": "Draymond Green",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Memphis Grizzlies",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.66
+        },
+        {
+          "leg_id": "3e56e2",
+          "player_name": "Keyonte George",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "b5a34f",
+          "player_name": "Jalen Suggs",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Orlando Magic",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "ca379e",
+          "player_name": "Dominick Barlow",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Orlando Magic",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "1f7e37",
+          "player_name": "Josh Hart",
+          "sport": "NBA",
+          "game": "New York Knicks @ Houston Rockets",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.51
+        },
+        {
+          "leg_id": "012397",
+          "player_name": "Darryn Peterson",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.39
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 33
     }
   ],
   "version": "1.0"
