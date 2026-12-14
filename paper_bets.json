@@ -2773,8 +2773,8 @@
           "stat_type": "Rebounds",
           "line": 6.0,
           "choice": "UNDER",
-          "actual_result": 8.0,
-          "status": "PENDING",
+          "actual_result": 10.0,
+          "status": "MISS",
           "edge_percent": 57.92
         },
         {
@@ -2790,10 +2790,10 @@
           "edge_percent": 57.35
         }
       ],
-      "status": "PENDING",
-      "return_payout": 0.0,
-      "net_profit": 0.0,
-      "payout_multiplier": 0.0,
+      "status": "LOST",
+      "return_payout": 4.0,
+      "net_profit": -6.0,
+      "payout_multiplier": 0.4,
       "slip_number": 32,
       "discord_message_id": "1581736895837372448"
     }
