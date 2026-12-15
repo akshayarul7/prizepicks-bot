@@ -1,4 +1,56 @@
 {
-  "slips": [],
+  "slips": [
+    {
+      "id": "0997cd36",
+      "date_placed": "2026-12-15 03:15:46 PM PT",
+      "strategy": "dynamic_575_v1",
+      "slip_type": "power_3",
+      "stake": 10.0,
+      "notes": "Dynamic 57.5%+ (power_3, 3 legs) placed at 15:15:46. Avg win rate: 60.06%.",
+      "legs": [
+        {
+          "leg_id": "51420c",
+          "player_name": "Victor Wembanyama",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Cleveland Cavaliers",
+          "stat_type": "Assists",
+          "line": 3.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.16
+        },
+        {
+          "leg_id": "9f90d5",
+          "player_name": "Devin Booker",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Detroit Pistons",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "fa819e",
+          "player_name": "Peyton Watson",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Cleveland Cavaliers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.46
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 1
+    }
+  ],
   "version": "1.0"
 }
