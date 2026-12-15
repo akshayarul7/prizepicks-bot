@@ -303,6 +303,32 @@ class TestLineupBuilder(unittest.TestCase):
         self.assertNotIn("Stephen Curry", selected_names)
         self.assertEqual(len(lineup), 6)
 
+    def test_dynamic_lineup_sizing(self):
+        # 5 candidates across 2 games -> flex_5
+        cands = [
+            {"player_name": f"P{i}", "game": "BOS @ NYK" if i < 3 else "LAL @ GSW", "stat_type": "Points", "line": 15.5, "choice": "OVER", "win_pct": 58.0}
+            for i in range(5)
+        ]
+        lineup, stype = auto_bot.select_dynamic_lineup(cands, min_games=2, allowed_sizes=(6, 5, 4, 3))
+        self.assertEqual(stype, "flex_5")
+        self.assertEqual(len(lineup), 5)
+
+        # 4 candidates -> flex_4
+        lineup, stype = auto_bot.select_dynamic_lineup(cands[:4], min_games=2, allowed_sizes=(6, 5, 4, 3))
+        self.assertEqual(stype, "flex_4")
+        self.assertEqual(len(lineup), 4)
+
+        # 3 candidates -> power_3 (must include both games)
+        cands_3 = [cands[0], cands[1], cands[3]]
+        lineup, stype = auto_bot.select_dynamic_lineup(cands_3, min_games=2, allowed_sizes=(6, 5, 4, 3))
+        self.assertEqual(stype, "power_3")
+        self.assertEqual(len(lineup), 3)
+
+        # 2 candidates -> None (never drops to power_2 / flex_3)
+        lineup, stype = auto_bot.select_dynamic_lineup(cands_3[:2], min_games=2, allowed_sizes=(6, 5, 4, 3))
+        self.assertIsNone(lineup)
+        self.assertIsNone(stype)
+
 
 if __name__ == "__main__":
     unittest.main()

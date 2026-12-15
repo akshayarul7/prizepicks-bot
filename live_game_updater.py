@@ -113,6 +113,7 @@ def update_active_slips_live():
     tracks = [
         ("paper_bets.json", discord_notifier.DISCORD_WEBHOOK_URL),
         ("paper_bets_volume.json", discord_notifier.DISCORD_VOLUME_WEBHOOK_URL),
+        ("paper_bets_dynamic.json", discord_notifier.DISCORD_DYNAMIC_WEBHOOK_URL),
     ]
 
     live_stats = None
@@ -173,16 +174,17 @@ def update_active_slips_live():
                         logger.info(f"Live Stat Update ({db_file}): {pname} {stat_type} = {cur_val} (Target: {leg.get('line')})")
 
             if updated_any:
-                msg_id = slip.get("discord_message_id")
-                p_imgs = {l.get("player_name"): reg.get(l.get("player_name")) for l in slip.get("legs", [])}
-                result_id = slip_card_generator.send_slip_card_to_discord(
-                    slip,
-                    p_imgs,
-                    webhook_url,
-                    message_id=msg_id,
-                )
-                if result_id and result_id != "OK" and result_id != msg_id:
-                    slip["discord_message_id"] = result_id
+                if webhook_url:
+                    msg_id = slip.get("discord_message_id")
+                    p_imgs = {l.get("player_name"): reg.get(l.get("player_name")) for l in slip.get("legs", [])}
+                    result_id = slip_card_generator.send_slip_card_to_discord(
+                        slip,
+                        p_imgs,
+                        webhook_url,
+                        message_id=msg_id,
+                    )
+                    if result_id and result_id != "OK" and result_id != msg_id:
+                        slip["discord_message_id"] = result_id
 
                 paper_tracker.save_database(db, filepath=db_file)
                 logger.info(f"Updated live progress card for slip #{slip['id']} in {db_file} (msg: {slip.get('discord_message_id')}).")

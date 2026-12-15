@@ -749,6 +749,174 @@ def run_volume_pipeline(
     }
 
 
+DYNAMIC_SIZE_TO_TYPE = {
+    6: "flex_6",
+    5: "flex_5",
+    4: "flex_4",
+    3: "power_3",
+}
+
+
+def record_daily_board_stats(
+    candidates: List[Dict[str, Any]],
+    today_str: str,
+    scan_time_pt: str,
+    stats_file: str = "daily_board_stats.json",
+) -> None:
+    """Tracks daily unique and peak 57.5%+ / 55.0%+ candidate counts plus scan cadence."""
+    try:
+        data = {}
+        if os.path.exists(stats_file):
+            with open(stats_file, "r", encoding="utf-8") as f:
+                data = json.load(f) or {}
+
+        day = data.get(today_str, {
+            "scans_today": 0,
+            "last_scan_time_pt": "",
+            "peak_575_count": 0,
+            "unique_575_keys": [],
+            "peak_550_count": 0,
+            "unique_550_keys": [],
+        })
+
+        legs_575 = [c for c in candidates if c.get("win_pct", 0.0) >= 57.5]
+        legs_550 = [c for c in candidates if c.get("win_pct", 0.0) >= 55.0]
+
+        keys_575 = set(day.get("unique_575_keys", []))
+        for c in legs_575:
+            keys_575.add(f"{c['player_name']}|{c['stat_type']}|{c['line']}|{c['choice']}")
+
+        keys_550 = set(day.get("unique_550_keys", []))
+        for c in legs_550:
+            keys_550.add(f"{c['player_name']}|{c['stat_type']}|{c['line']}|{c['choice']}")
+
+        day["scans_today"] = int(day.get("scans_today", 0)) + 1
+        day["last_scan_time_pt"] = scan_time_pt
+        day["peak_575_count"] = max(int(day.get("peak_575_count", 0)), len(legs_575))
+        day["unique_575_keys"] = sorted(keys_575)
+        day["unique_575_count"] = len(keys_575)
+        day["peak_550_count"] = max(int(day.get("peak_550_count", 0)), len(legs_550))
+        day["unique_550_keys"] = sorted(keys_550)
+        day["unique_550_count"] = len(keys_550)
+
+        data[today_str] = day
+        with open(stats_file, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2)
+    except Exception as e:
+        logger.warning(f"Failed to record daily board stats: {e}")
+
+
+def select_dynamic_lineup(
+    candidates: List[Dict[str, Any]],
+    min_games: int = 2,
+    allowed_sizes: tuple = (6, 5, 4, 3),
+) -> tuple:
+    """
+    Tries to assemble the largest valid multi-game lineup from the candidate pool
+    using allowed_sizes in descending order (6->flex_6, 5->flex_5, 4->flex_4, 3->power_3).
+    Returns (lineup, slip_type) or (None, None).
+    """
+    for size in sorted(allowed_sizes, reverse=True):
+        if size not in DYNAMIC_SIZE_TO_TYPE or len(candidates) < size:
+            continue
+        lineup = select_best_lineup(candidates, target_size=size, min_games=min_games)
+        if lineup and len(lineup) == size:
+            return lineup, DYNAMIC_SIZE_TO_TYPE[size]
+    return None, None
+
+
+def run_dynamic_pipeline(
+    min_leg_win_pct: float = 57.5,
+    allowed_sizes: tuple = (6, 5, 4, 3),
+    stake: float = 10.0,
+    db_file: str = "paper_bets_dynamic.json",
+    webhook_url: Optional[str] = None,
+) -> Dict[str, Any]:
+    """
+    Step 1 Dynamic Slip Sizing Track (57.5%+ legs only):
+    - Never pads slips with <57.5% filler legs.
+    - Dynamically sizes to flex_6 -> flex_5 -> flex_4 -> power_3 based on available legs.
+    - Runs independently from General (paper_bets.json) and Volume (paper_bets_volume.json).
+    """
+    from zoneinfo import ZoneInfo
+    now = datetime.datetime.now(ZoneInfo("America/Los_Angeles"))
+    today_str = now.strftime("%Y-%m-%d")
+    target_wh = webhook_url if webhook_url is not None else discord_notifier.DISCORD_DYNAMIC_WEBHOOK_URL
+
+    db = paper_tracker.load_database(db_file)
+    slips = db.get("slips", [])
+    if any(s.get("status") == "PENDING" for s in slips):
+        return {"status": "SKIPPED", "reason": "PENDING_SLIP_ACTIVE"}
+    if any(s.get("date_placed", "").startswith(today_str) for s in slips):
+        return {"status": "SKIPPED", "reason": "ALREADY_PLACED_TODAY"}
+
+    pp_raw = fetch_live_prizepicks()
+    if not pp_raw:
+        return {"status": "ERROR", "reason": "NO_PRIZEPICKS_DATA"}
+
+    fd_props = fetch_live_fanduel()
+    if not fd_props:
+        return {"status": "ERROR", "reason": "NO_FANDUEL_DATA"}
+
+    all_candidates = scan_and_evaluate_props(pp_raw, fd_props, min_win_pct=55.0)
+    record_daily_board_stats(all_candidates, today_str, now.strftime("%I:%M %p PT"))
+
+    elite_candidates = [c for c in all_candidates if c.get("win_pct", 0.0) >= min_leg_win_pct]
+    logger.info(
+        f"[Dynamic 57.5%+ Track] Found {len(elite_candidates)} legs >= {min_leg_win_pct}% "
+        f"(out of {len(all_candidates)} >= 55%). Allowed sizes: {allowed_sizes}"
+    )
+
+    lineup, slip_type = select_dynamic_lineup(elite_candidates, min_games=2, allowed_sizes=allowed_sizes)
+    if not lineup or not slip_type:
+        return {
+            "status": "WAITING",
+            "reason": "INSUFFICIENT_ELITE_LEGS",
+            "elite_count": len(elite_candidates),
+        }
+
+    avg_win_pct = sum(p["win_pct"] for p in lineup) / len(lineup)
+    clean_legs = [
+        {
+            "player_name": p["player_name"],
+            "sport": "NBA",
+            "game": p["game"],
+            "stat_type": p["stat_type"],
+            "line": p["line"],
+            "choice": p["choice"],
+            "edge_percent": p["win_pct"],
+        }
+        for p in lineup
+    ]
+
+    slip = paper_tracker.create_slip(
+        legs=clean_legs,
+        slip_type=slip_type,
+        stake=stake,
+        strategy="dynamic_575_v1",
+        notes=f"Dynamic 57.5%+ ({slip_type}, {len(clean_legs)} legs) placed at {now.strftime('%H:%M:%S')}. Avg win rate: {avg_win_pct:.2f}%.",
+    )
+    slip["slip_number"] = len(db["slips"]) + 1
+    db["slips"].append(slip)
+    paper_tracker.save_database(db, filepath=db_file)
+
+    logger.info(f"🎯 [Dynamic 57.5%+] Placed Slip #{slip['id']} ({slip_type}, {len(clean_legs)} legs, avg {avg_win_pct:.2f}%) into {db_file}")
+
+    if target_wh:
+        try:
+            discord_notifier.notify_new_slip_placed(slip, avg_win_pct, webhook_url=target_wh, db_file=db_file)
+        except Exception as e:
+            logger.warning(f"Dynamic Discord notification error: {e}")
+
+    return {
+        "status": "PLACED",
+        "slip_id": slip["id"],
+        "slip_type": slip_type,
+        "leg_count": len(clean_legs),
+        "avg_win_pct": round(avg_win_pct, 2),
+    }
+
+
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description="Automated PrizePicks +EV Bot")

@@ -122,10 +122,19 @@ def git_commit_and_push(commit_msg: str):
         subprocess.run(["git", "checkout", "-B", "main"], check=False)
 
         # 1. Stage and commit local changes first so working tree is clean for rebase
-        subprocess.run(
-            ["git", "add", "paper_bets.json", "paper_bets.csv", "paper_bets_volume.json", "paper_bets_volume.csv"],
-            check=True,
-        )
+        files_to_stage = [
+            f for f in [
+                "paper_bets.json",
+                "paper_bets.csv",
+                "paper_bets_volume.json",
+                "paper_bets_volume.csv",
+                "paper_bets_dynamic.json",
+                "paper_bets_dynamic.csv",
+                "daily_board_stats.json",
+            ]
+            if os.path.exists(f)
+        ]
+        subprocess.run(["git", "add"] + files_to_stage, check=True)
         diff = subprocess.run(["git", "diff", "--staged", "--quiet"])
         if diff.returncode != 0:
             subprocess.run(["git", "commit", "-m", commit_msg], check=True)
@@ -307,7 +316,32 @@ class CloudHealthHandler(http.server.BaseHTTPRequestHandler):
             self.wfile.write(json.dumps(resp, indent=2).encode("utf-8"))
             return
 
-        # 6. Default Health Check and Performance Dashboard (Dual Track)
+        # 5b. Push Dynamic 57.5%+ Model Calibration Report to Dynamic Discord channel
+        if self.path in ["/post-calibration-dynamic", "/stats-dynamic", "/calibration-dynamic"]:
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.end_headers()
+            try:
+                db = paper_tracker.load_database("paper_bets_dynamic.json")
+                slips = db.get("slips", [])
+                report = paper_tracker.generate_performance_report(slips)
+                cal = report.get("model_calibration", {})
+                success = discord_notifier.notify_model_calibration(cal, report, webhook_url=discord_notifier.DISCORD_DYNAMIC_WEBHOOK_URL)
+                resp = {
+                    "status": "success" if success else "failed",
+                    "track": "Dynamic 57.5%+ (Step 1)",
+                    "message": "Sent live Dynamic 57.5%+ Calibration Report to Discord!",
+                    "total_legs_evaluated": cal.get("total_legs", 0),
+                    "empirical_hit_rate": f"{cal.get('actual_hit_rate', 0.0)}%",
+                    "predicted_win_rate": f"{cal.get('avg_predicted_win_rate', 0.0)}%",
+                    "calibration_delta": f"{cal.get('calibration_delta', 0.0):+}%",
+                }
+            except Exception as e:
+                resp = {"status": "error", "error": str(e)}
+            self.wfile.write(json.dumps(resp, indent=2).encode("utf-8"))
+            return
+
+        # 6. Default Health Check and Performance Dashboard (Tri-Track)
         self.send_response(200)
         self.send_header("Content-Type", "application/json")
         self.end_headers()
@@ -321,6 +355,18 @@ class CloudHealthHandler(http.server.BaseHTTPRequestHandler):
 
             db_vol = paper_tracker.load_database("paper_bets_volume.json")
             rep_vol = paper_tracker.generate_performance_report(db_vol.get("slips", []))
+
+            db_dyn = paper_tracker.load_database("paper_bets_dynamic.json")
+            rep_dyn = paper_tracker.generate_performance_report(db_dyn.get("slips", []))
+
+            board_stats = {}
+            if os.path.exists("daily_board_stats.json"):
+                try:
+                    with open("daily_board_stats.json", "r", encoding="utf-8") as bf:
+                        all_bs = json.load(bf) or {}
+                    board_stats = all_bs.get(pt_now.strftime("%Y-%m-%d"), {})
+                except Exception:
+                    board_stats = {}
 
             now_ts = time.time()
             pp_cooldown_rem = max(0, int(auto_bot._pp_cooldown_until - now_ts))
@@ -351,6 +397,14 @@ class CloudHealthHandler(http.server.BaseHTTPRequestHandler):
                     "view_database_volume": "/db?file=paper_bets_volume.json",
                     "push_calibration_baseline": "/stats",
                     "push_calibration_volume": "/stats-volume",
+                    "push_calibration_dynamic": "/stats-dynamic",
+                },
+                "daily_board_stats_today": {
+                    "scans_today": board_stats.get("scans_today", 0),
+                    "last_scan_time_pt": board_stats.get("last_scan_time_pt", ""),
+                    "unique_575_count": board_stats.get("unique_575_count", 0),
+                    "peak_575_count": board_stats.get("peak_575_count", 0),
+                    "unique_550_count": board_stats.get("unique_550_count", 0),
                 },
                 "track_baseline_1_slip_day": {
                     "total_staked": f"${rep_base.get('total_staked', 0.0):.2f}",
@@ -369,6 +423,15 @@ class CloudHealthHandler(http.server.BaseHTTPRequestHandler):
                     "slips_record": f"{rep_vol.get('slips_won', 0)}W - {rep_vol.get('slips_lost', 0)}L - {rep_vol.get('slips_pushed', 0)}P",
                     "leg_win_rate": f"{rep_vol.get('leg_win_rate', 0.0):.1f}% ({rep_vol.get('total_legs_hit', 0)}/{rep_vol.get('total_legs_hit', 0) + rep_vol.get('total_legs_missed', 0)})",
                     "total_slips": len(db_vol.get("slips", [])),
+                },
+                "track_dynamic_575": {
+                    "total_staked": f"${rep_dyn.get('total_staked', 0.0):.2f}",
+                    "total_returned": f"${rep_dyn.get('total_returned', 0.0):.2f}",
+                    "net_profit": f"+${rep_dyn.get('net_profit', 0.0):.2f}" if rep_dyn.get('net_profit', 0.0) >= 0 else f"-${abs(rep_dyn.get('net_profit', 0.0)):.2f}",
+                    "roi": f"{rep_dyn.get('roi_percent', 0.0):+.1f}%",
+                    "slips_record": f"{rep_dyn.get('slips_won', 0)}W - {rep_dyn.get('slips_lost', 0)}L - {rep_dyn.get('slips_pushed', 0)}P",
+                    "leg_win_rate": f"{rep_dyn.get('leg_win_rate', 0.0):.1f}% ({rep_dyn.get('total_legs_hit', 0)}/{rep_dyn.get('total_legs_hit', 0) + rep_dyn.get('total_legs_missed', 0)})",
+                    "total_slips": len(db_dyn.get("slips", [])),
                 },
             }
         except Exception as e:
@@ -417,24 +480,27 @@ def run_continuous_loop():
 
             db_base = paper_tracker.load_database("paper_bets.json")
             db_vol = paper_tracker.load_database("paper_bets_volume.json")
+            db_dyn = paper_tracker.load_database("paper_bets_dynamic.json")
 
             has_pending_base = any(s.get("status") == "PENDING" for s in db_base.get("slips", []))
             has_pending_vol = any(s.get("status") == "PENDING" for s in db_vol.get("slips", []))
-            has_pending = has_pending_base or has_pending_vol
+            has_pending_dyn = any(s.get("status") == "PENDING" for s in db_dyn.get("slips", []))
+            has_pending = has_pending_base or has_pending_vol or has_pending_dyn
 
             today_str = pt_now.strftime("%Y-%m-%d")
             has_today_base = any(s.get("date_placed", "").startswith(today_str) for s in db_base.get("slips", []))
             today_vol_count = sum(1 for s in db_vol.get("slips", []) if s.get("date_placed", "").startswith(today_str))
+            has_today_dyn = any(s.get("date_placed", "").startswith(today_str) for s in db_dyn.get("slips", []))
 
             mem_mb = get_memory_mb()
             logger.info(
                 f"⏱️ Tick: {pt_now.strftime('%I:%M %p PT')} | RAM: {mem_mb} MB | "
-                f"Baseline Slip: {has_today_base} | Volume Slips: {today_vol_count}/3"
+                f"Baseline: {has_today_base} | Volume: {today_vol_count}/3 | Dynamic 57.5%+: {has_today_dyn}"
             )
 
             # Determine scanning phase and whether we still need more slips placed today
             is_scan_active, dynamic_thresh, phase_name = get_scanning_phase(time_decimal)
-            need_more_slips = is_scan_active and (not has_today_base or today_vol_count < 3)
+            need_more_slips = is_scan_active and (not has_today_base or today_vol_count < 3 or not has_today_dyn)
 
             # -------------------------------------------------------------
             # MODE A: LIVE GAME IN-PLACE UPDATER & DYNAMIC FINAL SETTLEMENT
@@ -448,6 +514,7 @@ def run_continuous_loop():
                     # Immediately settle and commit if all games in pending slips have finished
                     base_settled = False
                     vol_settled = False
+                    dyn_settled = False
                     if has_pending_base:
                         base_settled = paper_tracker.auto_settle_pending_slips(
                             db_file="paper_bets.json",
@@ -458,7 +525,12 @@ def run_continuous_loop():
                             db_file="paper_bets_volume.json",
                             webhook_url=discord_notifier.DISCORD_VOLUME_WEBHOOK_URL,
                         )
-                    if base_settled or vol_settled:
+                    if has_pending_dyn:
+                        dyn_settled = paper_tracker.auto_settle_pending_slips(
+                            db_file="paper_bets_dynamic.json",
+                            webhook_url=discord_notifier.DISCORD_DYNAMIC_WEBHOOK_URL,
+                        )
+                    if base_settled or vol_settled or dyn_settled:
                         git_commit_and_push(f"Auto-settle completed slips for {today_str}")
                         logger.info("🎯 All games finished! Slips settled and committed to GitHub immediately.")
                 except Exception as e:
@@ -487,6 +559,11 @@ def run_continuous_loop():
                         paper_tracker.auto_settle_pending_slips(
                             db_file="paper_bets_volume.json",
                             webhook_url=discord_notifier.DISCORD_VOLUME_WEBHOOK_URL,
+                        )
+                    if has_pending_dyn:
+                        paper_tracker.auto_settle_pending_slips(
+                            db_file="paper_bets_dynamic.json",
+                            webhook_url=discord_notifier.DISCORD_DYNAMIC_WEBHOOK_URL,
                         )
                     git_commit_and_push(f"Auto-settle nightly slips for {today_str}")
                     logger.info("Settled for the night.")
@@ -528,10 +605,24 @@ def run_continuous_loop():
                 except Exception as e:
                     logger.error(f"Accelerated scan error: {e}")
 
+            # 3. Dynamic 57.5%+ Track (Step 1: Flex 6 -> Flex 5 -> Flex 4 -> Power 3)
+            if is_scan_active and not has_today_dyn and not has_pending_dyn:
+                # In Phase 1 (morning), only lock early if a full 6-leg Flex is available;
+                # in Phase 2/3 (afternoon), dynamically size down to 5/4/3 if needed.
+                dyn_sizes = (6,) if time_decimal < 13.0 else (6, 5, 4, 3)
+                logger.info(f"🎯 [Dynamic 57.5%+ - {pt_now.strftime('%I:%M %p PT')}] Scanning 57.5%+ pool (allowed sizes: {dyn_sizes})...")
+                try:
+                    dyn_res = auto_bot.run_dynamic_pipeline(min_leg_win_pct=57.5, allowed_sizes=dyn_sizes)
+                    if dyn_res.get("status") == "PLACED":
+                        logger.info(f"🎯 DYNAMIC 57.5%+ SLIP LOCKED IN ({dyn_res.get('slip_type')}, {dyn_res.get('leg_count')} legs)!")
+                        placed_any = True
+                except Exception as e:
+                    logger.error(f"Dynamic 57.5%+ scan error: {e}")
+
             if placed_any:
                 git_commit_and_push(f"Lock in slips for {today_str}")
 
-            if is_scan_active and (not has_today_base or today_vol_count < 3):
+            if is_scan_active and (not has_today_base or today_vol_count < 3 or not has_today_dyn):
                 gc.collect()
                 # If rate-limited, sleep longer to clear Cloudflare 1015 cooldown
                 if auto_bot._pp_cooldown_until > time.time():
@@ -554,8 +645,8 @@ def run_continuous_loop():
             # -------------------------------------------------------------
             # MODE E: DAYTIME / EVENING STANDBY (Between scan windows or post-lock)
             # -------------------------------------------------------------
-            if (has_today_base or has_pending_base) and (today_vol_count >= 3):
-                logger.info(f"✅ [ALL SLIPS ACTIVE] Both baseline & 3-slip accelerated slates active. Waiting for live tip-off / settlement...")
+            if (has_today_base or has_pending_base) and (today_vol_count >= 3) and (has_today_dyn or has_pending_dyn):
+                logger.info(f"✅ [ALL SLIPS ACTIVE] Baseline, 3-slip Volume & Dynamic 57.5%+ slates active. Waiting for live tip-off / settlement...")
             else:
                 logger.info(f"☕ [STANDBY - {pt_now.strftime('%I:%M %p PT')}] Waiting for next scanning window...")
             gc.collect()

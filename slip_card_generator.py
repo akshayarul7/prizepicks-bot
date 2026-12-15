@@ -181,7 +181,7 @@ def get_slip_number(slip: Dict[str, Any], db_file: Optional[str] = None) -> Opti
         return None
 
     # Check candidate DB files
-    candidates = [db_file] if db_file else ["paper_bets.json", "paper_bets_volume.json"]
+    candidates = [db_file] if db_file else ["paper_bets.json", "paper_bets_volume.json", "paper_bets_dynamic.json"]
     for path in candidates:
         if path and os.path.exists(path):
             try:
@@ -278,8 +278,18 @@ def render_prizepicks_slip(
         pnl_sub_text = f"${payout:.2f} Refunded • Stake: ${stake:.2f}"
     else:
         pnl_color = (142, 68, 240) # PrizePicks Purple
-        pnl_large_text = f"${stake * 25.0:.2f}"
-        pnl_sub_text = f"To Win: ${stake * 25.0:.2f} (25.0X) • Stake: ${stake:.2f}"
+        max_mult_map = {
+            "flex_6": 25.0,
+            "flex_5": 10.0,
+            "flex_4": 6.0,
+            "power_4": 10.0,
+            "power_3": 6.0,
+            "flex_3": 3.0,
+            "power_2": 3.0,
+        }
+        max_mult = max_mult_map.get(slip.get("slip_type", "flex_6"), 25.0)
+        pnl_large_text = f"${stake * max_mult:.2f}"
+        pnl_sub_text = f"To Win: ${stake * max_mult:.2f} ({max_mult:.1f}X) • Stake: ${stake:.2f}"
 
     # Draw Giant Bold P&L Text (34pt)
     font_pnl_large = get_font(34, bold=True)
@@ -489,6 +499,8 @@ def send_slip_card_to_discord(
     message_id: Optional[str] = None,
     slip_number: Optional[int] = None,
 ) -> Optional[str]:
+    if webhook_url == "":
+        return None
     base_url = webhook_url or (
         "https://discord.com/api/webhooks/1565586149504712724/"
         "Uja5Yqm8hALt6l2hs1H-3VIc_4Q-XDY90iycgPzefKCkOIQQJfo4PaSpuS7FaOWui2fd"

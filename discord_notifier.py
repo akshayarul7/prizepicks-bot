@@ -8,6 +8,7 @@ Formats and sends rich, aesthetic Discord embeds for:
 """
 
 import datetime
+import os
 from typing import Any, Dict, List, Optional
 import requests
 
@@ -21,6 +22,12 @@ DISCORD_VOLUME_WEBHOOK_URL = (
     "t99DFkKvSOWvMhPC53A1oj9pYs4jkQZ3fLDUXUQ2pslUy_b6IUK95pR60TitOucgG7f8"
 )
 
+DISCORD_DYNAMIC_WEBHOOK_URL = os.environ.get(
+    "DISCORD_DYNAMIC_WEBHOOK_URL",
+    "https://discord.com/api/webhooks/1582275682933674034/"
+    "pWTCKOGeLxoCVkQsubCr5IZJAdZU4yUV34v6uHKTGxgAg-bCysda9uMhVppeH-McF9wN",
+)
+
 COLOR_WIN = 0x2ECC71      # Emerald Green
 COLOR_LOSS = 0xE74C3C     # Red
 COLOR_PENDING = 0x3498DB  # Blue
@@ -28,16 +35,44 @@ COLOR_SUMMARY = 0x9B59B6  # Purple
 COLOR_PUSH = 0xF1C40F     # Gold
 
 
+def _get_track_meta(webhook_url: Optional[str] = None) -> Dict[str, str]:
+    target_wh = webhook_url if webhook_url is not None else DISCORD_WEBHOOK_URL
+    if DISCORD_DYNAMIC_WEBHOOK_URL and target_wh == DISCORD_DYNAMIC_WEBHOOK_URL:
+        return {
+            "username": "PrizePicks Dynamic 57.5%+ Engine",
+            "tag": " [DYNAMIC 57.5%+ TRACK]",
+            "settle_tag": " (DYNAMIC 57.5%+ TRACK)",
+            "cal_url": "https://prizepicks-bot.onrender.com/stats-dynamic",
+            "db_file": "paper_bets_dynamic.json",
+        }
+    if target_wh == DISCORD_VOLUME_WEBHOOK_URL:
+        return {
+            "username": "PrizePicks 3-Slips Engine",
+            "tag": " [ACCELERATED TRACK]",
+            "settle_tag": " (ACCELERATED 3-SLIP TRACK)",
+            "cal_url": "https://prizepicks-bot.onrender.com/stats-volume",
+            "db_file": "paper_bets_volume.json",
+        }
+    return {
+        "username": "PrizePicks +EV Engine",
+        "tag": "",
+        "settle_tag": "",
+        "cal_url": "https://prizepicks-bot.onrender.com/stats",
+        "db_file": "paper_bets.json",
+    }
+
+
 def post_to_discord(
     embeds: List[Dict[str, Any]],
     content: Optional[str] = None,
     webhook_url: Optional[str] = None,
 ) -> bool:
-    target_url = webhook_url or DISCORD_WEBHOOK_URL
+    target_url = DISCORD_WEBHOOK_URL if webhook_url is None else webhook_url
     if not target_url:
         return False
+    meta = _get_track_meta(target_url)
     payload = {
-        "username": "PrizePicks 3-Slips Engine" if target_url == DISCORD_VOLUME_WEBHOOK_URL else "PrizePicks +EV Engine",
+        "username": meta["username"],
         "avatar_url": "https://i.imgur.com/8Q7Zg7M.png",
         "embeds": embeds,
     }
@@ -114,10 +149,12 @@ def notify_new_slip_placed(
     webhook_url: Optional[str] = None,
     db_file: str = "paper_bets.json",
 ):
-    target_wh = webhook_url or DISCORD_WEBHOOK_URL
-    is_volume = (target_wh == DISCORD_VOLUME_WEBHOOK_URL)
-    cal_url = "https://prizepicks-bot.onrender.com/stats-volume" if is_volume else "https://prizepicks-bot.onrender.com/stats"
-    track_title = " [ACCELERATED TRACK]" if is_volume else ""
+    target_wh = DISCORD_WEBHOOK_URL if webhook_url is None else webhook_url
+    if not target_wh:
+        return False
+    meta = _get_track_meta(target_wh)
+    cal_url = meta["cal_url"]
+    track_title = meta["tag"]
 
     legs = slip.get("legs", [])
     leg_lines = []
@@ -149,7 +186,7 @@ def notify_new_slip_placed(
         "color": COLOR_PENDING,
         "fields": [
             {
-                "name": "📋 Lineup Selections (6 Legs)",
+                "name": f"📋 Lineup Selections ({len(legs)} Legs)",
                 "value": "\n".join(leg_lines),
                 "inline": False,
             },
@@ -193,10 +230,12 @@ def notify_settlement_recap(
     dashboard_summary: Dict[str, Any],
     webhook_url: Optional[str] = None,
 ):
-    target_wh = webhook_url or DISCORD_WEBHOOK_URL
-    is_volume = (target_wh == DISCORD_VOLUME_WEBHOOK_URL)
-    cal_url = "https://prizepicks-bot.onrender.com/stats-volume" if is_volume else "https://prizepicks-bot.onrender.com/stats"
-    track_title = " (ACCELERATED 3-SLIP TRACK)" if is_volume else ""
+    target_wh = DISCORD_WEBHOOK_URL if webhook_url is None else webhook_url
+    if not target_wh:
+        return False
+    meta = _get_track_meta(target_wh)
+    cal_url = meta["cal_url"]
+    track_title = meta["settle_tag"]
 
     status = slip.get("status", "PENDING")
     payout = slip.get("return_payout", 0.0)
@@ -246,7 +285,7 @@ def notify_settlement_recap(
     if not slip_num:
         try:
             import slip_card_generator
-            slip_num = slip_card_generator.get_slip_number(slip, db_file="paper_bets_volume.json" if is_volume else "paper_bets.json")
+            slip_num = slip_card_generator.get_slip_number(slip, db_file=meta["db_file"])
         except Exception:
             pass
     num_title = f"SLIP #{slip_num} • " if slip_num else ""
@@ -319,10 +358,12 @@ def notify_model_calibration(
     report: Dict[str, Any],
     webhook_url: Optional[str] = None,
 ) -> bool:
-    target_wh = webhook_url or DISCORD_WEBHOOK_URL
-    is_volume = (target_wh == DISCORD_VOLUME_WEBHOOK_URL)
-    cal_url = "https://prizepicks-bot.onrender.com/stats-volume" if is_volume else "https://prizepicks-bot.onrender.com/stats"
-    track_title = " [ACCELERATED TRACK]" if is_volume else ""
+    target_wh = DISCORD_WEBHOOK_URL if webhook_url is None else webhook_url
+    if not target_wh:
+        return False
+    meta = _get_track_meta(target_wh)
+    cal_url = meta["cal_url"]
+    track_title = meta["tag"]
     """
     Sends a rich, aesthetic Discord embed breaking down model probability calibration,
     actual vs predicted win rates, Brier score, and confidence tiers.
