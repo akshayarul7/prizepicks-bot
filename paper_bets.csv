@@ -191,9 +191,9 @@ c5ff5de0,2026-12-13 10:17:38 AM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,3,
 c5ff5de0,2026-12-13 10:17:38 AM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,4,Brandon Ingram,Assists,4.0,OVER,6.0,HIT,57.93,Los Angeles Clippers @ San Antonio Spurs
 c5ff5de0,2026-12-13 10:17:38 AM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,5,Derik Queen,Rebounds,6.0,UNDER,10.0,MISS,57.92,New Orleans Pelicans @ Sacramento Kings
 c5ff5de0,2026-12-13 10:17:38 AM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,6,Shai Gilgeous-Alexander,Rebounds,4.0,OVER,1.0,MISS,57.35,Toronto Raptors @ Oklahoma City Thunder
-58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,Draymond Green,Assists,5.0,OVER,,PENDING,61.66,Golden State Warriors @ Memphis Grizzlies
-58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,2,Keyonte George,Rebounds,4.0,UNDER,,PENDING,59.56,Minnesota Timberwolves @ Utah Jazz
-58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,3,Jalen Suggs,Rebounds,4.0,OVER,,PENDING,59.56,Philadelphia 76ers @ Orlando Magic
-58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Dominick Barlow,Rebounds,5.0,UNDER,,PENDING,58.89,Philadelphia 76ers @ Orlando Magic
-58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Josh Hart,Rebounds,7.0,UNDER,,PENDING,56.51,New York Knicks @ Houston Rockets
-58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,6,Darryn Peterson,Rebounds,4.0,OVER,,PENDING,56.39,Minnesota Timberwolves @ Utah Jazz
+58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,1,Draymond Green,Assists,5.0,OVER,7.0,HIT,61.66,Golden State Warriors @ Memphis Grizzlies
+58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,2,Keyonte George,Rebounds,4.0,UNDER,2.0,HIT,59.56,Minnesota Timberwolves @ Utah Jazz
+58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,3,Jalen Suggs,Rebounds,4.0,OVER,10.0,HIT,59.56,Philadelphia 76ers @ Orlando Magic
+58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,4,Dominick Barlow,Rebounds,5.0,UNDER,2.0,HIT,58.89,Philadelphia 76ers @ Orlando Magic
+58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,5,Josh Hart,Rebounds,7.0,UNDER,7.0,PUSH,56.51,New York Knicks @ Houston Rockets
+58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,6,Darryn Peterson,Rebounds,4.0,OVER,1.0,MISS,56.39,Minnesota Timberwolves @ Utah Jazz
