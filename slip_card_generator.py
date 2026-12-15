@@ -13,6 +13,7 @@ import io
 import json
 import os
 import sys
+import time
 from typing import Any, Dict, List, Optional
 from zoneinfo import ZoneInfo
 import requests
@@ -520,16 +521,25 @@ def send_slip_card_to_discord(
     }
     data = {"payload_json": json.dumps(payload)}
 
-    # If message_id provided, strictly edit existing message in-place
+    # If message_id provided, edit existing message in-place (with retry on 429/transient failure)
     if message_id:
         edit_url = f"{base_url}/messages/{message_id}"
-        try:
-            r = requests.patch(edit_url, data=data, files=files, timeout=15)
-            if r.status_code == 200:
-                return message_id
-            print(f"PATCH /messages/{message_id} returned {r.status_code}: {r.text[:200]}")
-        except Exception as e:
-            print(f"Error patching message {message_id}: {e}")
+        for attempt in range(3):
+            try:
+                patch_files = {"files[0]": ("prizepicks_slip.png", file_bytes, "image/png")}
+                r = requests.patch(edit_url, data=data, files=patch_files, timeout=20)
+                if r.status_code == 200:
+                    return message_id
+                if r.status_code == 429:
+                    retry_after = float(r.json().get("retry_after", 2.0))
+                    time.sleep(min(retry_after + 0.5, 10.0))
+                    continue
+                print(f"PATCH /messages/{message_id} returned {r.status_code}: {r.text[:200]}")
+                if r.status_code < 500:
+                    break
+            except Exception as e:
+                print(f"Error patching message {message_id} (attempt {attempt + 1}/3): {e}")
+            time.sleep(2.0)
 
     # Otherwise post new message and return its Discord message ID
     post_url = f"{base_url}?wait=true"
