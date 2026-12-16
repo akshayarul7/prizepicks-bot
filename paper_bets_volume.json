@@ -3071,6 +3071,93 @@
       "net_profit": 0.0,
       "payout_multiplier": 0.0,
       "slip_number": 35
+    },
+    {
+      "id": "bc513739",
+      "date_placed": "2026-12-16 10:31:23 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #3 for 2026-12-16. Avg win rate: 58.73%.",
+      "legs": [
+        {
+          "leg_id": "b8603a",
+          "player_name": "Victor Wembanyama",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Toronto Raptors",
+          "stat_type": "3-PT Made",
+          "line": 2.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 64.29
+        },
+        {
+          "leg_id": "1f6532",
+          "player_name": "Brayden Burries",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Houston Rockets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.08
+        },
+        {
+          "leg_id": "0ddb46",
+          "player_name": "Brandon Ingram",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ Charlotte Hornets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "91df62",
+          "player_name": "Payton Pritchard",
+          "sport": "NBA",
+          "game": "Washington Wizards @ Boston Celtics",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.45
+        },
+        {
+          "leg_id": "3874ed",
+          "player_name": "Tristan da Silva",
+          "sport": "NBA",
+          "game": "Cleveland Cavaliers @ Orlando Magic",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "d0d075",
+          "player_name": "Khaman Maluach",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Detroit Pistons",
+          "stat_type": "Pts+Rebs",
+          "line": 15.5,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.82
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 36
     }
   ],
   "version": "1.0"
