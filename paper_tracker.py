@@ -520,6 +520,26 @@ def auto_settle_pending_slips(
         except Exception as e:
             logger.warning(f"Discord settlement notification failed: {e}")
         return True
+    elif legs_updated and webhook_url:
+        try:
+            import slip_card_generator
+            import player_image_registry
+            reg = player_image_registry.build_or_update_image_registry()
+            for s in pending_slips:
+                if s.get("status") == "PENDING":
+                    p_imgs = {l.get("player_name"): reg.get(l.get("player_name")) for l in s.get("legs", [])}
+                    msg_id = slip_card_generator.send_slip_card_to_discord(
+                        s,
+                        p_imgs,
+                        webhook_url=webhook_url,
+                        message_id=s.get("discord_message_id"),
+                    )
+                    if msg_id and msg_id != "OK" and msg_id != s.get("discord_message_id"):
+                        s["discord_message_id"] = msg_id
+                        save_database(db, filepath=db_file)
+        except Exception as e:
+            logger.warning(f"Discord partial leg card update failed: {e}")
+        return False
     else:
         return False
 
