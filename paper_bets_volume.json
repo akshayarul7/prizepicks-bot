@@ -2897,6 +2897,93 @@
       "payout_multiplier": 1.5,
       "slip_number": 33,
       "discord_message_id": "1582174356392509502"
+    },
+    {
+      "id": "bc582354",
+      "date_placed": "2026-12-16 09:01:34 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-16. Avg win rate: 58.16%.",
+      "legs": [
+        {
+          "leg_id": "e20f9a",
+          "player_name": "Jeremiah Fears",
+          "sport": "NBA",
+          "game": "New York Knicks @ New Orleans Pelicans",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "44b4ce",
+          "player_name": "Charles Bassey",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Indiana Pacers",
+          "stat_type": "Rebounds",
+          "line": 6.5,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.4
+        },
+        {
+          "leg_id": "a761b4",
+          "player_name": "Kyshawn George",
+          "sport": "NBA",
+          "game": "Washington Wizards @ Boston Celtics",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.93
+        },
+        {
+          "leg_id": "74b8e0",
+          "player_name": "Kevin Durant",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Houston Rockets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "746b6b",
+          "player_name": "John Collins",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Detroit Pistons",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "a8240e",
+          "player_name": "Jusuf Nurki\u0107",
+          "sport": "NBA",
+          "game": "Utah Jazz @ Chicago Bulls",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 34
     }
   ],
   "version": "1.0"
