@@ -3161,6 +3161,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 36,
       "discord_message_id": "1582924679662936185"
+    },
+    {
+      "id": "93b2bb7d",
+      "date_placed": "2026-12-17 12:13:43 PM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-17. Avg win rate: 57.33%.",
+      "legs": [
+        {
+          "leg_id": "56e539",
+          "player_name": "Deni Avdija",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Indiana Pacers",
+          "stat_type": "Assists",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.56
+        },
+        {
+          "leg_id": "d877dd",
+          "player_name": "Christian Braun",
+          "sport": "NBA",
+          "game": "Atlanta Hawks @ Denver Nuggets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "beb784",
+          "player_name": "Caleb Martin",
+          "sport": "NBA",
+          "game": "Dallas Mavericks @ Philadelphia 76ers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.89
+        },
+        {
+          "leg_id": "80af80",
+          "player_name": "Jaylen Brown",
+          "sport": "NBA",
+          "game": "Dallas Mavericks @ Philadelphia 76ers",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.89
+        },
+        {
+          "leg_id": "754a1b",
+          "player_name": "Kingston Flemings",
+          "sport": "NBA",
+          "game": "Atlanta Hawks @ Denver Nuggets",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "c7bdf6",
+          "player_name": "Morez Johnson Jr.",
+          "sport": "NBA",
+          "game": "Dallas Mavericks @ Philadelphia 76ers",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.41
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 37,
+      "discord_message_id": "1583215666075279375"
     }
   ],
   "version": "1.0"
