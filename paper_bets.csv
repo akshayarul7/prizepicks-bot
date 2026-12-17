@@ -197,9 +197,9 @@ c5ff5de0,2026-12-13 10:17:38 AM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,6,
 58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,4,Dominick Barlow,Rebounds,5.0,UNDER,2.0,HIT,58.89,Philadelphia 76ers @ Orlando Magic
 58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,5,Josh Hart,Rebounds,7.0,UNDER,7.0,PUSH,56.51,New York Knicks @ Houston Rockets
 58396e97,2026-12-14 09:04:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,6,Darryn Peterson,Rebounds,4.0,OVER,1.0,MISS,56.39,Minnesota Timberwolves @ Utah Jazz
-89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,Michael Porter Jr.,3-PT Made,3.0,UNDER,,PENDING,64.75,New York Knicks @ New Orleans Pelicans
-89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,2,Stephon Castle,3-PT Made,2.0,UNDER,,PENDING,63.27,San Antonio Spurs @ Toronto Raptors
-89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,3,Shai Gilgeous-Alexander,3-PT Made,2.0,UNDER,,PENDING,62.84,Sacramento Kings @ Oklahoma City Thunder
-89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Jeremiah Fears,Assists,5.0,UNDER,,PENDING,58.89,New York Knicks @ New Orleans Pelicans
-89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Kevin Durant,Rebounds,5.0,OVER,,PENDING,57.92,Milwaukee Bucks @ Houston Rockets
-89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,6,John Collins,Rebounds,5.0,OVER,,PENDING,57.92,Phoenix Suns @ Detroit Pistons
+89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,Michael Porter Jr.,3-PT Made,3.0,UNDER,3.0,PENDING,64.75,New York Knicks @ New Orleans Pelicans
+89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,2,Stephon Castle,3-PT Made,2.0,UNDER,0.0,HIT,63.27,San Antonio Spurs @ Toronto Raptors
+89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,3,Shai Gilgeous-Alexander,3-PT Made,2.0,UNDER,2.0,PUSH,62.84,Sacramento Kings @ Oklahoma City Thunder
+89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Jeremiah Fears,Assists,5.0,UNDER,5.0,PENDING,58.89,New York Knicks @ New Orleans Pelicans
+89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Kevin Durant,Rebounds,5.0,OVER,1.0,PENDING,57.92,Milwaukee Bucks @ Houston Rockets
+89080129,2026-12-16 09:16:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,6,John Collins,Rebounds,5.0,OVER,5.0,PUSH,57.92,Phoenix Suns @ Detroit Pistons
