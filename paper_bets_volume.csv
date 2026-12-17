@@ -197,21 +197,21 @@ df57aa50,2026-12-14 01:51:05 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 9a7d0cdd,2026-12-14 03:15:56 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,4,Karl-Anthony Towns,Assists,4.0,UNDER,2.0,HIT,56.89,New York Knicks @ Houston Rockets
 9a7d0cdd,2026-12-14 03:15:56 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,5,Jordan Goodwin,Rebounds,4.0,OVER,3.0,MISS,56.26,Atlanta Hawks @ Phoenix Suns
 9a7d0cdd,2026-12-14 03:15:56 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,6,Jeremiah Fears,Assists,5.0,UNDER,5.0,PUSH,55.82,New Orleans Pelicans @ Los Angeles Lakers
-bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Jeremiah Fears,Assists,5.0,UNDER,5.0,PENDING,58.89,New York Knicks @ New Orleans Pelicans
-bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Charles Bassey,Rebounds,6.5,OVER,6.0,MISS,58.4,Golden State Warriors @ Indiana Pacers
-bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Kyshawn George,Assists,4.0,UNDER,1.0,HIT,57.93,Washington Wizards @ Boston Celtics
-bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Kevin Durant,Rebounds,5.0,OVER,1.0,PENDING,57.92,Milwaukee Bucks @ Houston Rockets
-bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,John Collins,Rebounds,5.0,OVER,5.0,PUSH,57.92,Phoenix Suns @ Detroit Pistons
-bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Jusuf Nurkić,Assists,6.0,UNDER,2.0,HIT,57.92,Utah Jazz @ Chicago Bulls
+bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Jeremiah Fears,Assists,5.0,UNDER,5.0,PUSH,58.89,New York Knicks @ New Orleans Pelicans
+bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Charles Bassey,Rebounds,6.5,OVER,6.0,MISS,58.4,Golden State Warriors @ Indiana Pacers
+bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Kyshawn George,Assists,4.0,UNDER,1.0,HIT,57.93,Washington Wizards @ Boston Celtics
+bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Kevin Durant,Rebounds,5.0,OVER,1.0,MISS,57.92,Milwaukee Bucks @ Houston Rockets
+bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,John Collins,Rebounds,5.0,OVER,5.0,PUSH,57.92,Phoenix Suns @ Detroit Pistons
+bc582354,2026-12-16 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Jusuf Nurkić,Assists,6.0,UNDER,2.0,HIT,57.92,Utah Jazz @ Chicago Bulls
 6b56cf3e,2026-12-16 09:24:36 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Brandin Podziemski,Rebounds,5.0,OVER,4.0,MISS,58.59,Golden State Warriors @ Indiana Pacers
 6b56cf3e,2026-12-16 09:24:36 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Gui Santos,Rebounds,4.0,OVER,2.0,MISS,58.41,Golden State Warriors @ Indiana Pacers
 6b56cf3e,2026-12-16 09:24:36 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Baylor Scheierman,Rebounds,4.0,OVER,7.0,HIT,57.29,Washington Wizards @ Boston Celtics
 6b56cf3e,2026-12-16 09:24:36 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Anthony Black,Assists,5.0,UNDER,1.0,HIT,56.84,Cleveland Cavaliers @ Orlando Magic
 6b56cf3e,2026-12-16 09:24:36 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Aaron Nesmith,Rebounds,4.0,OVER,1.0,MISS,56.39,Golden State Warriors @ Indiana Pacers
 6b56cf3e,2026-12-16 09:24:36 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Keegan Murray,Rebounds,5.0,OVER,0.0,MISS,56.34,Sacramento Kings @ Oklahoma City Thunder
-bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Victor Wembanyama,3-PT Made,2.0,UNDER,2.0,PUSH,64.29,San Antonio Spurs @ Toronto Raptors
-bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Brayden Burries,Rebounds,5.0,OVER,0.0,PENDING,59.08,Milwaukee Bucks @ Houston Rockets
-bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Brandon Ingram,Rebounds,5.0,OVER,4.0,MISS,57.92,Los Angeles Clippers @ Charlotte Hornets
-bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Payton Pritchard,Assists,5.0,OVER,DNP,PUSH,57.45,Washington Wizards @ Boston Celtics
-bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Tristan da Silva,Rebounds,4.0,OVER,1.0,MISS,56.84,Cleveland Cavaliers @ Orlando Magic
-bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Khaman Maluach,Pts+Rebs,15.5,OVER,22.0,HIT,56.82,Phoenix Suns @ Detroit Pistons
+bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Victor Wembanyama,3-PT Made,2.0,UNDER,2.0,PUSH,64.29,San Antonio Spurs @ Toronto Raptors
+bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Brayden Burries,Rebounds,5.0,OVER,3.0,MISS,59.08,Milwaukee Bucks @ Houston Rockets
+bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Brandon Ingram,Rebounds,5.0,OVER,4.0,MISS,57.92,Los Angeles Clippers @ Charlotte Hornets
+bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Payton Pritchard,Assists,5.0,OVER,DNP,PUSH,57.45,Washington Wizards @ Boston Celtics
+bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Tristan da Silva,Rebounds,4.0,OVER,1.0,MISS,56.84,Cleveland Cavaliers @ Orlando Magic
+bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Khaman Maluach,Pts+Rebs,15.5,OVER,22.0,HIT,56.82,Phoenix Suns @ Detroit Pistons

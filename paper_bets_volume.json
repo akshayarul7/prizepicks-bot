@@ -2915,7 +2915,7 @@
           "line": 5.0,
           "choice": "UNDER",
           "actual_result": 5.0,
-          "status": "PENDING",
+          "status": "PUSH",
           "edge_percent": 58.89
         },
         {
@@ -2951,7 +2951,7 @@
           "line": 5.0,
           "choice": "OVER",
           "actual_result": 1.0,
-          "status": "PENDING",
+          "status": "MISS",
           "edge_percent": 57.92
         },
         {
@@ -2979,9 +2979,9 @@
           "edge_percent": 57.92
         }
       ],
-      "status": "PENDING",
+      "status": "LOST",
       "return_payout": 0.0,
-      "net_profit": 0.0,
+      "net_profit": -10.0,
       "payout_multiplier": 0.0,
       "slip_number": 34,
       "discord_message_id": "1582924140887806104"
@@ -3102,8 +3102,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "OVER",
-          "actual_result": 0.0,
-          "status": "PENDING",
+          "actual_result": 3.0,
+          "status": "MISS",
           "edge_percent": 59.08
         },
         {
@@ -3155,9 +3155,9 @@
           "edge_percent": 56.82
         }
       ],
-      "status": "PENDING",
+      "status": "LOST",
       "return_payout": 0.0,
-      "net_profit": 0.0,
+      "net_profit": -10.0,
       "payout_multiplier": 0.0,
       "slip_number": 36,
       "discord_message_id": "1582924679662936185"
