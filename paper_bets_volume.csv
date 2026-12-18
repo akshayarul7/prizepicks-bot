@@ -215,9 +215,9 @@ bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Payton Pritchard,Assists,5.0,OVER,DNP,PUSH,57.45,Washington Wizards @ Boston Celtics
 bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Tristan da Silva,Rebounds,4.0,OVER,1.0,MISS,56.84,Cleveland Cavaliers @ Orlando Magic
 bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Khaman Maluach,Pts+Rebs,15.5,OVER,22.0,HIT,56.82,Phoenix Suns @ Detroit Pistons
-93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Deni Avdija,Assists,7.0,UNDER,,PENDING,58.56,Portland Trail Blazers @ Indiana Pacers
-93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Christian Braun,Rebounds,5.0,UNDER,,PENDING,58.41,Atlanta Hawks @ Denver Nuggets
-93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Caleb Martin,Rebounds,4.0,OVER,,PENDING,56.89,Dallas Mavericks @ Philadelphia 76ers
-93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Jaylen Brown,Rebounds,5.0,UNDER,,PENDING,56.89,Dallas Mavericks @ Philadelphia 76ers
-93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Kingston Flemings,Rebounds,4.0,UNDER,,PENDING,56.84,Atlanta Hawks @ Denver Nuggets
-93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Morez Johnson Jr.,Rebounds,6.0,OVER,,PENDING,56.41,Dallas Mavericks @ Philadelphia 76ers
+93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Deni Avdija,Assists,7.0,UNDER,7.0,PUSH,58.56,Portland Trail Blazers @ Indiana Pacers
+93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Christian Braun,Rebounds,5.0,UNDER,3.0,HIT,58.41,Atlanta Hawks @ Denver Nuggets
+93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Caleb Martin,Rebounds,4.0,OVER,3.0,MISS,56.89,Dallas Mavericks @ Philadelphia 76ers
+93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Jaylen Brown,Rebounds,5.0,UNDER,3.0,HIT,56.89,Dallas Mavericks @ Philadelphia 76ers
+93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Kingston Flemings,Rebounds,4.0,UNDER,6.0,MISS,56.84,Atlanta Hawks @ Denver Nuggets
+93b2bb7d,2026-12-17 12:13:43 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Morez Johnson Jr.,Rebounds,6.0,OVER,2.0,MISS,56.41,Dallas Mavericks @ Philadelphia 76ers
