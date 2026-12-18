@@ -17,5 +17,47 @@
     ],
     "unique_575_count": 3,
     "unique_550_count": 4
+  },
+  "2026-12-18": {
+    "scans_today": 1,
+    "last_scan_time_pt": "02:15 PM PT",
+    "peak_575_count": 6,
+    "unique_575_keys": [
+      "Daniss Jenkins|Assists|5.0|UNDER",
+      "Danny Wolf|Rebounds|5.0|OVER",
+      "Dylan Harper|Rebounds|5.0|UNDER",
+      "Immanuel Quickley|Rebounds|4.0|OVER",
+      "Matas Buzelis|Rebounds|5.0|UNDER",
+      "Paul George|Assists|4.0|UNDER"
+    ],
+    "peak_550_count": 24,
+    "unique_550_keys": [
+      "Ajay Mitchell|Assists|4.0|UNDER",
+      "Bilal Coulibaly|Rebounds|3.0|OVER",
+      "Brandin Podziemski|Rebs+Asts|9.5|UNDER",
+      "Brandon Ingram|Rebounds|5.0|OVER",
+      "Daniss Jenkins|Assists|5.0|UNDER",
+      "Danny Wolf|Rebounds|5.0|OVER",
+      "Derrick White|Assists|5.0|UNDER",
+      "Devin Booker|Assists|5.0|OVER",
+      "Domantas Sabonis|Assists|4.0|UNDER",
+      "Dylan Harper|Rebounds|5.0|UNDER",
+      "Immanuel Quickley|Rebounds|4.0|OVER",
+      "Jeremiah Fears|Rebounds|4.0|UNDER",
+      "Jordan Goodwin|Rebounds|5.0|OVER",
+      "Josh Hart|Rebounds|7.0|UNDER",
+      "Kyshawn George|Assists|4.0|UNDER",
+      "Matas Buzelis|Rebounds|5.0|UNDER",
+      "Max Strus|Rebounds|5.0|UNDER",
+      "Paul George|Assists|4.0|UNDER",
+      "Payton Pritchard|Assists|4.0|UNDER",
+      "Tari Eason|Rebounds|5.0|UNDER",
+      "Tobias Harris|Rebounds|4.0|OVER",
+      "Tre Jones|Assists|4.0|UNDER",
+      "Trey Murphy III|Rebounds|4.0|OVER",
+      "Yaxel Lendeborg|Assists|5.0|UNDER"
+    ],
+    "unique_575_count": 6,
+    "unique_550_count": 24
   }
 }
