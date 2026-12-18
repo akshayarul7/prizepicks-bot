@@ -139,6 +139,8 @@ def update_active_slips_live():
         for slip in pending_slips:
             updated_any = False
             for leg in slip.get("legs", []):
+                if leg.get("status") in ["HIT", "MISS", "PUSH"]:
+                    continue
                 pname = leg.get("player_name")
                 stat_type = leg.get("stat_type")
 

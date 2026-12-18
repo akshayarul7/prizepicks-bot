@@ -405,13 +405,24 @@ def auto_settle_pending_slips(
 
     for slip in pending_slips:
         slip_target_date = date_str or slip.get("date_placed", "")[:10].replace("-", "").strip()[:8]
-        summaries = fetch_espn_boxscore_data(sport="basketball", league="nba", date_str=slip_target_date)
+        extra = None
+        if not date_str and len(slip_target_date) == 8:
+            try:
+                base_dt = datetime.datetime.strptime(slip_target_date, "%Y%m%d")
+                next_dt = (base_dt + datetime.timedelta(days=1)).strftime("%Y%m%d")
+                extra = [next_dt]
+            except Exception:
+                extra = None
+        summaries = fetch_espn_boxscore_data(sport="basketball", league="nba", date_str=slip_target_date, extra_dates=extra)
         if not summaries:
             continue
 
         player_stats, completed_games_teams = parse_player_stats_from_summaries(summaries)
 
         for leg in slip.get("legs", []):
+            # Preserve legs already settled on an earlier date (multi-day slips)
+            if leg.get("status") in ["HIT", "MISS", "PUSH"]:
+                continue
             # Allow final box score to overwrite any mid-game in-progress snapshots
             p_name = leg["player_name"]
             norm_p = normalize_player_name(p_name)

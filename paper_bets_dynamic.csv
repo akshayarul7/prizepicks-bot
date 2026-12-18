@@ -1,4 +1,4 @@
 Slip ID,Date Placed,Strategy,Slip Type,Stake ($),Slip Status,Payout ($),Net Profit ($),Leg #,Player,Stat Type,Line,Choice,Actual Result,Leg Status,Edge %,Game
-0997cd36,2026-12-15 03:15:46 PM PT,dynamic_575_v1,power_3,10.0,PENDING,0.0,0.0,1,Victor Wembanyama,Assists,3.0,OVER,3.0,MISS,61.16,San Antonio Spurs @ Cleveland Cavaliers
-0997cd36,2026-12-15 03:15:46 PM PT,dynamic_575_v1,power_3,10.0,PENDING,0.0,0.0,2,Devin Booker,Assists,5.0,UNDER,4.0,PENDING,59.56,Phoenix Suns @ Detroit Pistons
-0997cd36,2026-12-15 03:15:46 PM PT,dynamic_575_v1,power_3,10.0,PENDING,0.0,0.0,3,Peyton Watson,Rebounds,4.0,OVER,4.0,MISS,59.46,San Antonio Spurs @ Cleveland Cavaliers
+0997cd36,2026-12-15 03:15:46 PM PT,dynamic_575_v1,power_3,10.0,LOST,0.0,-10.0,1,Victor Wembanyama,Assists,3.0,OVER,1.0,MISS,61.16,San Antonio Spurs @ Cleveland Cavaliers
+0997cd36,2026-12-15 03:15:46 PM PT,dynamic_575_v1,power_3,10.0,LOST,0.0,-10.0,2,Devin Booker,Assists,5.0,UNDER,4.0,HIT,59.56,Phoenix Suns @ Detroit Pistons
+0997cd36,2026-12-15 03:15:46 PM PT,dynamic_575_v1,power_3,10.0,LOST,0.0,-10.0,3,Peyton Watson,Rebounds,4.0,OVER,2.0,MISS,59.46,San Antonio Spurs @ Cleveland Cavaliers
