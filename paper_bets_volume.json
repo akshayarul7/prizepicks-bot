@@ -3337,6 +3337,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 38,
       "discord_message_id": "1583529843134308659"
+    },
+    {
+      "id": "0d9f0f64",
+      "date_placed": "2026-12-18 09:42:19 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #2 for 2026-12-18. Avg win rate: 58.00%.",
+      "legs": [
+        {
+          "leg_id": "1ff841",
+          "player_name": "Jusuf Nurki\u0107",
+          "sport": "NBA",
+          "game": "Utah Jazz @ Boston Celtics",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "da94ed",
+          "player_name": "Matas Buzelis",
+          "sport": "NBA",
+          "game": "Chicago Bulls @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "7205b6",
+          "player_name": "Paul George",
+          "sport": "NBA",
+          "game": "Utah Jazz @ Boston Celtics",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "b79d34",
+          "player_name": "Darius Garland",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ Miami Heat",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.46
+        },
+        {
+          "leg_id": "dd871d",
+          "player_name": "Derrick White",
+          "sport": "NBA",
+          "game": "Utah Jazz @ Boston Celtics",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "281eef",
+          "player_name": "Danny Wolf",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Brooklyn Nets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.34
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 39,
+      "discord_message_id": "1583539949192355923"
     }
   ],
   "version": "1.0"
