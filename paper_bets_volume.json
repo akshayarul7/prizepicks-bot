@@ -3425,6 +3425,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 39,
       "discord_message_id": "1583539949192355923"
+    },
+    {
+      "id": "58bfce9c",
+      "date_placed": "2026-12-18 10:03:07 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #3 for 2026-12-18. Avg win rate: 58.80%.",
+      "legs": [
+        {
+          "leg_id": "4dba58",
+          "player_name": "Yaxel Lendeborg",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Toronto Raptors",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 66.09
+        },
+        {
+          "leg_id": "5de6f5",
+          "player_name": "Immanuel Quickley",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Toronto Raptors",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "b21fdd",
+          "player_name": "Josh Hart",
+          "sport": "NBA",
+          "game": "New York Knicks @ Washington Wizards",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.99
+        },
+        {
+          "leg_id": "8547be",
+          "player_name": "Kyshawn George",
+          "sport": "NBA",
+          "game": "New York Knicks @ Washington Wizards",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "9ce28d",
+          "player_name": "Trey Murphy III",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Brooklyn Nets",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "95be49",
+          "player_name": "AJ Dybantsa",
+          "sport": "NBA",
+          "game": "New York Knicks @ Washington Wizards",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.98
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 40,
+      "discord_message_id": "1583545183062982788"
     }
   ],
   "version": "1.0"
