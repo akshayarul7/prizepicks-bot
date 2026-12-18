@@ -3249,6 +3249,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 37,
       "discord_message_id": "1583215666075279375"
+    },
+    {
+      "id": "8fb7d6e9",
+      "date_placed": "2026-12-18 09:02:10 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-18. Avg win rate: 57.46%.",
+      "legs": [
+        {
+          "leg_id": "cd2633",
+          "player_name": "Brook Lopez",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ Miami Heat",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "f66d6a",
+          "player_name": "Tari Eason",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Memphis Grizzlies",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "3e44ed",
+          "player_name": "Domantas Sabonis",
+          "sport": "NBA",
+          "game": "Sacramento Kings @ New Orleans Pelicans",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "739f28",
+          "player_name": "Jordan Goodwin",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Milwaukee Bucks",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.98
+        },
+        {
+          "leg_id": "09bef3",
+          "player_name": "Tobias Harris",
+          "sport": "NBA",
+          "game": "Chicago Bulls @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "cfd42d",
+          "player_name": "Daniss Jenkins",
+          "sport": "NBA",
+          "game": "Cleveland Cavaliers @ Detroit Pistons",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 38,
+      "discord_message_id": "1583529843134308659"
     }
   ],
   "version": "1.0"

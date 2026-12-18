@@ -3060,6 +3060,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 35,
       "discord_message_id": "1583244558559477821"
+    },
+    {
+      "id": "ff980d6a",
+      "date_placed": "2026-12-18 09:02:01 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:01:39. Avg win rate: 59.61%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "ddfe94",
+          "player_name": "Devin Vassell",
+          "sport": "NBA",
+          "game": "Chicago Bulls @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.7
+        },
+        {
+          "leg_id": "040e7b",
+          "player_name": "Isaiah Stewart",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Memphis Grizzlies",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.53
+        },
+        {
+          "leg_id": "42db30",
+          "player_name": "Dylan Harper",
+          "sport": "NBA",
+          "game": "Chicago Bulls @ San Antonio Spurs",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "de08d5",
+          "player_name": "Anthony Black",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Brooklyn Nets",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "5c3379",
+          "player_name": "Ayo Dosunmu",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ Minnesota Timberwolves",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        },
+        {
+          "leg_id": "f4c476",
+          "player_name": "Jeremiah Fears",
+          "sport": "NBA",
+          "game": "Sacramento Kings @ New Orleans Pelicans",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 36,
+      "discord_message_id": "1583529812289658900"
     }
   ],
   "version": "1.0"
