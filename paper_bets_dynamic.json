@@ -139,6 +139,58 @@
       "payout_multiplier": 2.0,
       "slip_number": 2,
       "discord_message_id": "1583608861053554831"
+    },
+    {
+      "id": "c307f055",
+      "date_placed": "2026-12-19 03:15:15 PM PT",
+      "strategy": "dynamic_575_v1",
+      "slip_type": "power_3",
+      "stake": 10.0,
+      "notes": "Dynamic 57.5%+ (power_3, 3 legs) placed at 15:15:15. Avg win rate: 58.55%.",
+      "legs": [
+        {
+          "leg_id": "0704d3",
+          "player_name": "Santi Aldama",
+          "sport": "NBA",
+          "game": "Chicago Bulls @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.99
+        },
+        {
+          "leg_id": "56d5db",
+          "player_name": "Dyson Daniels",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Atlanta Hawks",
+          "stat_type": "Assists",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.82
+        },
+        {
+          "leg_id": "d7209e",
+          "player_name": "Desmond Bane",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Atlanta Hawks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.83
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 3,
+      "discord_message_id": "1583986116128936136"
     }
   ],
   "version": "1.0"

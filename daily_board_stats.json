@@ -59,5 +59,32 @@
     ],
     "unique_575_count": 6,
     "unique_550_count": 24
+  },
+  "2026-12-19": {
+    "scans_today": 58,
+    "last_scan_time_pt": "03:15 PM PT",
+    "peak_575_count": 3,
+    "unique_575_keys": [
+      "Desmond Bane|Rebounds|4.0|UNDER",
+      "Dyson Daniels|Assists|7.0|UNDER",
+      "Grant Williams|Rebounds|4.0|UNDER",
+      "Ja Morant|Assists|6.0|UNDER",
+      "Nic Claxton|Rebounds|5.0|OVER",
+      "Santi Aldama|Rebounds|5.0|OVER"
+    ],
+    "peak_550_count": 5,
+    "unique_550_keys": [
+      "Caleb Martin|Rebounds|4.0|UNDER",
+      "Desmond Bane|Rebounds|4.0|UNDER",
+      "Dyson Daniels|Assists|7.0|UNDER",
+      "Grant Williams|Rebounds|4.0|UNDER",
+      "Ja Morant|Assists|6.0|UNDER",
+      "Jamal Murray|Rebounds|4.0|OVER",
+      "Jamal Murray|Rebounds|4.0|UNDER",
+      "Nic Claxton|Rebounds|5.0|OVER",
+      "Santi Aldama|Rebounds|5.0|OVER"
+    ],
+    "unique_575_count": 6,
+    "unique_550_count": 9
   }
 }
