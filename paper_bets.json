@@ -3078,7 +3078,7 @@
           "line": 4.0,
           "choice": "UNDER",
           "actual_result": 3.0,
-          "status": "PENDING",
+          "status": "HIT",
           "edge_percent": 61.7
         },
         {
@@ -3102,7 +3102,7 @@
           "line": 5.0,
           "choice": "UNDER",
           "actual_result": 4.0,
-          "status": "PENDING",
+          "status": "HIT",
           "edge_percent": 59.56
         },
         {
@@ -3142,10 +3142,10 @@
           "edge_percent": 58.41
         }
       ],
-      "status": "PENDING",
-      "return_payout": 0.0,
-      "net_profit": 0.0,
-      "payout_multiplier": 0.0,
+      "status": "WON",
+      "return_payout": 15.0,
+      "net_profit": 5.0,
+      "payout_multiplier": 1.5,
       "slip_number": 36,
       "discord_message_id": "1583529812289658900"
     }
