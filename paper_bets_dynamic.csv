@@ -2,9 +2,9 @@ Slip ID,Date Placed,Strategy,Slip Type,Stake ($),Slip Status,Payout ($),Net Prof
 0997cd36,2026-12-15 03:15:46 PM PT,dynamic_575_v1,power_3,10.0,LOST,0.0,-10.0,1,Victor Wembanyama,Assists,3.0,OVER,1.0,MISS,61.16,San Antonio Spurs @ Cleveland Cavaliers
 0997cd36,2026-12-15 03:15:46 PM PT,dynamic_575_v1,power_3,10.0,LOST,0.0,-10.0,2,Devin Booker,Assists,5.0,UNDER,4.0,HIT,59.56,Phoenix Suns @ Detroit Pistons
 0997cd36,2026-12-15 03:15:46 PM PT,dynamic_575_v1,power_3,10.0,LOST,0.0,-10.0,3,Peyton Watson,Rebounds,4.0,OVER,2.0,MISS,59.46,San Antonio Spurs @ Cleveland Cavaliers
-55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,1,Danny Wolf,Rebounds,5.0,OVER,,PENDING,60.68,Orlando Magic @ Brooklyn Nets
-55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,2,Matas Buzelis,Rebounds,5.0,UNDER,,PENDING,60.56,Chicago Bulls @ San Antonio Spurs
-55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,3,Paul George,Assists,4.0,UNDER,,PENDING,59.46,Utah Jazz @ Boston Celtics
-55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,4,Immanuel Quickley,Rebounds,4.0,OVER,,PENDING,58.97,Golden State Warriors @ Toronto Raptors
-55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,5,Dylan Harper,Rebounds,5.0,UNDER,,PENDING,58.3,Chicago Bulls @ San Antonio Spurs
-55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,6,Daniss Jenkins,Assists,5.0,UNDER,,PENDING,57.83,Cleveland Cavaliers @ Detroit Pistons
+55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,1,Danny Wolf,Rebounds,5.0,OVER,7.0,HIT,60.68,Orlando Magic @ Brooklyn Nets
+55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,2,Matas Buzelis,Rebounds,5.0,UNDER,2.0,PENDING,60.56,Chicago Bulls @ San Antonio Spurs
+55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,3,Paul George,Assists,4.0,UNDER,1.0,HIT,59.46,Utah Jazz @ Boston Celtics
+55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,4,Immanuel Quickley,Rebounds,4.0,OVER,1.0,MISS,58.97,Golden State Warriors @ Toronto Raptors
+55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,5,Dylan Harper,Rebounds,5.0,UNDER,3.0,PENDING,58.3,Chicago Bulls @ San Antonio Spurs
+55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,6,Daniss Jenkins,Assists,5.0,UNDER,5.0,PUSH,57.83,Cleveland Cavaliers @ Detroit Pistons

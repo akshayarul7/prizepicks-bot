@@ -209,9 +209,9 @@ e87555f3,2026-12-17 02:08:33 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,3
 e87555f3,2026-12-17 02:08:33 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,4,Jaylen Brown,Rebounds,5.0,UNDER,3.0,HIT,56.89,Dallas Mavericks @ Philadelphia 76ers
 e87555f3,2026-12-17 02:08:33 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,5,Kelly Oubre Jr.,Rebounds,4.0,OVER,3.0,MISS,56.89,Portland Trail Blazers @ Indiana Pacers
 e87555f3,2026-12-17 02:08:33 PM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,6,VJ Edgecombe,Rebounds,5.0,OVER,5.0,PUSH,56.4,Dallas Mavericks @ Philadelphia 76ers
-ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,Devin Vassell,Rebounds,4.0,UNDER,,PENDING,61.7,Chicago Bulls @ San Antonio Spurs
-ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,2,Isaiah Stewart,Rebounds,4.0,OVER,,PENDING,60.53,Houston Rockets @ Memphis Grizzlies
-ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,3,Dylan Harper,Assists,5.0,UNDER,,PENDING,59.56,Chicago Bulls @ San Antonio Spurs
-ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Anthony Black,Rebounds,4.0,OVER,,PENDING,58.89,Orlando Magic @ Brooklyn Nets
-ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Ayo Dosunmu,Assists,4.0,UNDER,,PENDING,58.59,Los Angeles Lakers @ Minnesota Timberwolves
-ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,6,Jeremiah Fears,Rebounds,4.0,UNDER,,PENDING,58.41,Sacramento Kings @ New Orleans Pelicans
+ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,Devin Vassell,Rebounds,4.0,UNDER,3.0,PENDING,61.7,Chicago Bulls @ San Antonio Spurs
+ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,2,Isaiah Stewart,Rebounds,4.0,OVER,3.0,PENDING,60.53,Houston Rockets @ Memphis Grizzlies
+ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,3,Dylan Harper,Assists,5.0,UNDER,4.0,PENDING,59.56,Chicago Bulls @ San Antonio Spurs
+ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Anthony Black,Rebounds,4.0,OVER,5.0,PENDING,58.89,Orlando Magic @ Brooklyn Nets
+ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Ayo Dosunmu,Assists,4.0,UNDER,4.0,PENDING,58.59,Los Angeles Lakers @ Minnesota Timberwolves
+ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,6,Jeremiah Fears,Rebounds,4.0,UNDER,7.0,PENDING,58.41,Sacramento Kings @ New Orleans Pelicans
