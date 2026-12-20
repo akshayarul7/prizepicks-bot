@@ -8,6 +8,6 @@ Slip ID,Date Placed,Strategy,Slip Type,Stake ($),Slip Status,Payout ($),Net Prof
 55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,WON,20.0,10.0,4,Immanuel Quickley,Rebounds,4.0,OVER,1.0,MISS,58.97,Golden State Warriors @ Toronto Raptors
 55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,WON,20.0,10.0,5,Dylan Harper,Rebounds,5.0,UNDER,3.0,HIT,58.3,Chicago Bulls @ San Antonio Spurs
 55e7d78e,2026-12-18 02:16:08 PM PT,dynamic_575_v1,flex_6,10.0,WON,20.0,10.0,6,Daniss Jenkins,Assists,5.0,UNDER,5.0,PUSH,57.83,Cleveland Cavaliers @ Detroit Pistons
-c307f055,2026-12-19 03:15:15 PM PT,dynamic_575_v1,power_3,10.0,PENDING,0.0,0.0,1,Santi Aldama,Rebounds,5.0,OVER,,PENDING,58.99,Chicago Bulls @ Dallas Mavericks
-c307f055,2026-12-19 03:15:15 PM PT,dynamic_575_v1,power_3,10.0,PENDING,0.0,0.0,2,Dyson Daniels,Assists,7.0,UNDER,,PENDING,58.82,Orlando Magic @ Atlanta Hawks
-c307f055,2026-12-19 03:15:15 PM PT,dynamic_575_v1,power_3,10.0,PENDING,0.0,0.0,3,Desmond Bane,Rebounds,4.0,UNDER,,PENDING,57.83,Orlando Magic @ Atlanta Hawks
+c307f055,2026-12-19 03:15:15 PM PT,dynamic_575_v1,power_3,10.0,WON,30.0,20.0,1,Santi Aldama,Rebounds,5.0,OVER,8.0,HIT,58.99,Chicago Bulls @ Dallas Mavericks
+c307f055,2026-12-19 03:15:15 PM PT,dynamic_575_v1,power_3,10.0,WON,30.0,20.0,2,Dyson Daniels,Assists,7.0,UNDER,7.0,PUSH,58.82,Orlando Magic @ Atlanta Hawks
+c307f055,2026-12-19 03:15:15 PM PT,dynamic_575_v1,power_3,10.0,WON,30.0,20.0,3,Desmond Bane,Rebounds,4.0,UNDER,2.0,HIT,57.83,Orlando Magic @ Atlanta Hawks
