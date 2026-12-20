@@ -3513,6 +3513,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 40,
       "discord_message_id": "1583545183062982788"
+    },
+    {
+      "id": "2deba75d",
+      "date_placed": "2026-12-20 10:52:41 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-20. Avg win rate: 57.10%.",
+      "legs": [
+        {
+          "leg_id": "d34078",
+          "player_name": "Charles Bassey",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Milwaukee Bucks",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.3
+        },
+        {
+          "leg_id": "6562db",
+          "player_name": "Kevin Durant",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Toronto Raptors",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.3
+        },
+        {
+          "leg_id": "4f1d54",
+          "player_name": "Oso Ighodaro",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Memphis Grizzlies",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.26
+        },
+        {
+          "leg_id": "36d9c2",
+          "player_name": "Cam Spencer",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Memphis Grizzlies",
+          "stat_type": "Assists",
+          "line": 7.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.0
+        },
+        {
+          "leg_id": "c88853",
+          "player_name": "AJ Dybantsa",
+          "sport": "NBA",
+          "game": "Washington Wizards @ Brooklyn Nets",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.93
+        },
+        {
+          "leg_id": "440f03",
+          "player_name": "Mikel Brown Jr.",
+          "sport": "NBA",
+          "game": "Washington Wizards @ Brooklyn Nets",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.82
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 41,
+      "discord_message_id": "1584282430313992233"
     }
   ],
   "version": "1.0"
