@@ -86,5 +86,40 @@
     ],
     "unique_575_count": 6,
     "unique_550_count": 9
+  },
+  "2026-12-20": {
+    "scans_today": 1,
+    "last_scan_time_pt": "09:02 AM PT",
+    "peak_575_count": 6,
+    "unique_575_keys": [
+      "Brandin Podziemski|Assists|4.0|OVER",
+      "Danny Wolf|Rebounds|6.0|UNDER",
+      "Dylan Harper|Assists|5.0|UNDER",
+      "Jeremiah Fears|Assists|4.0|OVER",
+      "Kyshawn George|Assists|4.0|OVER",
+      "RJ Barrett|Rebounds|6.0|UNDER"
+    ],
+    "peak_550_count": 17,
+    "unique_550_keys": [
+      "Brandin Podziemski|Assists|4.0|OVER",
+      "Cam Spencer|Assists|7.0|OVER",
+      "Danny Wolf|Rebounds|6.0|UNDER",
+      "Dylan Harper|Assists|5.0|UNDER",
+      "Fred VanVleet|Assists|5.0|UNDER",
+      "Isaiah Hartenstein|Assists|4.0|UNDER",
+      "Jalen Green|Rebounds|4.0|UNDER",
+      "Jayson Tatum|Assists|6.0|UNDER",
+      "Jeremiah Fears|Assists|4.0|OVER",
+      "Kelly Oubre Jr.|Rebounds|4.0|OVER",
+      "Kevin Durant|Rebounds|5.0|UNDER",
+      "Kyshawn George|Assists|4.0|OVER",
+      "Oso Ighodaro|Rebounds|4.0|OVER",
+      "RJ Barrett|Rebounds|6.0|UNDER",
+      "Ryan Rollins|Rebounds|4.0|UNDER",
+      "Tyler Herro|Rebounds|4.0|UNDER",
+      "Zion Williamson|Rebs+Asts|9.0|UNDER"
+    ],
+    "unique_575_count": 6,
+    "unique_550_count": 17
   }
 }

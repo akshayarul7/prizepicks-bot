@@ -3148,6 +3148,94 @@
       "payout_multiplier": 1.5,
       "slip_number": 36,
       "discord_message_id": "1583529812289658900"
+    },
+    {
+      "id": "d1fa87ed",
+      "date_placed": "2026-12-20 09:02:37 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:02:18. Avg win rate: 59.18%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "65b97a",
+          "player_name": "RJ Barrett",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Toronto Raptors",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 64.03
+        },
+        {
+          "leg_id": "6cec9c",
+          "player_name": "Jeremiah Fears",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ New Orleans Pelicans",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "b4e36e",
+          "player_name": "Brandin Podziemski",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Milwaukee Bucks",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "eac78a",
+          "player_name": "Kyshawn George",
+          "sport": "NBA",
+          "game": "Washington Wizards @ Brooklyn Nets",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.3
+        },
+        {
+          "leg_id": "45b214",
+          "player_name": "Danny Wolf",
+          "sport": "NBA",
+          "game": "Washington Wizards @ Brooklyn Nets",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.01
+        },
+        {
+          "leg_id": "1b9f8d",
+          "player_name": "Dylan Harper",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ New Orleans Pelicans",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.93
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 37,
+      "discord_message_id": "1584254744040571001"
     }
   ],
   "version": "1.0"

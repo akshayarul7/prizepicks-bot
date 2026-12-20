@@ -11,3 +11,9 @@ Slip ID,Date Placed,Strategy,Slip Type,Stake ($),Slip Status,Payout ($),Net Prof
 c307f055,2026-12-19 03:15:15 PM PT,dynamic_575_v1,power_3,10.0,WON,30.0,20.0,1,Santi Aldama,Rebounds,5.0,OVER,8.0,HIT,58.99,Chicago Bulls @ Dallas Mavericks
 c307f055,2026-12-19 03:15:15 PM PT,dynamic_575_v1,power_3,10.0,WON,30.0,20.0,2,Dyson Daniels,Assists,7.0,UNDER,7.0,PUSH,58.82,Orlando Magic @ Atlanta Hawks
 c307f055,2026-12-19 03:15:15 PM PT,dynamic_575_v1,power_3,10.0,WON,30.0,20.0,3,Desmond Bane,Rebounds,4.0,UNDER,2.0,HIT,57.83,Orlando Magic @ Atlanta Hawks
+a020c0b3,2026-12-20 09:02:46 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,1,RJ Barrett,Rebounds,6.0,UNDER,,PENDING,64.03,Houston Rockets @ Toronto Raptors
+a020c0b3,2026-12-20 09:02:46 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,2,Jeremiah Fears,Assists,4.0,OVER,,PENDING,58.41,San Antonio Spurs @ New Orleans Pelicans
+a020c0b3,2026-12-20 09:02:46 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,3,Brandin Podziemski,Assists,4.0,OVER,,PENDING,58.41,Golden State Warriors @ Milwaukee Bucks
+a020c0b3,2026-12-20 09:02:46 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,4,Kyshawn George,Assists,4.0,OVER,,PENDING,58.3,Washington Wizards @ Brooklyn Nets
+a020c0b3,2026-12-20 09:02:46 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,5,Danny Wolf,Rebounds,6.0,UNDER,,PENDING,58.01,Washington Wizards @ Brooklyn Nets
+a020c0b3,2026-12-20 09:02:46 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,6,Dylan Harper,Assists,5.0,UNDER,,PENDING,57.93,San Antonio Spurs @ New Orleans Pelicans
