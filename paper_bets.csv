@@ -215,9 +215,9 @@ ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,WON,15.0,5.0,3,D
 ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,WON,15.0,5.0,4,Anthony Black,Rebounds,4.0,OVER,5.0,HIT,58.89,Orlando Magic @ Brooklyn Nets
 ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,WON,15.0,5.0,5,Ayo Dosunmu,Assists,4.0,UNDER,4.0,PUSH,58.59,Los Angeles Lakers @ Minnesota Timberwolves
 ff980d6a,2026-12-18 09:02:01 AM PT,automated_ev_bot,flex_6,10.0,WON,15.0,5.0,6,Jeremiah Fears,Rebounds,4.0,UNDER,7.0,MISS,58.41,Sacramento Kings @ New Orleans Pelicans
-d1fa87ed,2026-12-20 09:02:37 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,RJ Barrett,Rebounds,6.0,UNDER,,PENDING,64.03,Houston Rockets @ Toronto Raptors
+d1fa87ed,2026-12-20 09:02:37 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,RJ Barrett,Rebounds,6.0,UNDER,9.0,MISS,64.03,Houston Rockets @ Toronto Raptors
 d1fa87ed,2026-12-20 09:02:37 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,2,Jeremiah Fears,Assists,4.0,OVER,,PENDING,58.41,San Antonio Spurs @ New Orleans Pelicans
 d1fa87ed,2026-12-20 09:02:37 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,3,Brandin Podziemski,Assists,4.0,OVER,,PENDING,58.41,Golden State Warriors @ Milwaukee Bucks
-d1fa87ed,2026-12-20 09:02:37 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Kyshawn George,Assists,4.0,OVER,,PENDING,58.3,Washington Wizards @ Brooklyn Nets
-d1fa87ed,2026-12-20 09:02:37 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Danny Wolf,Rebounds,6.0,UNDER,,PENDING,58.01,Washington Wizards @ Brooklyn Nets
+d1fa87ed,2026-12-20 09:02:37 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Kyshawn George,Assists,4.0,OVER,1.0,MISS,58.3,Washington Wizards @ Brooklyn Nets
+d1fa87ed,2026-12-20 09:02:37 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Danny Wolf,Rebounds,6.0,UNDER,3.0,HIT,58.01,Washington Wizards @ Brooklyn Nets
 d1fa87ed,2026-12-20 09:02:37 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,6,Dylan Harper,Assists,5.0,UNDER,,PENDING,57.93,San Antonio Spurs @ New Orleans Pelicans
