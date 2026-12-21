@@ -3777,6 +3777,93 @@
       "payout_multiplier": 0.0,
       "slip_number": 43,
       "discord_message_id": "1584417810543808743"
+    },
+    {
+      "id": "1fbe4497",
+      "date_placed": "2026-12-21 10:19:35 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-21. Avg win rate: 57.01%.",
+      "legs": [
+        {
+          "leg_id": "8bd0d9",
+          "player_name": "Mikal Bridges",
+          "sport": "NBA",
+          "game": "New York Knicks @ Cleveland Cavaliers",
+          "stat_type": "3-PT Made",
+          "line": 2.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.29
+        },
+        {
+          "leg_id": "be6734",
+          "player_name": "Dylan Harper",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "4d2758",
+          "player_name": "Dejounte Murray",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "6f26e3",
+          "player_name": "Matas Buzelis",
+          "sport": "NBA",
+          "game": "Chicago Bulls @ Miami Heat",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.34
+        },
+        {
+          "leg_id": "ba2a73",
+          "player_name": "Donovan Mitchell",
+          "sport": "NBA",
+          "game": "New York Knicks @ Cleveland Cavaliers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.34
+        },
+        {
+          "leg_id": "9a8e02",
+          "player_name": "Jake LaRavia",
+          "sport": "NBA",
+          "game": "Indiana Pacers @ Los Angeles Lakers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.34
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 44
     }
   ],
   "version": "1.0"
