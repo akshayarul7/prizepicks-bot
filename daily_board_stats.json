@@ -123,23 +123,27 @@
     "unique_550_count": 17
   },
   "2026-12-21": {
-    "scans_today": 14,
-    "last_scan_time_pt": "10:19 AM PT",
-    "peak_575_count": 5,
+    "scans_today": 26,
+    "last_scan_time_pt": "11:30 AM PT",
+    "peak_575_count": 7,
     "unique_575_keys": [
+      "Ayo Dosunmu|Rebounds|4.0|OVER",
       "Brandon Miller|Rebounds|5.0|UNDER",
+      "Dejounte Murray|Rebounds|4.0|OVER",
       "Dylan Harper|Rebounds|5.0|OVER",
       "Jaden McDaniels|Rebounds|6.0|UNDER",
+      "Josh Hart|Assists|6.0|UNDER",
       "Mikal Bridges|3-PT Made|2.0|UNDER",
       "Tristan da Silva|3-PT Made|3.0|UNDER",
       "Zion Williamson|Rebounds|5.0|OVER"
     ],
-    "peak_550_count": 14,
+    "peak_550_count": 16,
     "unique_550_keys": [
       "Austin Reaves|Assists|5.0|OVER",
       "Austin Reaves|Rebounds|4.0|OVER",
       "Ayo Dosunmu|Rebounds|4.0|OVER",
       "Brandon Miller|Rebounds|5.0|UNDER",
+      "Dean Wade|Rebounds|4.0|UNDER",
       "Dejounte Murray|Rebounds|4.0|OVER",
       "Donovan Mitchell|Rebounds|4.0|OVER",
       "Dylan Harper|Rebounds|5.0|OVER",
@@ -154,7 +158,7 @@
       "Tristan da Silva|3-PT Made|3.0|UNDER",
       "Zion Williamson|Rebounds|5.0|OVER"
     ],
-    "unique_575_count": 6,
-    "unique_550_count": 17
+    "unique_575_count": 9,
+    "unique_550_count": 18
   }
 }

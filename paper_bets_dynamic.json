@@ -279,6 +279,93 @@
       "payout_multiplier": 0.0,
       "slip_number": 4,
       "discord_message_id": "1584254757781114951"
+    },
+    {
+      "id": "f01c0c95",
+      "date_placed": "2026-12-21 11:30:54 AM PT",
+      "strategy": "dynamic_575_v1",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Dynamic 57.5%+ (flex_6, 6 legs) placed at 11:30:54. Avg win rate: 58.84%.",
+      "legs": [
+        {
+          "leg_id": "8f9ba0",
+          "player_name": "Tristan da Silva",
+          "sport": "NBA",
+          "game": "Sacramento Kings @ Orlando Magic",
+          "stat_type": "3-PT Made",
+          "line": 3.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.29
+        },
+        {
+          "leg_id": "a45755",
+          "player_name": "Josh Hart",
+          "sport": "NBA",
+          "game": "New York Knicks @ Cleveland Cavaliers",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.08
+        },
+        {
+          "leg_id": "1b14c8",
+          "player_name": "Ayo Dosunmu",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "ee7091",
+          "player_name": "Dejounte Murray",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "2a826d",
+          "player_name": "Dylan Harper",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "50bbca",
+          "player_name": "Zion Williamson",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ New Orleans Pelicans",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 5
     }
   ],
   "version": "1.0"
