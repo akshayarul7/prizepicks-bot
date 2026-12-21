@@ -3864,6 +3864,93 @@
       "net_profit": 0.0,
       "payout_multiplier": 0.0,
       "slip_number": 44
+    },
+    {
+      "id": "ee82575b",
+      "date_placed": "2026-12-21 02:28:33 PM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #2 for 2026-12-21. Avg win rate: 57.86%.",
+      "legs": [
+        {
+          "leg_id": "41cfee",
+          "player_name": "Sam Merrill",
+          "sport": "NBA",
+          "game": "New York Knicks @ Cleveland Cavaliers",
+          "stat_type": "3-PT Made",
+          "line": 2.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 62.69
+        },
+        {
+          "leg_id": "eb85eb",
+          "player_name": "Ayo Dosunmu",
+          "sport": "NBA",
+          "game": "Phoenix Suns @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.83
+        },
+        {
+          "leg_id": "f5a75a",
+          "player_name": "Kevin Porter Jr.",
+          "sport": "NBA",
+          "game": "Sacramento Kings @ Orlando Magic",
+          "stat_type": "Rebs+Asts",
+          "line": 8.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.06
+        },
+        {
+          "leg_id": "a695d7",
+          "player_name": "Jaylen Brown",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Charlotte Hornets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.89
+        },
+        {
+          "leg_id": "5161d9",
+          "player_name": "Michael Porter Jr.",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ New Orleans Pelicans",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.41
+        },
+        {
+          "leg_id": "211d72",
+          "player_name": "Dean Wade",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Charlotte Hornets",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.26
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 45
     }
   ],
   "version": "1.0"
