@@ -239,21 +239,21 @@ bc513739,2026-12-16 10:31:23 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 58bfce9c,2026-12-18 10:03:07 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Kyshawn George,Assists,4.0,UNDER,6.0,MISS,56.84,New York Knicks @ Washington Wizards
 58bfce9c,2026-12-18 10:03:07 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Trey Murphy III,Rebounds,4.0,OVER,5.0,HIT,56.84,Orlando Magic @ Brooklyn Nets
 58bfce9c,2026-12-18 10:03:07 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,AJ Dybantsa,Rebounds,7.0,OVER,6.0,MISS,55.98,New York Knicks @ Washington Wizards
-2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Charles Bassey,Rebounds,7.0,OVER,,PENDING,60.3,Golden State Warriors @ Milwaukee Bucks
-2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Kevin Durant,Rebounds,5.0,UNDER,1.0,HIT,58.3,Houston Rockets @ Toronto Raptors
-2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Oso Ighodaro,Rebounds,4.0,OVER,7.0,HIT,56.26,Phoenix Suns @ Memphis Grizzlies
-2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Cam Spencer,Assists,7.0,OVER,7.0,PUSH,56.0,Phoenix Suns @ Memphis Grizzlies
-2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,AJ Dybantsa,Rebounds,7.0,UNDER,9.0,MISS,55.93,Washington Wizards @ Brooklyn Nets
-2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Mikel Brown Jr.,Assists,4.0,OVER,4.0,PUSH,55.82,Washington Wizards @ Brooklyn Nets
-a7d32875,2026-12-20 11:32:30 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Tyler Herro,Rebounds,4.0,UNDER,,PENDING,60.05,Golden State Warriors @ Milwaukee Bucks
+2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,1,Charles Bassey,Rebounds,7.0,OVER,13.0,HIT,60.3,Golden State Warriors @ Milwaukee Bucks
+2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,2,Kevin Durant,Rebounds,5.0,UNDER,1.0,HIT,58.3,Houston Rockets @ Toronto Raptors
+2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,3,Oso Ighodaro,Rebounds,4.0,OVER,7.0,HIT,56.26,Phoenix Suns @ Memphis Grizzlies
+2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,4,Cam Spencer,Assists,7.0,OVER,7.0,PUSH,56.0,Phoenix Suns @ Memphis Grizzlies
+2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,5,AJ Dybantsa,Rebounds,7.0,UNDER,9.0,MISS,55.93,Washington Wizards @ Brooklyn Nets
+2deba75d,2026-12-20 10:52:41 AM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,6,Mikel Brown Jr.,Assists,4.0,OVER,4.0,PUSH,55.82,Washington Wizards @ Brooklyn Nets
+a7d32875,2026-12-20 11:32:30 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Tyler Herro,Rebounds,4.0,UNDER,DNP,PUSH,60.05,Golden State Warriors @ Milwaukee Bucks
 a7d32875,2026-12-20 11:32:30 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Jamal Shead,Assists,6.0,UNDER,5.0,HIT,59.59,Houston Rockets @ Toronto Raptors
-a7d32875,2026-12-20 11:32:30 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Jarrett Allen,Rebounds,8.0,UNDER,1.0,PENDING,56.0,Utah Jazz @ Cleveland Cavaliers
+a7d32875,2026-12-20 11:32:30 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Jarrett Allen,Rebounds,8.0,UNDER,5.0,HIT,56.0,Utah Jazz @ Cleveland Cavaliers
 a7d32875,2026-12-20 11:32:30 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Fred VanVleet,Assists,5.0,UNDER,3.0,HIT,55.82,Houston Rockets @ Toronto Raptors
 a7d32875,2026-12-20 11:32:30 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Cedric Coward,Assists,4.0,UNDER,3.0,HIT,55.82,Phoenix Suns @ Memphis Grizzlies
-a7d32875,2026-12-20 11:32:30 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Kelly Oubre Jr.,Rebounds,4.0,OVER,,PENDING,55.77,Indiana Pacers @ Los Angeles Clippers
-fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Yves Missi,Rebounds,6.0,UNDER,,PENDING,60.18,San Antonio Spurs @ New Orleans Pelicans
-fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Zuby Ejiofor,Rebounds,4.0,OVER,,PENDING,59.46,Oklahoma City Thunder @ Atlanta Hawks
-fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Devin Vassell,Rebounds,4.0,UNDER,,PENDING,58.3,San Antonio Spurs @ New Orleans Pelicans
-fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Carter Bryant,Rebounds,4.0,UNDER,,PENDING,57.83,San Antonio Spurs @ New Orleans Pelicans
-fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,T.J. McConnell,Assists,5.0,UNDER,,PENDING,55.82,Indiana Pacers @ Los Angeles Clippers
-fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Aday Mara,Rebounds,8.5,OVER,,PENDING,55.64,Oklahoma City Thunder @ Atlanta Hawks
+a7d32875,2026-12-20 11:32:30 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Kelly Oubre Jr.,Rebounds,4.0,OVER,0.0,PENDING,55.77,Indiana Pacers @ Los Angeles Clippers
+fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Yves Missi,Rebounds,6.0,UNDER,9.0,MISS,60.18,San Antonio Spurs @ New Orleans Pelicans
+fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Zuby Ejiofor,Rebounds,4.0,OVER,1.0,MISS,59.46,Oklahoma City Thunder @ Atlanta Hawks
+fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Devin Vassell,Rebounds,4.0,UNDER,6.0,MISS,58.3,San Antonio Spurs @ New Orleans Pelicans
+fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Carter Bryant,Rebounds,4.0,UNDER,7.0,MISS,57.83,San Antonio Spurs @ New Orleans Pelicans
+fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,T.J. McConnell,Assists,5.0,UNDER,2.0,PENDING,55.82,Indiana Pacers @ Los Angeles Clippers
+fdef3af9,2026-12-20 04:04:33 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Aday Mara,Rebounds,8.5,OVER,7.0,MISS,55.64,Oklahoma City Thunder @ Atlanta Hawks
