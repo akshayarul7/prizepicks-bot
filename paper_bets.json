@@ -3314,13 +3314,13 @@
           "line": 4.0,
           "choice": "OVER",
           "actual_result": 2.0,
-          "status": "PENDING",
+          "status": "MISS",
           "edge_percent": 56.84
         }
       ],
-      "status": "PENDING",
+      "status": "LOST",
       "return_payout": 0.0,
-      "net_profit": 0.0,
+      "net_profit": -10.0,
       "payout_multiplier": 0.0,
       "slip_number": 38,
       "discord_message_id": "1584765523277643821"
