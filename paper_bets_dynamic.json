@@ -367,6 +367,70 @@
       "payout_multiplier": 0.0,
       "slip_number": 5,
       "discord_message_id": "1584748331953815594"
+    },
+    {
+      "id": "4dc10550",
+      "date_placed": "2026-12-22 01:31:05 PM PT",
+      "strategy": "dynamic_575_v1",
+      "slip_type": "flex_4",
+      "stake": 10.0,
+      "notes": "Dynamic 57.5%+ (flex_4, 4 legs) placed at 13:31:05. Avg win rate: 59.68%.",
+      "legs": [
+        {
+          "leg_id": "3136eb",
+          "player_name": "Giannis Antetokounmpo",
+          "sport": "NBA",
+          "game": "Miami Heat @ Boston Celtics",
+          "stat_type": "Points",
+          "line": 28.5,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.6
+        },
+        {
+          "leg_id": "780696",
+          "player_name": "Kyshawn George",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ Washington Wizards",
+          "stat_type": "3-PT Made",
+          "line": 2.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.0
+        },
+        {
+          "leg_id": "ede9ed",
+          "player_name": "Brandin Podziemski",
+          "sport": "NBA",
+          "game": "Dallas Mavericks @ Golden State Warriors",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        },
+        {
+          "leg_id": "2b02eb",
+          "player_name": "Immanuel Quickley",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ Washington Wizards",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.53
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 6,
+      "discord_message_id": "1585047069503127723"
     }
   ],
   "version": "1.0"
