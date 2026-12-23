@@ -4040,6 +4040,93 @@
       "net_profit": 0.0,
       "payout_multiplier": 0.0,
       "slip_number": 46
+    },
+    {
+      "id": "86d22e4e",
+      "date_placed": "2026-12-23 09:29:36 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #2 for 2026-12-23. Avg win rate: 57.26%.",
+      "legs": [
+        {
+          "leg_id": "e57258",
+          "player_name": "RJ Barrett",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ Memphis Grizzlies",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        },
+        {
+          "leg_id": "2904e0",
+          "player_name": "Neemias Queta",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Boston Celtics",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.46
+        },
+        {
+          "leg_id": "90c963",
+          "player_name": "Nikola Joki\u0107",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Golden State Warriors",
+          "stat_type": "Pts+Rebs+Asts",
+          "line": 43.5,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.98
+        },
+        {
+          "leg_id": "c1c555",
+          "player_name": "Kingston Flemings",
+          "sport": "NBA",
+          "game": "Detroit Pistons @ Atlanta Hawks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "77d1ba",
+          "player_name": "Donovan Mitchell",
+          "sport": "NBA",
+          "game": "Cleveland Cavaliers @ Washington Wizards",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "df407b",
+          "player_name": "Jalen Green",
+          "sport": "NBA",
+          "game": "Oklahoma City Thunder @ New Orleans Pelicans",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 47
     }
   ],
   "version": "1.0"
