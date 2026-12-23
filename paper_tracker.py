@@ -410,7 +410,8 @@ def auto_settle_pending_slips(
             try:
                 base_dt = datetime.datetime.strptime(slip_target_date, "%Y%m%d")
                 next_dt = (base_dt + datetime.timedelta(days=1)).strftime("%Y%m%d")
-                extra = [next_dt]
+                today_pt = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y%m%d")
+                extra = [d for d in [next_dt, today_pt] if d != slip_target_date]
             except Exception:
                 extra = None
         summaries = fetch_espn_boxscore_data(sport="basketball", league="nba", date_str=slip_target_date, extra_dates=extra)
