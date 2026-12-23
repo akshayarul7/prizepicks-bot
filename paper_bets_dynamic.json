@@ -396,8 +396,8 @@
           "stat_type": "3-PT Made",
           "line": 2.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 2.0,
+          "status": "PUSH",
           "edge_percent": 61.0
         },
         {
@@ -408,8 +408,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 4.0,
+          "status": "MISS",
           "edge_percent": 58.59
         },
         {
@@ -420,8 +420,8 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 3.0,
+          "status": "HIT",
           "edge_percent": 57.53
         }
       ],
