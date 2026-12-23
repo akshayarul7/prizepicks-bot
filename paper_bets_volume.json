@@ -3953,6 +3953,93 @@
       "payout_multiplier": 2.0,
       "slip_number": 45,
       "discord_message_id": "1584730217413607576"
+    },
+    {
+      "id": "def91920",
+      "date_placed": "2026-12-23 09:01:12 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-23. Avg win rate: 58.21%.",
+      "legs": [
+        {
+          "leg_id": "eba6fc",
+          "player_name": "Tobias Harris",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Brooklyn Nets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "eea2cf",
+          "player_name": "Giannis Antetokounmpo",
+          "sport": "NBA",
+          "game": "Miami Heat @ Boston Celtics",
+          "stat_type": "Points",
+          "line": 28.5,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.25
+        },
+        {
+          "leg_id": "2bd5d0",
+          "player_name": "Zaccharie Risacher",
+          "sport": "NBA",
+          "game": "Dallas Mavericks @ Sacramento Kings",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "b7448a",
+          "player_name": "AJ Dybantsa",
+          "sport": "NBA",
+          "game": "Cleveland Cavaliers @ Washington Wizards",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.46
+        },
+        {
+          "leg_id": "4e5ca2",
+          "player_name": "Stephen Curry",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Golden State Warriors",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "3c6f6d",
+          "player_name": "Kris Murray",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ Memphis Grizzlies",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 46
     }
   ],
   "version": "1.0"

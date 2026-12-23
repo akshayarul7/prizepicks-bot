@@ -3412,6 +3412,93 @@
       "payout_multiplier": 10.0,
       "slip_number": 39,
       "discord_message_id": "1585117105559175199"
+    },
+    {
+      "id": "b6f2f556",
+      "date_placed": "2026-12-23 09:01:06 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:00:29. Avg win rate: 61.66%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "54b86e",
+          "player_name": "LaMelo Ball",
+          "sport": "NBA",
+          "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 65.54
+        },
+        {
+          "leg_id": "8e76e7",
+          "player_name": "Jayson Tatum",
+          "sport": "NBA",
+          "game": "Miami Heat @ Boston Celtics",
+          "stat_type": "Rebounds",
+          "line": 7.5,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 62.58
+        },
+        {
+          "leg_id": "b17e0b",
+          "player_name": "Karl-Anthony Towns",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ New York Knicks",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 61.11
+        },
+        {
+          "leg_id": "9c5e19",
+          "player_name": "De'Andre Hunter",
+          "sport": "NBA",
+          "game": "Dallas Mavericks @ Sacramento Kings",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.53
+        },
+        {
+          "leg_id": "4a3811",
+          "player_name": "Jaylen Brown",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Philadelphia 76ers",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.14
+        },
+        {
+          "leg_id": "366b1b",
+          "player_name": "Jamal Murray",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Golden State Warriors",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 40
     }
   ],
   "version": "1.0"
