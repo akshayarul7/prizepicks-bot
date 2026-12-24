@@ -3465,8 +3465,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": 2.0,
-          "status": "PENDING",
+          "actual_result": 3.0,
+          "status": "HIT",
           "edge_percent": 60.53
         },
         {
@@ -3489,7 +3489,7 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": 5.0,
+          "actual_result": 7.0,
           "status": "PENDING",
           "edge_percent": 60.05
         }

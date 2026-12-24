@@ -3994,8 +3994,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": 5.0,
-          "status": "PENDING",
+          "actual_result": 7.0,
+          "status": "MISS",
           "edge_percent": 58.41
         },
         {
@@ -4018,7 +4018,7 @@
           "stat_type": "Assists",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": 1.0,
+          "actual_result": 3.0,
           "status": "PENDING",
           "edge_percent": 57.29
         },
@@ -4082,7 +4082,7 @@
           "stat_type": "Pts+Rebs+Asts",
           "line": 43.5,
           "choice": "OVER",
-          "actual_result": 20.0,
+          "actual_result": 30.0,
           "status": "PENDING",
           "edge_percent": 56.98
         },
@@ -4217,6 +4217,93 @@
       "payout_multiplier": 0.0,
       "slip_number": 48,
       "discord_message_id": "1585487162508320829"
+    },
+    {
+      "id": "645ecc09",
+      "date_placed": "2026-12-24 09:20:35 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-24. Avg win rate: 57.07%.",
+      "legs": [
+        {
+          "leg_id": "e829c8",
+          "player_name": "Gui Santos",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Golden State Warriors",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "327aa1",
+          "player_name": "Jonathan Kuminga",
+          "sport": "NBA",
+          "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.45
+        },
+        {
+          "leg_id": "b7cbfe",
+          "player_name": "Brandin Podziemski",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Golden State Warriors",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.98
+        },
+        {
+          "leg_id": "b2925d",
+          "player_name": "Paul George",
+          "sport": "NBA",
+          "game": "Miami Heat @ Boston Celtics",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "8e0246",
+          "player_name": "Stephen Curry",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Golden State Warriors",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "03f47a",
+          "player_name": "Jaden McDaniels",
+          "sport": "NBA",
+          "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.89
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 49
     }
   ],
   "version": "1.0"
