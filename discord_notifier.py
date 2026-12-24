@@ -8,9 +8,13 @@ Formats and sends rich, aesthetic Discord embeds for:
 """
 
 import datetime
+import logging
 import os
+import time
 from typing import Any, Dict, List, Optional
 import requests
+
+logger = logging.getLogger("DiscordNotifier")
 
 DISCORD_WEBHOOK_URL = (
     "https://discord.com/api/webhooks/1565586149504712724/"
@@ -79,17 +83,27 @@ def post_to_discord(
     if content:
         payload["content"] = content
 
-    try:
-        r = requests.post(
-            target_url,
-            json=payload,
-            headers={"Content-Type": "application/json"},
-            timeout=10,
-        )
-        return r.status_code in [200, 204]
-    except Exception as e:
-        print(f"Failed to post to Discord: {e}")
-        return False
+    for attempt in range(3):
+        try:
+            r = requests.post(
+                target_url,
+                json=payload,
+                headers={"Content-Type": "application/json"},
+                timeout=15,
+            )
+            if r.status_code in [200, 204]:
+                return True
+            if r.status_code == 429:
+                retry_after = float(r.json().get("retry_after", 2.0))
+                time.sleep(min(retry_after + 0.5, 10.0))
+                continue
+            logger.warning(f"Discord POST returned {r.status_code}: {r.text[:200]}")
+            if r.status_code < 500:
+                return False
+        except Exception as e:
+            logger.warning(f"Failed to post to Discord (attempt {attempt + 1}/3): {e}")
+        time.sleep(2.0)
+    return False
 
 
 def notify_cloudflare_blocked(platform: str, status_code: int, details: Optional[str] = None) -> bool:
@@ -337,20 +351,23 @@ def notify_settlement_recap(
     }
 
     # Post text embeds
-    post_to_discord([dash_embed, slip_embed], webhook_url=target_wh)
+    text_ok = post_to_discord([dash_embed, slip_embed], webhook_url=target_wh)
+    time.sleep(0.6)
 
     # Also render and upload visual PrizePicks app card
+    card_ok = False
     try:
         import slip_card_generator
         import player_image_registry
         reg = player_image_registry.build_or_update_image_registry()
         p_imgs = {l.get("player_name"): reg.get(l.get("player_name")) for l in slip.get("legs", [])}
         message_id = slip.get("discord_message_id")
-        slip_card_generator.send_slip_card_to_discord(slip, p_imgs, target_wh, message_id=message_id)
+        res_id = slip_card_generator.send_slip_card_to_discord(slip, p_imgs, target_wh, message_id=message_id)
+        card_ok = bool(res_id)
     except Exception as e:
-        print(f"Failed to send visual card image: {e}")
+        logger.warning(f"Failed to send visual card image: {e}")
 
-    return True
+    return bool(text_ok and card_ok)
 
 
 def notify_model_calibration(

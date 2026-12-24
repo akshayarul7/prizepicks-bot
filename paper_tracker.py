@@ -396,9 +396,13 @@ def auto_settle_pending_slips(
     """
     db = load_database(db_file)
     pending_slips = [s for s in db.get("slips", []) if s.get("status") == "PENDING"]
-    if not pending_slips:
+    unnotified_settled = [
+        s for s in db.get("slips", [])
+        if s.get("status") in ["WON", "LOST", "PUSH"] and s.get("discord_settled_notified") is False
+    ]
+    if not pending_slips and not unnotified_settled:
         logger.info(f"No pending slips found to settle in {db_file}.")
-        return
+        return False
 
     legs_updated = False
     slips_settled = False
@@ -507,29 +511,34 @@ def auto_settle_pending_slips(
         save_database(db, filepath=db_file)
         logger.info(f"Successfully updated slip statuses in {db_file} with official box scores.")
 
-    if slips_settled:
+    if slips_settled or unnotified_settled:
+        to_notify = [s for s in pending_slips if s.get("status") in ["WON", "LOST", "PUSH"]] + unnotified_settled
         try:
             import discord_notifier
             report = generate_performance_report(db.get("slips", []))
-            for s in pending_slips:
-                if s.get("status") in ["WON", "LOST", "PUSH"]:
-                    discord_notifier.notify_settlement_recap(
-                        s,
-                        {
-                            "total_staked": report.get("total_staked", 0.0),
-                            "total_returned": report.get("total_returned", 0.0),
-                            "net_profit": report.get("net_profit", 0.0),
-                            "roi_percent": report.get("roi_percent", 0.0),
-                            "won_slips": report.get("slips_won", 0),
-                            "lost_slips": report.get("slips_lost", 0),
-                            "hit_legs": report.get("total_legs_hit", 0),
-                            "missed_legs": report.get("total_legs_missed", 0),
-                            "leg_hit_rate": report.get("leg_win_rate", 0.0),
-                        },
-                        webhook_url=webhook_url,
-                    )
+            for s in to_notify:
+                ok = discord_notifier.notify_settlement_recap(
+                    s,
+                    {
+                        "total_staked": report.get("total_staked", 0.0),
+                        "total_returned": report.get("total_returned", 0.0),
+                        "net_profit": report.get("net_profit", 0.0),
+                        "roi_percent": report.get("roi_percent", 0.0),
+                        "won_slips": report.get("slips_won", 0),
+                        "lost_slips": report.get("slips_lost", 0),
+                        "hit_legs": report.get("total_legs_hit", 0),
+                        "missed_legs": report.get("total_legs_missed", 0),
+                        "leg_hit_rate": report.get("leg_win_rate", 0.0),
+                    },
+                    webhook_url=webhook_url,
+                )
+                s["discord_settled_notified"] = bool(ok)
+            save_database(db, filepath=db_file)
             logger.info(f"Sent settlement recap to Discord webhook ({db_file}).")
         except Exception as e:
+            for s in to_notify:
+                s["discord_settled_notified"] = False
+            save_database(db, filepath=db_file)
             logger.warning(f"Discord settlement notification failed: {e}")
         return True
     elif legs_updated and webhook_url:

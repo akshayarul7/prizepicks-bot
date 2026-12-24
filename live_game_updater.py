@@ -51,6 +51,13 @@ def fetch_live_espn_stats() -> Dict[str, Dict[str, float]]:
             sum_data = s_resp.json()
             boxscore = sum_data.get("boxscore", {})
             players_data = boxscore.get("players", [])
+            game_teams = set()
+            for t in players_data:
+                t_info = t.get("team", {})
+                for key_field in ("displayName", "shortDisplayName", "name", "location", "abbreviation"):
+                    val = t_info.get(key_field)
+                    if val:
+                        game_teams.add(str(val).lower().strip())
 
             for team in players_data:
                 for stat_grp in team.get("statistics", []):
@@ -87,6 +94,7 @@ def fetch_live_espn_stats() -> Dict[str, Dict[str, float]]:
                         threes = parse_3pt(stats_dict.get("3PT", stats_dict.get("3-pt made", 0)))
 
                         all_players[ath_name] = {
+                            "_teams": game_teams,
                             "Points": pts,
                             "Rebounds": reb,
                             "Assists": ast,
@@ -169,6 +177,16 @@ def update_active_slips_live():
                                 break
 
                 if matched_name and stat_type in live_stats[matched_name]:
+                    # Verify the live ESPN game actually matches this leg's scheduled matchup
+                    leg_game = leg.get("game", "")
+                    espn_teams = live_stats[matched_name].get("_teams", set())
+                    if leg_game and "@" in leg_game and espn_teams:
+                        parts = [t.strip().lower() for t in leg_game.split("@")]
+                        if len(parts) == 2:
+                            t1_ok = any(parts[0] in c or c in parts[0] for c in espn_teams)
+                            t2_ok = any(parts[1] in c or c in parts[1] for c in espn_teams)
+                            if not (t1_ok and t2_ok):
+                                continue
                     cur_val = live_stats[matched_name][stat_type]
                     if leg.get("actual_result") != cur_val:
                         leg["actual_result"] = cur_val

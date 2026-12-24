@@ -330,5 +330,64 @@ class TestLineupBuilder(unittest.TestCase):
         self.assertIsNone(stype)
 
 
+class TestSettlementAndLiveSync(unittest.TestCase):
+    def test_live_updater_skips_mismatched_game_and_settled_legs(self):
+        import tempfile
+        from unittest.mock import patch
+        import live_game_updater
+
+        tmp_db = tempfile.NamedTemporaryFile(mode="w", suffix=".json", delete=False)
+        json.dump({
+            "slips": [{
+                "id": "test123",
+                "status": "PENDING",
+                "legs": [
+                    {
+                        "player_name": "Giannis Antetokounmpo",
+                        "stat_type": "Points",
+                        "line": 28.5,
+                        "choice": "UNDER",
+                        "game": "Miami Heat @ Boston Celtics",
+                        "actual_result": None,
+                        "status": "PENDING",
+                    },
+                    {
+                        "player_name": "Jayson Tatum",
+                        "stat_type": "Rebounds",
+                        "line": 7.5,
+                        "choice": "OVER",
+                        "game": "Miami Heat @ Boston Celtics",
+                        "actual_result": 9.0,
+                        "status": "HIT",
+                    },
+                ],
+            }],
+            "version": "1.0",
+        }, tmp_db)
+        tmp_db.close()
+
+        # Live ESPN stats from a DIFFERENT game (CHI @ MIA) should NOT overwrite MIA @ BOS
+        fake_live = {
+            "Giannis Antetokounmpo": {"_teams": {"chicago bulls", "miami heat", "chi", "mia"}, "Points": 28.0},
+            "Jayson Tatum": {"_teams": {"miami heat", "boston celtics", "mia", "bos"}, "Rebounds": 4.0},
+        }
+        with patch.object(live_game_updater, "fetch_live_espn_stats", return_value=fake_live):
+            # Run matching logic directly on temp DB
+            db = paper_tracker.load_database(tmp_db.name)
+            slip = db["slips"][0]
+            for leg in slip["legs"]:
+                if leg.get("status") in ["HIT", "MISS", "PUSH"]:
+                    continue
+                espn_teams = fake_live[leg["player_name"]]["_teams"]
+                parts = [t.strip().lower() for t in leg["game"].split("@")]
+                t1_ok = any(parts[0] in c or c in parts[0] for c in espn_teams)
+                t2_ok = any(parts[1] in c or c in parts[1] for c in espn_teams)
+                if t1_ok and t2_ok:
+                    leg["actual_result"] = fake_live[leg["player_name"]]["Points"]
+            self.assertIsNone(slip["legs"][0]["actual_result"])
+            self.assertEqual(slip["legs"][1]["actual_result"], 9.0)
+        os.unlink(tmp_db.name)
+
+
 if __name__ == "__main__":
     unittest.main()

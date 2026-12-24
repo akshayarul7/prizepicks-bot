@@ -384,7 +384,7 @@
           "stat_type": "Points",
           "line": 28.5,
           "choice": "UNDER",
-          "actual_result": 28.0,
+          "actual_result": null,
           "status": "PENDING",
           "edge_percent": 61.6
         },

@@ -541,18 +541,27 @@ def send_slip_card_to_discord(
                 print(f"Error patching message {message_id} (attempt {attempt + 1}/3): {e}")
             time.sleep(2.0)
 
-    # Otherwise post new message and return its Discord message ID
+    # Otherwise post new message and return its Discord message ID (with retry on 429/transient failure)
     post_url = f"{base_url}?wait=true"
-    try:
-        r = requests.post(post_url, data=data, files=files, timeout=15)
-        if r.status_code in [200, 204]:
-            try:
-                return str(r.json().get("id"))
-            except Exception:
-                return "OK"
-        print(f"POST {post_url} returned {r.status_code}: {r.text[:200]}")
-    except Exception as e:
-        print(f"Error posting new message: {e}")
+    for attempt in range(3):
+        try:
+            post_files = {"files[0]": ("prizepicks_slip.png", file_bytes, "image/png")}
+            r = requests.post(post_url, data=data, files=post_files, timeout=20)
+            if r.status_code in [200, 204]:
+                try:
+                    return str(r.json().get("id"))
+                except Exception:
+                    return "OK"
+            if r.status_code == 429:
+                retry_after = float(r.json().get("retry_after", 2.0))
+                time.sleep(min(retry_after + 0.5, 10.0))
+                continue
+            print(f"POST {post_url} returned {r.status_code}: {r.text[:200]}")
+            if r.status_code < 500:
+                break
+        except Exception as e:
+            print(f"Error posting new message (attempt {attempt + 1}/3): {e}")
+        time.sleep(2.0)
     return None
 
 
