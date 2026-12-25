@@ -270,7 +270,7 @@ ee82575b,2026-12-21 02:28:33 PM PT,accelerated_volume_3,flex_6,10.0,WON,20.0,10.
 ee82575b,2026-12-21 02:28:33 PM PT,accelerated_volume_3,flex_6,10.0,WON,20.0,10.0,5,Michael Porter Jr.,Rebounds,6.0,OVER,10.0,HIT,56.41,Memphis Grizzlies @ New Orleans Pelicans
 ee82575b,2026-12-21 02:28:33 PM PT,accelerated_volume_3,flex_6,10.0,WON,20.0,10.0,6,Dean Wade,Rebounds,4.0,UNDER,1.0,HIT,56.26,Philadelphia 76ers @ Charlotte Hornets
 def91920,2026-12-23 09:01:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Tobias Harris,Rebounds,5.0,UNDER,8.0,MISS,59.56,San Antonio Spurs @ Brooklyn Nets
-def91920,2026-12-23 09:01:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Giannis Antetokounmpo,Points,28.5,UNDER,,PENDING,59.25,Miami Heat @ Boston Celtics
+def91920,2026-12-23 09:01:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Giannis Antetokounmpo,Points,28.5,UNDER,28.0,HIT,59.25,Miami Heat @ Boston Celtics
 def91920,2026-12-23 09:01:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Zaccharie Risacher,Rebounds,5.0,UNDER,7.0,MISS,58.41,Dallas Mavericks @ Sacramento Kings
 def91920,2026-12-23 09:01:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,AJ Dybantsa,Rebounds,7.0,UNDER,6.0,HIT,57.46,Cleveland Cavaliers @ Washington Wizards
 def91920,2026-12-23 09:01:12 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Stephen Curry,Assists,4.0,OVER,,PENDING,57.29,Denver Nuggets @ Golden State Warriors
@@ -290,12 +290,12 @@ ae6e9a2f,2026-12-23 01:32:37 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 645ecc09,2026-12-24 09:20:35 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Gui Santos,Rebounds,4.0,UNDER,,PENDING,58.41,Denver Nuggets @ Golden State Warriors
 645ecc09,2026-12-24 09:20:35 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Jonathan Kuminga,Rebounds,6.0,UNDER,,PENDING,57.45,Oklahoma City Thunder @ Minnesota Timberwolves
 645ecc09,2026-12-24 09:20:35 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Brandin Podziemski,Rebounds,5.0,OVER,,PENDING,56.98,Denver Nuggets @ Golden State Warriors
-645ecc09,2026-12-24 09:20:35 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Paul George,Rebounds,5.0,UNDER,,PENDING,56.84,Miami Heat @ Boston Celtics
+645ecc09,2026-12-24 09:20:35 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Paul George,Rebounds,5.0,UNDER,3.0,HIT,56.84,Miami Heat @ Boston Celtics
 645ecc09,2026-12-24 09:20:35 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Stephen Curry,Assists,4.0,OVER,,PENDING,56.84,Denver Nuggets @ Golden State Warriors
 645ecc09,2026-12-24 09:20:35 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Jaden McDaniels,Rebounds,6.0,UNDER,,PENDING,55.89,Oklahoma City Thunder @ Minnesota Timberwolves
-20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Paul George,3-PT Made,3.0,UNDER,,PENDING,63.28,Miami Heat @ Boston Celtics
+20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Paul George,3-PT Made,3.0,UNDER,2.0,HIT,63.28,Miami Heat @ Boston Celtics
 20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Jaden McDaniels,Rebounds,6.0,UNDER,,PENDING,57.92,Oklahoma City Thunder @ Minnesota Timberwolves
-20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Jalen Brunson,Assists,6.0,UNDER,,PENDING,57.34,San Antonio Spurs @ New York Knicks
-20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Dylan Harper,Assists,5.0,UNDER,,PENDING,57.29,San Antonio Spurs @ New York Knicks
-20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Julian Champagnie,Rebounds,5.0,UNDER,,PENDING,55.38,San Antonio Spurs @ New York Knicks
+20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Jalen Brunson,Assists,6.0,UNDER,5.0,HIT,57.34,San Antonio Spurs @ New York Knicks
+20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Dylan Harper,Assists,5.0,UNDER,9.0,MISS,57.29,San Antonio Spurs @ New York Knicks
+20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Julian Champagnie,Rebounds,5.0,UNDER,5.0,PUSH,55.38,San Antonio Spurs @ New York Knicks
 20976b49,2026-12-25 09:01:44 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Quentin Grimes,Assists,4.0,UNDER,,PENDING,55.34,Philadelphia 76ers @ Los Angeles Lakers
