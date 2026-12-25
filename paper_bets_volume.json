@@ -4305,6 +4305,94 @@
       "net_profit": 0.0,
       "payout_multiplier": 0.0,
       "slip_number": 49
+    },
+    {
+      "id": "20976b49",
+      "date_placed": "2026-12-25 09:01:44 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-25. Avg win rate: 57.76%.",
+      "legs": [
+        {
+          "leg_id": "a8cd24",
+          "player_name": "Paul George",
+          "sport": "NBA",
+          "game": "Miami Heat @ Boston Celtics",
+          "stat_type": "3-PT Made",
+          "line": 3.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 63.28
+        },
+        {
+          "leg_id": "68b775",
+          "player_name": "Jaden McDaniels",
+          "sport": "NBA",
+          "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "b47ac4",
+          "player_name": "Jalen Brunson",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ New York Knicks",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.34
+        },
+        {
+          "leg_id": "9f6ce0",
+          "player_name": "Dylan Harper",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ New York Knicks",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "019b05",
+          "player_name": "Julian Champagnie",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ New York Knicks",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.38
+        },
+        {
+          "leg_id": "a96f02",
+          "player_name": "Quentin Grimes",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Los Angeles Lakers",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.34
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 50,
+      "discord_message_id": "1586066458704875691"
     }
   ],
   "version": "1.0"
