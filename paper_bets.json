@@ -3501,6 +3501,94 @@
       "slip_number": 40,
       "discord_message_id": "1585470180031729785",
       "discord_settled_notified": true
+    },
+    {
+      "id": "625ef525",
+      "date_placed": "2026-12-26 09:03:50 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:03:35. Avg win rate: 58.99%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "761774",
+          "player_name": "Kris Murray",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Los Angeles Clippers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "a74d2d",
+          "player_name": "Keyonte George",
+          "sport": "NBA",
+          "game": "Indiana Pacers @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "800837",
+          "player_name": "Jrue Holiday",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Washington Wizards",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.46
+        },
+        {
+          "leg_id": "d72019",
+          "player_name": "Daniss Jenkins",
+          "sport": "NBA",
+          "game": "Detroit Pistons @ Chicago Bulls",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "257972",
+          "player_name": "Julius Randle",
+          "sport": "NBA",
+          "game": "New Orleans Pelicans @ Brooklyn Nets",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.23
+        },
+        {
+          "leg_id": "e27e40",
+          "player_name": "Kelly Oubre Jr.",
+          "sport": "NBA",
+          "game": "Indiana Pacers @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 41,
+      "discord_message_id": "1586429364575146047"
     }
   ],
   "version": "1.0"
