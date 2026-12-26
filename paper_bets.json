@@ -3530,7 +3530,7 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 3.0,
           "status": "PENDING",
           "edge_percent": 60.05
         },
@@ -3542,8 +3542,8 @@
           "stat_type": "Assists",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 4.0,
+          "status": "PUSH",
           "edge_percent": 59.46
         },
         {
@@ -3566,7 +3566,7 @@
           "stat_type": "Assists",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
+          "actual_result": 0.0,
           "status": "PENDING",
           "edge_percent": 58.23
         },
@@ -3578,7 +3578,7 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 6.0,
           "status": "PENDING",
           "edge_percent": 57.29
         }
