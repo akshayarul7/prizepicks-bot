@@ -432,6 +432,94 @@
       "slip_number": 6,
       "discord_message_id": "1585047069503127723",
       "discord_settled_notified": true
+    },
+    {
+      "id": "e9242cc4",
+      "date_placed": "2026-12-26 09:05:04 AM PT",
+      "strategy": "dynamic_575_v1",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Dynamic 57.5%+ (flex_6, 6 legs) placed at 09:05:04. Avg win rate: 59.15%.",
+      "legs": [
+        {
+          "leg_id": "7a2e5e",
+          "player_name": "Kris Murray",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Los Angeles Clippers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "376ed3",
+          "player_name": "Keyonte George",
+          "sport": "NBA",
+          "game": "Indiana Pacers @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "a1bcf7",
+          "player_name": "Jrue Holiday",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Washington Wizards",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.46
+        },
+        {
+          "leg_id": "b227f7",
+          "player_name": "Daniss Jenkins",
+          "sport": "NBA",
+          "game": "Detroit Pistons @ Chicago Bulls",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "a43e8a",
+          "player_name": "Jalen Suggs",
+          "sport": "NBA",
+          "game": "Toronto Raptors @ Orlando Magic",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.23
+        },
+        {
+          "leg_id": "db757a",
+          "player_name": "Julius Randle",
+          "sport": "NBA",
+          "game": "New Orleans Pelicans @ Brooklyn Nets",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.23
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 7,
+      "discord_message_id": "1586429677151719434"
     }
   ],
   "version": "1.0"

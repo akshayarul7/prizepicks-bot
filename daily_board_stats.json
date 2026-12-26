@@ -213,11 +213,12 @@
     "unique_550_count": 4
   },
   "2026-12-26": {
-    "scans_today": 1,
-    "last_scan_time_pt": "09:03 AM PT",
-    "peak_575_count": 5,
+    "scans_today": 2,
+    "last_scan_time_pt": "09:05 AM PT",
+    "peak_575_count": 6,
     "unique_575_keys": [
       "Daniss Jenkins|Assists|5.0|UNDER",
+      "Jalen Suggs|Rebounds|5.0|UNDER",
       "Jrue Holiday|Assists|4.0|OVER",
       "Julius Randle|Assists|4.0|OVER",
       "Keyonte George|Rebounds|4.0|UNDER",
@@ -239,7 +240,7 @@
       "Kris Murray|Rebounds|4.0|UNDER",
       "Luguentz Dort|Rebounds|4.0|UNDER"
     ],
-    "unique_575_count": 5,
+    "unique_575_count": 6,
     "unique_550_count": 13
   }
 }
