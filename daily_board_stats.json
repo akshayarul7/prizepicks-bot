@@ -194,5 +194,22 @@
     ],
     "unique_575_count": 9,
     "unique_550_count": 13
+  },
+  "2026-12-25": {
+    "scans_today": 20,
+    "last_scan_time_pt": "04:14 PM PT",
+    "peak_575_count": 1,
+    "unique_575_keys": [
+      "Ayo Dosunmu|3-PT Made|2.0|UNDER"
+    ],
+    "peak_550_count": 3,
+    "unique_550_keys": [
+      "Ayo Dosunmu|3-PT Made|2.0|UNDER",
+      "Jaden McDaniels|Rebounds|6.0|UNDER",
+      "LeBron James|Assists|7.0|UNDER",
+      "Yaxel Lendeborg|Assists|4.0|OVER"
+    ],
+    "unique_575_count": 1,
+    "unique_550_count": 4
   }
 }
