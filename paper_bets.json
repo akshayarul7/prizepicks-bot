@@ -3489,17 +3489,18 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 7.0,
+          "status": "HIT",
           "edge_percent": 60.05
         }
       ],
-      "status": "PENDING",
-      "return_payout": 0.0,
-      "net_profit": 0.0,
-      "payout_multiplier": 0.0,
+      "status": "WON",
+      "return_payout": 20.0,
+      "net_profit": 10.0,
+      "payout_multiplier": 2.0,
       "slip_number": 40,
-      "discord_message_id": "1585470180031729785"
+      "discord_message_id": "1585470180031729785",
+      "discord_settled_notified": true
     }
   ],
   "version": "1.0"
