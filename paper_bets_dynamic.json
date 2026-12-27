@@ -521,6 +521,70 @@
       "slip_number": 7,
       "discord_message_id": "1586429677151719434",
       "discord_settled_notified": true
+    },
+    {
+      "id": "2887e6f7",
+      "date_placed": "2026-12-27 01:32:12 PM PT",
+      "strategy": "dynamic_575_v1",
+      "slip_type": "flex_4",
+      "stake": 10.0,
+      "notes": "Dynamic 57.5%+ (flex_4, 4 legs) placed at 13:32:12. Avg win rate: 58.84%.",
+      "legs": [
+        {
+          "leg_id": "87e8b3",
+          "player_name": "Devin Vassell",
+          "sport": "NBA",
+          "game": "Atlanta Hawks @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.84
+        },
+        {
+          "leg_id": "8ed1fa",
+          "player_name": "Cameron Boozer",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Los Angeles Lakers",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        },
+        {
+          "leg_id": "3b7f68",
+          "player_name": "Luke Kornet",
+          "sport": "NBA",
+          "game": "Atlanta Hawks @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.08
+        },
+        {
+          "leg_id": "19c8a4",
+          "player_name": "Toumani Camara",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Detroit Pistons",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.83
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 8,
+      "discord_message_id": "1586859277941870653"
     }
   ],
   "version": "1.0"

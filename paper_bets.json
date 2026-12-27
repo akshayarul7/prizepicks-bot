@@ -3590,6 +3590,94 @@
       "slip_number": 41,
       "discord_message_id": "1586429364575146047",
       "discord_settled_notified": true
+    },
+    {
+      "id": "abd2a9fd",
+      "date_placed": "2026-12-27 01:32:06 PM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 21:31:43. Avg win rate: 58.25%. Threshold: 57.8%.",
+      "legs": [
+        {
+          "leg_id": "caa544",
+          "player_name": "Devin Vassell",
+          "sport": "NBA",
+          "game": "Atlanta Hawks @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.84
+        },
+        {
+          "leg_id": "4efb09",
+          "player_name": "Cameron Boozer",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Los Angeles Lakers",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        },
+        {
+          "leg_id": "2263b2",
+          "player_name": "Luke Kornet",
+          "sport": "NBA",
+          "game": "Atlanta Hawks @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.08
+        },
+        {
+          "leg_id": "2716a8",
+          "player_name": "Toumani Camara",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Detroit Pistons",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.83
+        },
+        {
+          "leg_id": "5a6102",
+          "player_name": "Ayo Dosunmu",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Golden State Warriors",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "bbe08a",
+          "player_name": "Kingston Flemings",
+          "sport": "NBA",
+          "game": "Atlanta Hawks @ San Antonio Spurs",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.89
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 42,
+      "discord_message_id": "1586859267749716178"
     }
   ],
   "version": "1.0"

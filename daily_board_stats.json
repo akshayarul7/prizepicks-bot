@@ -244,12 +244,16 @@
     "unique_550_count": 13
   },
   "2026-12-27": {
-    "scans_today": 1,
-    "last_scan_time_pt": "09:01 AM PT",
-    "peak_575_count": 3,
+    "scans_today": 39,
+    "last_scan_time_pt": "01:32 PM PT",
+    "peak_575_count": 4,
     "unique_575_keys": [
+      "Andrew Nembhard|Assists|8.0|UNDER",
       "Ayo Dosunmu|Rebounds|4.0|OVER",
       "Cameron Boozer|Rebounds|6.0|UNDER",
+      "Devin Vassell|Rebounds|4.0|OVER",
+      "Dylan Harper|Assists|6.0|UNDER",
+      "Luke Kornet|Rebounds|6.0|OVER",
       "Toumani Camara|Rebounds|5.0|UNDER"
     ],
     "peak_550_count": 13,
@@ -259,16 +263,20 @@
       "Ausar Thompson|Assists|5.0|OVER",
       "Ayo Dosunmu|Rebounds|4.0|OVER",
       "Cameron Boozer|Rebounds|6.0|UNDER",
+      "Dennis Schr\u00f6der|Assists|5.0|OVER",
       "Desmond Bane|Rebounds|4.0|OVER",
       "Devin Vassell|Rebounds|4.0|OVER",
       "Dylan Harper|Assists|6.0|UNDER",
       "Dyson Daniels|Rebounds|8.0|UNDER",
+      "Giannis Antetokounmpo|Assists|5.0|UNDER",
+      "Julius Randle|Assists|4.0|OVER",
       "Kingston Flemings|Rebounds|4.0|UNDER",
+      "Luke Kornet|Rebounds|6.0|OVER",
       "Max Strus|Rebounds|4.0|OVER",
       "Toumani Camara|Rebounds|5.0|UNDER",
       "Tyler Herro|Assists|4.0|OVER"
     ],
-    "unique_575_count": 3,
-    "unique_550_count": 13
+    "unique_575_count": 7,
+    "unique_550_count": 17
   }
 }
