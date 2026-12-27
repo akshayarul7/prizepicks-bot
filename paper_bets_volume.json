@@ -4487,6 +4487,94 @@
       "slip_number": 51,
       "discord_message_id": "1586530230518943899",
       "discord_settled_notified": true
+    },
+    {
+      "id": "6e8541e1",
+      "date_placed": "2026-12-27 09:01:34 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-27. Avg win rate: 57.28%.",
+      "legs": [
+        {
+          "leg_id": "21f8a2",
+          "player_name": "Toumani Camara",
+          "sport": "NBA",
+          "game": "Portland Trail Blazers @ Detroit Pistons",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "de8674",
+          "player_name": "Ayo Dosunmu",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Golden State Warriors",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.93
+        },
+        {
+          "leg_id": "b7d73e",
+          "player_name": "Cameron Boozer",
+          "sport": "NBA",
+          "game": "Memphis Grizzlies @ Los Angeles Lakers",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "797704",
+          "player_name": "Anthony Black",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Orlando Magic",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        },
+        {
+          "leg_id": "649a66",
+          "player_name": "Dylan Harper",
+          "sport": "NBA",
+          "game": "Atlanta Hawks @ San Antonio Spurs",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.34
+        },
+        {
+          "leg_id": "f5486f",
+          "player_name": "Tyler Herro",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Orlando Magic",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.77
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 52,
+      "discord_message_id": "1586791189619933359"
     }
   ],
   "version": "1.0"
