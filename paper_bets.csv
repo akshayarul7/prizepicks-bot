@@ -245,9 +245,9 @@ b6f2f556,2026-12-23 09:01:06 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,6,
 625ef525,2026-12-26 09:03:50 AM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,4,Daniss Jenkins,Assists,5.0,UNDER,13.0,MISS,58.89,Detroit Pistons @ Chicago Bulls
 625ef525,2026-12-26 09:03:50 AM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,5,Julius Randle,Assists,4.0,OVER,3.0,MISS,58.23,New Orleans Pelicans @ Brooklyn Nets
 625ef525,2026-12-26 09:03:50 AM PT,automated_ev_bot,flex_6,10.0,LOST,0.0,-10.0,6,Kelly Oubre Jr.,Rebounds,4.0,UNDER,8.0,MISS,57.29,Indiana Pacers @ Utah Jazz
-abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,Devin Vassell,Rebounds,4.0,OVER,,PENDING,60.84,Atlanta Hawks @ San Antonio Spurs
-abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,2,Cameron Boozer,Rebounds,6.0,UNDER,,PENDING,58.59,Memphis Grizzlies @ Los Angeles Lakers
-abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,3,Luke Kornet,Rebounds,6.0,OVER,,PENDING,58.08,Atlanta Hawks @ San Antonio Spurs
-abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Toumani Camara,Rebounds,5.0,UNDER,,PENDING,57.83,Portland Trail Blazers @ Detroit Pistons
-abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Ayo Dosunmu,Rebounds,4.0,OVER,,PENDING,57.29,Minnesota Timberwolves @ Golden State Warriors
-abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,6,Kingston Flemings,Rebounds,4.0,UNDER,,PENDING,56.89,Atlanta Hawks @ San Antonio Spurs
+abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,1,Devin Vassell,Rebounds,4.0,OVER,7.0,HIT,60.84,Atlanta Hawks @ San Antonio Spurs
+abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,2,Cameron Boozer,Rebounds,6.0,UNDER,2.0,HIT,58.59,Memphis Grizzlies @ Los Angeles Lakers
+abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,3,Luke Kornet,Rebounds,6.0,OVER,6.0,PUSH,58.08,Atlanta Hawks @ San Antonio Spurs
+abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,4,Toumani Camara,Rebounds,5.0,UNDER,11.0,MISS,57.83,Portland Trail Blazers @ Detroit Pistons
+abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,5,Ayo Dosunmu,Rebounds,4.0,OVER,2.0,MISS,57.29,Minnesota Timberwolves @ Golden State Warriors
+abd2a9fd,2026-12-27 01:32:06 PM PT,automated_ev_bot,flex_6,10.0,LOST,4.0,-6.0,6,Kingston Flemings,Rebounds,4.0,UNDER,1.0,HIT,56.89,Atlanta Hawks @ San Antonio Spurs
