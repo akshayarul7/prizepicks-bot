@@ -4576,6 +4576,94 @@
       "slip_number": 52,
       "discord_message_id": "1586791189619933359",
       "discord_settled_notified": true
+    },
+    {
+      "id": "0dffcdd2",
+      "date_placed": "2026-12-28 01:42:34 PM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-28. Avg win rate: 57.15%.",
+      "legs": [
+        {
+          "leg_id": "434201",
+          "player_name": "Yaxel Lendeborg",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.46
+        },
+        {
+          "leg_id": "9d2a21",
+          "player_name": "Miles Bridges",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.45
+        },
+        {
+          "leg_id": "27bd16",
+          "player_name": "Baylor Scheierman",
+          "sport": "NBA",
+          "game": "Cleveland Cavaliers @ Boston Celtics",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.35
+        },
+        {
+          "leg_id": "551be7",
+          "player_name": "Jaden McDaniels",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Denver Nuggets",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.98
+        },
+        {
+          "leg_id": "f0c4d2",
+          "player_name": "LaMelo Ball",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Denver Nuggets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        },
+        {
+          "leg_id": "890f79",
+          "player_name": "Jamal Murray",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Denver Nuggets",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.84
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 53,
+      "discord_message_id": "1587224293157380248"
     }
   ],
   "version": "1.0"
