@@ -280,15 +280,16 @@
     "unique_550_count": 17
   },
   "2026-12-28": {
-    "scans_today": 1,
-    "last_scan_time_pt": "09:04 AM PT",
-    "peak_575_count": 6,
+    "scans_today": 2,
+    "last_scan_time_pt": "09:05 AM PT",
+    "peak_575_count": 7,
     "unique_575_keys": [
       "Ayo Dosunmu|Rebounds|4.0|OVER",
       "Collin Gillespie|Assists|4.0|UNDER",
       "Dejounte Murray|Assists|4.0|UNDER",
       "Dejounte Murray|Rebounds|4.0|UNDER",
       "Jordan Goodwin|Rebounds|4.0|OVER",
+      "LaMelo Ball|Rebounds|5.0|UNDER",
       "Ryan Dunn|Rebounds|4.0|OVER"
     ],
     "peak_550_count": 12,
@@ -306,7 +307,7 @@
       "Ryan Dunn|Rebounds|4.0|OVER",
       "Yaxel Lendeborg|Rebounds|7.0|UNDER"
     ],
-    "unique_575_count": 6,
+    "unique_575_count": 7,
     "unique_550_count": 12
   }
 }

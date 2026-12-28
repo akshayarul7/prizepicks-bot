@@ -586,6 +586,94 @@
       "slip_number": 8,
       "discord_message_id": "1586859277941870653",
       "discord_settled_notified": true
+    },
+    {
+      "id": "9017f0e0",
+      "date_placed": "2026-12-28 09:05:27 AM PT",
+      "strategy": "dynamic_575_v1",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Dynamic 57.5%+ (flex_6, 6 legs) placed at 09:05:27. Avg win rate: 58.96%.",
+      "legs": [
+        {
+          "leg_id": "86a799",
+          "player_name": "Ryan Dunn",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.05
+        },
+        {
+          "leg_id": "db7ec5",
+          "player_name": "Dejounte Murray",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "56e65e",
+          "player_name": "Jordan Goodwin",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "2d1017",
+          "player_name": "Collin Gillespie",
+          "sport": "NBA",
+          "game": "Golden State Warriors @ Phoenix Suns",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "4b88b8",
+          "player_name": "Ayo Dosunmu",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Denver Nuggets",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "e6c9f8",
+          "player_name": "LaMelo Ball",
+          "sport": "NBA",
+          "game": "Minnesota Timberwolves @ Denver Nuggets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.93
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 9,
+      "discord_message_id": "1587154554061987861"
     }
   ],
   "version": "1.0"
