@@ -3768,6 +3768,94 @@
       "slip_number": 43,
       "discord_message_id": "1587154227107471381",
       "discord_settled_notified": true
+    },
+    {
+      "id": "afd9a248",
+      "date_placed": "2026-12-29 09:04:37 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:04:19. Avg win rate: 59.18%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "68f7b4",
+          "player_name": "Caleb Wilson",
+          "sport": "NBA",
+          "game": "Chicago Bulls @ Atlanta Hawks",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "d12063",
+          "player_name": "Jalen Suggs",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Charlotte Hornets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "039e1d",
+          "player_name": "Kenrich Williams",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "1cb3de",
+          "player_name": "Santi Aldama",
+          "sport": "NBA",
+          "game": "Miami Heat @ Dallas Mavericks",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "44e221",
+          "player_name": "Luguentz Dort",
+          "sport": "NBA",
+          "game": "Chicago Bulls @ Atlanta Hawks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "5d96d4",
+          "player_name": "Kingston Flemings",
+          "sport": "NBA",
+          "game": "Chicago Bulls @ Atlanta Hawks",
+          "stat_type": "Assists",
+          "line": 6.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.59
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 44,
+      "discord_message_id": "1587516726755467274"
     }
   ],
   "version": "1.0"

@@ -309,5 +309,46 @@
     ],
     "unique_575_count": 7,
     "unique_550_count": 12
+  },
+  "2026-12-29": {
+    "scans_today": 1,
+    "last_scan_time_pt": "09:04 AM PT",
+    "peak_575_count": 10,
+    "unique_575_keys": [
+      "Caleb Wilson|Rebounds|5.0|UNDER",
+      "Cameron Boozer|Rebounds|6.5|OVER",
+      "Devin Vassell|Rebounds|4.0|UNDER",
+      "Dyson Daniels|Assists|6.0|UNDER",
+      "Jalen Suggs|Rebounds|5.0|UNDER",
+      "Kenrich Williams|Rebounds|4.0|OVER",
+      "Kingston Flemings|Assists|6.0|UNDER",
+      "Luguentz Dort|Rebounds|4.0|UNDER",
+      "Santi Aldama|Rebounds|5.0|UNDER",
+      "Tyrese Maxey|Assists|5.0|UNDER"
+    ],
+    "peak_550_count": 19,
+    "unique_550_keys": [
+      "Amen Thompson|Rebounds|6.0|OVER",
+      "Brayden Burries|Rebounds|5.0|UNDER",
+      "Caleb Wilson|Rebounds|5.0|UNDER",
+      "Cameron Boozer|Rebounds|6.5|OVER",
+      "Danny Wolf|Rebounds|5.0|OVER",
+      "Devin Vassell|Rebounds|4.0|UNDER",
+      "Domantas Sabonis|Assists|4.0|UNDER",
+      "Dyson Daniels|Assists|6.0|UNDER",
+      "Jake LaRavia|Rebounds|4.0|UNDER",
+      "Jalen Suggs|Rebounds|5.0|UNDER",
+      "Kenrich Williams|Rebounds|4.0|OVER",
+      "Kingston Flemings|Assists|6.0|UNDER",
+      "LeBron James|Assists|6.0|UNDER",
+      "LeBron James|Rebs+Asts|12.5|UNDER",
+      "Luguentz Dort|Rebounds|4.0|UNDER",
+      "Ryan Kalkbrenner|Rebounds|5.0|UNDER",
+      "Santi Aldama|Rebounds|5.0|UNDER",
+      "Tyler Herro|Assists|4.0|OVER",
+      "Tyrese Maxey|Assists|5.0|UNDER"
+    ],
+    "unique_575_count": 10,
+    "unique_550_count": 19
   }
 }
