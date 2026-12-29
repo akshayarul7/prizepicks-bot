@@ -311,9 +311,9 @@ ae6e9a2f,2026-12-23 01:32:37 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 6e8541e1,2026-12-27 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Anthony Black,Assists,5.0,UNDER,5.0,PUSH,57.29,Milwaukee Bucks @ Orlando Magic
 6e8541e1,2026-12-27 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Dylan Harper,Assists,6.0,UNDER,8.0,MISS,56.34,Atlanta Hawks @ San Antonio Spurs
 6e8541e1,2026-12-27 09:01:34 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Tyler Herro,Assists,4.0,OVER,4.0,PUSH,55.77,Milwaukee Bucks @ Orlando Magic
-0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Yaxel Lendeborg,Rebounds,7.0,UNDER,,PENDING,57.46,Golden State Warriors @ Phoenix Suns
-0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Miles Bridges,Rebounds,6.0,UNDER,,PENDING,57.45,Golden State Warriors @ Phoenix Suns
-0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Baylor Scheierman,Rebounds,4.0,UNDER,,PENDING,57.35,Cleveland Cavaliers @ Boston Celtics
-0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Jaden McDaniels,Rebounds,6.0,UNDER,,PENDING,56.98,Minnesota Timberwolves @ Denver Nuggets
-0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,LaMelo Ball,Rebounds,5.0,UNDER,,PENDING,56.84,Minnesota Timberwolves @ Denver Nuggets
-0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Jamal Murray,Rebounds,4.0,OVER,,PENDING,56.84,Minnesota Timberwolves @ Denver Nuggets
+0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,1,Yaxel Lendeborg,Rebounds,7.0,UNDER,4.0,HIT,57.46,Golden State Warriors @ Phoenix Suns
+0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,2,Miles Bridges,Rebounds,6.0,UNDER,9.0,MISS,57.45,Golden State Warriors @ Phoenix Suns
+0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,3,Baylor Scheierman,Rebounds,4.0,UNDER,4.0,PUSH,57.35,Cleveland Cavaliers @ Boston Celtics
+0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,4,Jaden McDaniels,Rebounds,6.0,UNDER,4.0,HIT,56.98,Minnesota Timberwolves @ Denver Nuggets
+0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,5,LaMelo Ball,Rebounds,5.0,UNDER,3.0,HIT,56.84,Minnesota Timberwolves @ Denver Nuggets
+0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,6,Jamal Murray,Rebounds,4.0,OVER,4.0,PUSH,56.84,Minnesota Timberwolves @ Denver Nuggets

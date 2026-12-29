@@ -4593,8 +4593,8 @@
           "stat_type": "Rebounds",
           "line": 7.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 4.0,
+          "status": "HIT",
           "edge_percent": 57.46
         },
         {
@@ -4605,8 +4605,8 @@
           "stat_type": "Rebounds",
           "line": 6.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 9.0,
+          "status": "MISS",
           "edge_percent": 57.45
         },
         {
@@ -4617,8 +4617,8 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 4.0,
+          "status": "PUSH",
           "edge_percent": 57.35
         },
         {
@@ -4629,8 +4629,8 @@
           "stat_type": "Rebounds",
           "line": 6.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 4.0,
+          "status": "HIT",
           "edge_percent": 56.98
         },
         {
@@ -4641,8 +4641,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 3.0,
+          "status": "HIT",
           "edge_percent": 56.84
         },
         {
@@ -4653,17 +4653,18 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 4.0,
+          "status": "PUSH",
           "edge_percent": 56.84
         }
       ],
-      "status": "PENDING",
-      "return_payout": 0.0,
-      "net_profit": 0.0,
-      "payout_multiplier": 0.0,
+      "status": "WON",
+      "return_payout": 15.0,
+      "net_profit": 5.0,
+      "payout_multiplier": 1.5,
       "slip_number": 53,
-      "discord_message_id": "1587224293157380248"
+      "discord_message_id": "1587224293157380248",
+      "discord_settled_notified": true
     }
   ],
   "version": "1.0"
