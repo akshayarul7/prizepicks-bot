@@ -3857,6 +3857,94 @@
       "slip_number": 44,
       "discord_message_id": "1587516726755467274",
       "discord_settled_notified": true
+    },
+    {
+      "id": "047efcb3",
+      "date_placed": "2026-12-30 09:02:19 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:02:07. Avg win rate: 58.86%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "a0e669",
+          "player_name": "Josh Hart",
+          "sport": "NBA",
+          "game": "New York Knicks @ Utah Jazz",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.14
+        },
+        {
+          "leg_id": "a6ba06",
+          "player_name": "Gui Santos",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Golden State Warriors",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "d0fadb",
+          "player_name": "VJ Edgecombe",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Phoenix Suns",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "a01b8d",
+          "player_name": "Yaxel Lendeborg",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Golden State Warriors",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.89
+        },
+        {
+          "leg_id": "ec8ca6",
+          "player_name": "Ryan Dunn",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "c053ce",
+          "player_name": "RJ Barrett",
+          "sport": "NBA",
+          "game": "Washington Wizards @ Toronto Raptors",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 45,
+      "discord_message_id": "1587878541901566003"
     }
   ],
   "version": "1.0"
