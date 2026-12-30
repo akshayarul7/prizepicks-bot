@@ -4682,8 +4682,8 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 3.0,
+          "status": "HIT",
           "edge_percent": 58.41
         },
         {
@@ -4694,7 +4694,7 @@
           "stat_type": "Assists",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 3.0,
           "status": "PENDING",
           "edge_percent": 57.93
         },
@@ -4706,8 +4706,8 @@
           "stat_type": "Assists",
           "line": 6.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 7.0,
+          "status": "MISS",
           "edge_percent": 57.92
         },
         {
@@ -4718,8 +4718,8 @@
           "stat_type": "Rebounds",
           "line": 6.5,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 3.0,
+          "status": "MISS",
           "edge_percent": 57.59
         },
         {
@@ -4730,7 +4730,7 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "OVER",
-          "actual_result": null,
+          "actual_result": 0.0,
           "status": "PENDING",
           "edge_percent": 57.45
         },
@@ -4742,7 +4742,7 @@
           "stat_type": "Assists",
           "line": 6.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 3.0,
           "status": "PENDING",
           "edge_percent": 57.45
         }
@@ -4770,8 +4770,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 3.0,
+          "status": "HIT",
           "edge_percent": 65.04
         },
         {
@@ -4782,7 +4782,7 @@
           "stat_type": "Assists",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 1.0,
           "status": "PENDING",
           "edge_percent": 61.7
         },
@@ -4794,8 +4794,8 @@
           "stat_type": "Rebounds",
           "line": 8.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 10.0,
+          "status": "MISS",
           "edge_percent": 58.71
         },
         {
@@ -4806,8 +4806,8 @@
           "stat_type": "Assists",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 6.0,
+          "status": "MISS",
           "edge_percent": 58.41
         },
         {
@@ -4818,7 +4818,7 @@
           "stat_type": "Assists",
           "line": 6.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 2.0,
           "status": "PENDING",
           "edge_percent": 57.45
         },
@@ -4830,7 +4830,7 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 1.0,
           "status": "PENDING",
           "edge_percent": 55.77
         }
@@ -4858,7 +4858,7 @@
           "stat_type": "Rebounds",
           "line": 6.0,
           "choice": "OVER",
-          "actual_result": null,
+          "actual_result": 0.0,
           "status": "PENDING",
           "edge_percent": 59.54
         },
@@ -4870,8 +4870,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 6.0,
+          "status": "MISS",
           "edge_percent": 58.3
         },
         {
@@ -4882,7 +4882,7 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
+          "actual_result": 0.0,
           "status": "PENDING",
           "edge_percent": 56.84
         },
@@ -4894,8 +4894,8 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 5.0,
+          "status": "MISS",
           "edge_percent": 56.26
         },
         {
@@ -4906,8 +4906,8 @@
           "stat_type": "Assists",
           "line": 7.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 8.0,
+          "status": "MISS",
           "edge_percent": 55.93
         },
         {
@@ -4918,7 +4918,7 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 0.0,
           "status": "PENDING",
           "edge_percent": 55.77
         }
