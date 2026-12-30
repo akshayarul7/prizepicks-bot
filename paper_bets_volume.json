@@ -4932,6 +4932,94 @@
       "slip_number": 56,
       "discord_message_id": "1587607767072641146",
       "discord_settled_notified": true
+    },
+    {
+      "id": "e0719dd6",
+      "date_placed": "2026-12-30 09:29:52 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-30. Avg win rate: 57.07%.",
+      "legs": [
+        {
+          "leg_id": "ade1c7",
+          "player_name": "Derrick White",
+          "sport": "NBA",
+          "game": "Boston Celtics @ Chicago Bulls",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "4bae4d",
+          "player_name": "Jaren Jackson Jr.",
+          "sport": "NBA",
+          "game": "New York Knicks @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "588ba6",
+          "player_name": "Kevin Durant",
+          "sport": "NBA",
+          "game": "Houston Rockets @ Golden State Warriors",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.39
+        },
+        {
+          "leg_id": "5305dc",
+          "player_name": "OG Anunoby",
+          "sport": "NBA",
+          "game": "New York Knicks @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.34
+        },
+        {
+          "leg_id": "d76b24",
+          "player_name": "Jaylen Brown",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.89
+        },
+        {
+          "leg_id": "28ae54",
+          "player_name": "Miles Bridges",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.85
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 57,
+      "discord_message_id": "1587885472267378789"
     }
   ],
   "version": "1.0"
