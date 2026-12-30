@@ -317,21 +317,21 @@ ae6e9a2f,2026-12-23 01:32:37 PM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10
 0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,4,Jaden McDaniels,Rebounds,6.0,UNDER,4.0,HIT,56.98,Minnesota Timberwolves @ Denver Nuggets
 0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,5,LaMelo Ball,Rebounds,5.0,UNDER,3.0,HIT,56.84,Minnesota Timberwolves @ Denver Nuggets
 0dffcdd2,2026-12-28 01:42:34 PM PT,accelerated_volume_3,flex_6,10.0,WON,15.0,5.0,6,Jamal Murray,Rebounds,4.0,OVER,4.0,PUSH,56.84,Minnesota Timberwolves @ Denver Nuggets
-74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Devin Vassell,Rebounds,4.0,UNDER,3.0,HIT,58.41,San Antonio Spurs @ Memphis Grizzlies
-74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Tyrese Maxey,Assists,5.0,UNDER,3.0,PENDING,57.93,Philadelphia 76ers @ Sacramento Kings
-74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Dyson Daniels,Assists,6.0,UNDER,7.0,MISS,57.92,Chicago Bulls @ Atlanta Hawks
-74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Cameron Boozer,Rebounds,6.5,OVER,3.0,MISS,57.59,San Antonio Spurs @ Memphis Grizzlies
-74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Danny Wolf,Rebounds,5.0,OVER,0.0,PENDING,57.45,Brooklyn Nets @ Portland Trail Blazers
-74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,LeBron James,Assists,6.0,UNDER,3.0,PENDING,57.45,Philadelphia 76ers @ Sacramento Kings
+74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Devin Vassell,Rebounds,4.0,UNDER,3.0,HIT,58.41,San Antonio Spurs @ Memphis Grizzlies
+74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,Tyrese Maxey,Assists,5.0,UNDER,9.0,MISS,57.93,Philadelphia 76ers @ Sacramento Kings
+74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Dyson Daniels,Assists,6.0,UNDER,7.0,MISS,57.92,Chicago Bulls @ Atlanta Hawks
+74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Cameron Boozer,Rebounds,6.5,OVER,3.0,MISS,57.59,San Antonio Spurs @ Memphis Grizzlies
+74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Danny Wolf,Rebounds,5.0,OVER,2.0,MISS,57.45,Brooklyn Nets @ Portland Trail Blazers
+74a16112,2026-12-29 09:04:42 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,LeBron James,Assists,6.0,UNDER,11.0,MISS,57.45,Philadelphia 76ers @ Sacramento Kings
 8f7bbde3,2026-12-29 09:57:13 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Ryan Kalkbrenner,Rebounds,5.0,UNDER,3.0,HIT,65.04,Orlando Magic @ Charlotte Hornets
-8f7bbde3,2026-12-29 09:57:13 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Domantas Sabonis,Assists,4.0,UNDER,1.0,PENDING,61.7,Philadelphia 76ers @ Sacramento Kings
+8f7bbde3,2026-12-29 09:57:13 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Domantas Sabonis,Assists,4.0,UNDER,2.0,HIT,61.7,Philadelphia 76ers @ Sacramento Kings
 8f7bbde3,2026-12-29 09:57:13 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Naz Reid,Rebounds,8.0,UNDER,10.0,MISS,58.71,Orlando Magic @ Charlotte Hornets
 8f7bbde3,2026-12-29 09:57:13 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Brandon Ingram,Assists,4.0,UNDER,6.0,MISS,58.41,Los Angeles Clippers @ Indiana Pacers
-8f7bbde3,2026-12-29 09:57:13 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Ja Morant,Assists,6.0,UNDER,2.0,PENDING,57.45,Brooklyn Nets @ Portland Trail Blazers
-8f7bbde3,2026-12-29 09:57:13 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Jake LaRavia,Rebounds,4.0,UNDER,1.0,PENDING,55.77,Houston Rockets @ Los Angeles Lakers
-93487eb5,2026-12-29 03:06:22 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Amen Thompson,Rebounds,6.0,OVER,0.0,PENDING,59.54,Houston Rockets @ Los Angeles Lakers
+8f7bbde3,2026-12-29 09:57:13 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Ja Morant,Assists,6.0,UNDER,7.0,MISS,57.45,Brooklyn Nets @ Portland Trail Blazers
+8f7bbde3,2026-12-29 09:57:13 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Jake LaRavia,Rebounds,4.0,UNDER,4.0,PENDING,55.77,Houston Rockets @ Los Angeles Lakers
+93487eb5,2026-12-29 03:06:22 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Amen Thompson,Rebounds,6.0,OVER,5.0,PENDING,59.54,Houston Rockets @ Los Angeles Lakers
 93487eb5,2026-12-29 03:06:22 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,Stephon Castle,Rebounds,5.0,UNDER,6.0,MISS,58.3,San Antonio Spurs @ Memphis Grizzlies
-93487eb5,2026-12-29 03:06:22 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Kevin Durant,Rebounds,4.0,OVER,0.0,PENDING,56.84,Houston Rockets @ Los Angeles Lakers
+93487eb5,2026-12-29 03:06:22 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Kevin Durant,Rebounds,4.0,OVER,3.0,PENDING,56.84,Houston Rockets @ Los Angeles Lakers
 93487eb5,2026-12-29 03:06:22 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Caleb Martin,Rebounds,4.0,UNDER,5.0,MISS,56.26,Miami Heat @ Dallas Mavericks
 93487eb5,2026-12-29 03:06:22 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Cam Spencer,Assists,7.0,UNDER,8.0,MISS,55.93,San Antonio Spurs @ Memphis Grizzlies
-93487eb5,2026-12-29 03:06:22 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Austin Reaves,Rebounds,4.0,UNDER,0.0,PENDING,55.77,Houston Rockets @ Los Angeles Lakers
+93487eb5,2026-12-29 03:06:22 PM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Austin Reaves,Rebounds,4.0,UNDER,2.0,PENDING,55.77,Houston Rockets @ Los Angeles Lakers
