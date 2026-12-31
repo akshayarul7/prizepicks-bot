@@ -3946,6 +3946,94 @@
       "slip_number": 45,
       "discord_message_id": "1587878541901566003",
       "discord_settled_notified": true
+    },
+    {
+      "id": "da978abc",
+      "date_placed": "2026-12-31 09:37:54 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 17:37:37. Avg win rate: 59.01%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "b753ee",
+          "player_name": "Dennis Schr\u00f6der",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 62.87
+        },
+        {
+          "leg_id": "5087ee",
+          "player_name": "Moussa Diabat\u00e9",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Points",
+          "line": 9.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.95
+        },
+        {
+          "leg_id": "1762ec",
+          "player_name": "Tobias Harris",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.3
+        },
+        {
+          "leg_id": "1c087b",
+          "player_name": "Marvin Bagley III",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.3
+        },
+        {
+          "leg_id": "087157",
+          "player_name": "Ousmane Dieng",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Atlanta Hawks",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.3
+        },
+        {
+          "leg_id": "88c8fc",
+          "player_name": "Jalen Suggs",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Indiana Pacers",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.35
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 46,
+      "discord_message_id": "1588249880944582757"
     }
   ],
   "version": "1.0"

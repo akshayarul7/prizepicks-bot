@@ -386,8 +386,8 @@
     "unique_550_count": 16
   },
   "2026-12-31": {
-    "scans_today": 7,
-    "last_scan_time_pt": "09:36 AM PT",
+    "scans_today": 8,
+    "last_scan_time_pt": "09:38 AM PT",
     "peak_575_count": 5,
     "unique_575_keys": [
       "Dennis Schr\u00f6der|Assists|5.0|UNDER",
@@ -408,6 +408,7 @@
       "Jalen Suggs|Rebounds|5.0|UNDER",
       "Jeremiah Fears|Assists|5.0|OVER",
       "Josh Hart|Rebounds|7.0|UNDER",
+      "Julian Champagnie|Rebounds|5.0|UNDER",
       "Kris Dunn|Points|7.0|UNDER",
       "LaMelo Ball|Rebounds|5.0|UNDER",
       "Marvin Bagley III|Rebounds|4.0|OVER",
@@ -423,6 +424,6 @@
       "Tristan da Silva|Rebounds|4.0|UNDER"
     ],
     "unique_575_count": 6,
-    "unique_550_count": 22
+    "unique_550_count": 23
   }
 }
