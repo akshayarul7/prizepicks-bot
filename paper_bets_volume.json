@@ -5074,7 +5074,7 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 1.0,
           "status": "PENDING",
           "edge_percent": 57.83
         },
@@ -5126,7 +5126,7 @@
           "stat_type": "Assists",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 1.0,
           "status": "PENDING",
           "edge_percent": 59.46
         },
@@ -5138,7 +5138,7 @@
           "stat_type": "Points",
           "line": 9.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 8.0,
           "status": "PENDING",
           "edge_percent": 58.95
         },
@@ -5197,6 +5197,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 59,
       "discord_message_id": "1588249531450138797"
+    },
+    {
+      "id": "c8993b92",
+      "date_placed": "2026-12-31 11:42:43 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #3 for 2026-12-31. Avg win rate: 58.08%.",
+      "legs": [
+        {
+          "leg_id": "c5c4ff",
+          "player_name": "Nate Ament",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Atlanta Hawks",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 65.49
+        },
+        {
+          "leg_id": "7a593b",
+          "player_name": "LaMelo Ball",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.3
+        },
+        {
+          "leg_id": "d77779",
+          "player_name": "Miles Bridges",
+          "sport": "NBA",
+          "game": "New York Knicks @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 6.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.51
+        },
+        {
+          "leg_id": "3aa4cb",
+          "player_name": "Ryan Dunn",
+          "sport": "NBA",
+          "game": "New York Knicks @ Phoenix Suns",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.39
+        },
+        {
+          "leg_id": "c9a5e1",
+          "player_name": "Trey Lyles",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.94
+        },
+        {
+          "leg_id": "93341b",
+          "player_name": "Kris Dunn",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Minnesota Timberwolves",
+          "stat_type": "Points",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.87
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 60,
+      "discord_message_id": "1588281287393673310"
     }
   ],
   "version": "1.0"

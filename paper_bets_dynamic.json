@@ -870,7 +870,7 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 1.0,
           "status": "PENDING",
           "edge_percent": 59.96
         },
@@ -882,7 +882,7 @@
           "stat_type": "Points",
           "line": 9.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 8.0,
           "status": "PENDING",
           "edge_percent": 59.95
         },
@@ -894,7 +894,7 @@
           "stat_type": "Assists",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 1.0,
           "status": "PENDING",
           "edge_percent": 59.46
         },
@@ -906,7 +906,7 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
+          "actual_result": 1.0,
           "status": "PENDING",
           "edge_percent": 58.3
         },
