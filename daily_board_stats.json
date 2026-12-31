@@ -386,12 +386,14 @@
     "unique_550_count": 16
   },
   "2026-12-31": {
-    "scans_today": 1,
-    "last_scan_time_pt": "09:03 AM PT",
-    "peak_575_count": 4,
+    "scans_today": 7,
+    "last_scan_time_pt": "09:36 AM PT",
+    "peak_575_count": 5,
     "unique_575_keys": [
+      "Dennis Schr\u00f6der|Assists|5.0|UNDER",
       "Jeremiah Fears|Assists|5.0|OVER",
       "Marvin Bagley III|Rebounds|4.0|OVER",
+      "Moussa Diabat\u00e9|Points|9.0|UNDER",
       "Ousmane Dieng|Assists|4.0|UNDER",
       "Tobias Harris|Rebounds|5.0|UNDER"
     ],
@@ -411,6 +413,7 @@
       "Marvin Bagley III|Rebounds|4.0|OVER",
       "Mikel Brown Jr.|Assists|4.0|OVER",
       "Miles Bridges|Rebounds|6.0|OVER",
+      "Moussa Diabat\u00e9|Points|9.0|UNDER",
       "Ousmane Dieng|Assists|4.0|UNDER",
       "Peyton Watson|Rebounds|4.0|UNDER",
       "Ryan Dunn|Rebounds|5.0|UNDER",
@@ -419,7 +422,7 @@
       "Trey Lyles|Rebounds|5.0|OVER",
       "Tristan da Silva|Rebounds|4.0|UNDER"
     ],
-    "unique_575_count": 4,
-    "unique_550_count": 21
+    "unique_575_count": 6,
+    "unique_550_count": 22
   }
 }

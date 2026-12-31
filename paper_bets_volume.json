@@ -5109,6 +5109,94 @@
       "payout_multiplier": 0.0,
       "slip_number": 58,
       "discord_message_id": "1588241192292974694"
+    },
+    {
+      "id": "7bf7ae80",
+      "date_placed": "2026-12-31 09:36:32 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #2 for 2026-12-31. Avg win rate: 57.50%.",
+      "legs": [
+        {
+          "leg_id": "b17a39",
+          "player_name": "Dennis Schr\u00f6der",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.46
+        },
+        {
+          "leg_id": "4c5845",
+          "player_name": "Moussa Diabat\u00e9",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Points",
+          "line": 9.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.95
+        },
+        {
+          "leg_id": "f3f109",
+          "player_name": "Ivica Zubac",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Indiana Pacers",
+          "stat_type": "Pts+Rebs",
+          "line": 23.5,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.06
+        },
+        {
+          "leg_id": "34a50f",
+          "player_name": "Peyton Watson",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ Cleveland Cavaliers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.89
+        },
+        {
+          "leg_id": "25ed20",
+          "player_name": "Shai Gilgeous-Alexander",
+          "sport": "NBA",
+          "game": "Miami Heat @ Oklahoma City Thunder",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.39
+        },
+        {
+          "leg_id": "cdca96",
+          "player_name": "Aaron Nesmith",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Indiana Pacers",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.26
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 59,
+      "discord_message_id": "1588249531450138797"
     }
   ],
   "version": "1.0"
