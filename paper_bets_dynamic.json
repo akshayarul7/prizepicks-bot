@@ -781,8 +781,8 @@
           "stat_type": "Assists",
           "line": 5.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 5.0,
+          "status": "PUSH",
           "edge_percent": 60.14
         },
         {
@@ -793,8 +793,8 @@
           "stat_type": "Rebounds",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 5.0,
+          "status": "HIT",
           "edge_percent": 59.56
         },
         {
@@ -805,8 +805,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 5.0,
+          "status": "PUSH",
           "edge_percent": 58.89
         },
         {
@@ -817,8 +817,8 @@
           "stat_type": "Assists",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 2.0,
+          "status": "HIT",
           "edge_percent": 58.89
         },
         {
@@ -829,8 +829,8 @@
           "stat_type": "Assists",
           "line": 4.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 2.0,
+          "status": "MISS",
           "edge_percent": 58.41
         },
         {
@@ -841,17 +841,18 @@
           "stat_type": "Assists",
           "line": 5.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 2.0,
+          "status": "HIT",
           "edge_percent": 58.41
         }
       ],
-      "status": "PENDING",
-      "return_payout": 0.0,
-      "net_profit": 0.0,
-      "payout_multiplier": 0.0,
+      "status": "WON",
+      "return_payout": 15.0,
+      "net_profit": 5.0,
+      "payout_multiplier": 1.5,
       "slip_number": 11,
-      "discord_message_id": "1587883567629992006"
+      "discord_message_id": "1587883567629992006",
+      "discord_settled_notified": true
     }
   ],
   "version": "1.0"

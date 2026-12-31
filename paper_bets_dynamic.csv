@@ -49,9 +49,9 @@ e9242cc4,2026-12-26 09:05:04 AM PT,dynamic_575_v1,flex_6,10.0,LOST,0.0,-10.0,6,J
 622af161,2026-12-29 09:04:47 AM PT,dynamic_575_v1,flex_6,10.0,WON,20.0,10.0,4,Santi Aldama,Rebounds,5.0,UNDER,5.0,PUSH,58.89,Miami Heat @ Dallas Mavericks
 622af161,2026-12-29 09:04:47 AM PT,dynamic_575_v1,flex_6,10.0,WON,20.0,10.0,5,Luguentz Dort,Rebounds,4.0,UNDER,3.0,HIT,58.89,Chicago Bulls @ Atlanta Hawks
 622af161,2026-12-29 09:04:47 AM PT,dynamic_575_v1,flex_6,10.0,WON,20.0,10.0,6,Kingston Flemings,Assists,6.0,UNDER,5.0,HIT,58.59,Chicago Bulls @ Atlanta Hawks
-6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,1,Josh Hart,Assists,5.0,OVER,,PENDING,60.14,New York Knicks @ Utah Jazz
-6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,2,Gui Santos,Rebounds,4.0,OVER,,PENDING,59.56,Houston Rockets @ Golden State Warriors
-6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,3,Ryan Dunn,Rebounds,5.0,UNDER,,PENDING,58.89,Philadelphia 76ers @ Phoenix Suns
-6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,4,Yaxel Lendeborg,Assists,5.0,UNDER,,PENDING,58.89,Houston Rockets @ Golden State Warriors
-6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,5,VJ Edgecombe,Assists,4.0,OVER,,PENDING,58.41,Philadelphia 76ers @ Phoenix Suns
-6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,6,Derrick White,Assists,5.0,UNDER,,PENDING,58.41,Boston Celtics @ Chicago Bulls
+6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,WON,15.0,5.0,1,Josh Hart,Assists,5.0,OVER,5.0,PUSH,60.14,New York Knicks @ Utah Jazz
+6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,WON,15.0,5.0,2,Gui Santos,Rebounds,4.0,OVER,5.0,HIT,59.56,Houston Rockets @ Golden State Warriors
+6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,WON,15.0,5.0,3,Ryan Dunn,Rebounds,5.0,UNDER,5.0,PUSH,58.89,Philadelphia 76ers @ Phoenix Suns
+6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,WON,15.0,5.0,4,Yaxel Lendeborg,Assists,5.0,UNDER,2.0,HIT,58.89,Houston Rockets @ Golden State Warriors
+6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,WON,15.0,5.0,5,VJ Edgecombe,Assists,4.0,OVER,2.0,MISS,58.41,Philadelphia 76ers @ Phoenix Suns
+6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,WON,15.0,5.0,6,Derrick White,Assists,5.0,UNDER,2.0,HIT,58.41,Boston Celtics @ Chicago Bulls
