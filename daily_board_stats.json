@@ -384,5 +384,42 @@
     ],
     "unique_575_count": 6,
     "unique_550_count": 16
+  },
+  "2026-12-31": {
+    "scans_today": 1,
+    "last_scan_time_pt": "09:03 AM PT",
+    "peak_575_count": 4,
+    "unique_575_keys": [
+      "Jeremiah Fears|Assists|5.0|OVER",
+      "Marvin Bagley III|Rebounds|4.0|OVER",
+      "Ousmane Dieng|Assists|4.0|UNDER",
+      "Tobias Harris|Rebounds|5.0|UNDER"
+    ],
+    "peak_550_count": 21,
+    "unique_550_keys": [
+      "Aaron Nesmith|Rebounds|4.0|UNDER",
+      "Dennis Schr\u00f6der|Assists|5.0|UNDER",
+      "Donovan Mitchell|Rebounds|4.0|OVER",
+      "Ivica Zubac|Pts+Rebs|23.5|UNDER",
+      "Jake LaRavia|Rebounds|4.0|UNDER",
+      "Jalen Brunson|Assists|6.0|OVER",
+      "Jalen Suggs|Rebounds|5.0|UNDER",
+      "Jeremiah Fears|Assists|5.0|OVER",
+      "Josh Hart|Rebounds|7.0|UNDER",
+      "Kris Dunn|Points|7.0|UNDER",
+      "LaMelo Ball|Rebounds|5.0|UNDER",
+      "Marvin Bagley III|Rebounds|4.0|OVER",
+      "Mikel Brown Jr.|Assists|4.0|OVER",
+      "Miles Bridges|Rebounds|6.0|OVER",
+      "Ousmane Dieng|Assists|4.0|UNDER",
+      "Peyton Watson|Rebounds|4.0|UNDER",
+      "Ryan Dunn|Rebounds|5.0|UNDER",
+      "Shai Gilgeous-Alexander|Rebounds|4.0|UNDER",
+      "Tobias Harris|Rebounds|5.0|UNDER",
+      "Trey Lyles|Rebounds|5.0|OVER",
+      "Tristan da Silva|Rebounds|4.0|UNDER"
+    ],
+    "unique_575_count": 4,
+    "unique_550_count": 21
   }
 }

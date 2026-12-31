@@ -5021,6 +5021,94 @@
       "slip_number": 57,
       "discord_message_id": "1587885472267378789",
       "discord_settled_notified": true
+    },
+    {
+      "id": "b2f96668",
+      "date_placed": "2026-12-31 09:03:22 AM PT",
+      "strategy": "accelerated_volume_3",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Accelerated Slip #1 for 2026-12-31. Avg win rate: 57.96%.",
+      "legs": [
+        {
+          "leg_id": "b2e7a5",
+          "player_name": "Ousmane Dieng",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks @ Atlanta Hawks",
+          "stat_type": "Assists",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.97
+        },
+        {
+          "leg_id": "bc1072",
+          "player_name": "Marvin Bagley III",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.41
+        },
+        {
+          "leg_id": "80155d",
+          "player_name": "Jeremiah Fears",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ New Orleans Pelicans",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.92
+        },
+        {
+          "leg_id": "41e749",
+          "player_name": "Tobias Harris",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.83
+        },
+        {
+          "leg_id": "417afa",
+          "player_name": "Jalen Suggs",
+          "sport": "NBA",
+          "game": "Orlando Magic @ Indiana Pacers",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.35
+        },
+        {
+          "leg_id": "cc6504",
+          "player_name": "Jake LaRavia",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ New Orleans Pelicans",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.29
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 58,
+      "discord_message_id": "1588241192292974694"
     }
   ],
   "version": "1.0"
