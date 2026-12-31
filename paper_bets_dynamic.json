@@ -853,6 +853,94 @@
       "slip_number": 11,
       "discord_message_id": "1587883567629992006",
       "discord_settled_notified": true
+    },
+    {
+      "id": "0a1d4f80",
+      "date_placed": "2026-12-31 09:58:21 AM PT",
+      "strategy": "dynamic_575_v1",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Dynamic 57.5%+ (flex_6, 6 legs) placed at 09:58:21. Avg win rate: 58.98%.",
+      "legs": [
+        {
+          "leg_id": "a29551",
+          "player_name": "Julian Champagnie",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.96
+        },
+        {
+          "leg_id": "e274c2",
+          "player_name": "Moussa Diabat\u00e9",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Points",
+          "line": 9.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.95
+        },
+        {
+          "leg_id": "5bc6cf",
+          "player_name": "Dennis Schr\u00f6der",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Assists",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.46
+        },
+        {
+          "leg_id": "a8bfae",
+          "player_name": "Tobias Harris",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Charlotte Hornets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.3
+        },
+        {
+          "leg_id": "c9cd87",
+          "player_name": "Marvin Bagley III",
+          "sport": "NBA",
+          "game": "Denver Nuggets @ Minnesota Timberwolves",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 58.3
+        },
+        {
+          "leg_id": "a7766e",
+          "player_name": "Jake LaRavia",
+          "sport": "NBA",
+          "game": "Los Angeles Lakers @ New Orleans Pelicans",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 57.93
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 12,
+      "discord_message_id": "1588255031080124618"
     }
   ],
   "version": "1.0"
