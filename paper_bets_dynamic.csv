@@ -55,9 +55,9 @@ e9242cc4,2026-12-26 09:05:04 AM PT,dynamic_575_v1,flex_6,10.0,LOST,0.0,-10.0,6,J
 6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,WON,15.0,5.0,4,Yaxel Lendeborg,Assists,5.0,UNDER,2.0,HIT,58.89,Houston Rockets @ Golden State Warriors
 6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,WON,15.0,5.0,5,VJ Edgecombe,Assists,4.0,OVER,2.0,MISS,58.41,Philadelphia 76ers @ Phoenix Suns
 6dfcec93,2026-12-30 09:22:18 AM PT,dynamic_575_v1,flex_6,10.0,WON,15.0,5.0,6,Derrick White,Assists,5.0,UNDER,2.0,HIT,58.41,Boston Celtics @ Chicago Bulls
-0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,1,Julian Champagnie,Rebounds,5.0,UNDER,2.0,HIT,59.96,San Antonio Spurs @ Charlotte Hornets
-0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,2,Moussa Diabaté,Points,9.0,UNDER,8.0,HIT,59.95,San Antonio Spurs @ Charlotte Hornets
-0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,3,Dennis Schröder,Assists,5.0,UNDER,3.0,HIT,59.46,San Antonio Spurs @ Charlotte Hornets
-0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,4,Tobias Harris,Rebounds,5.0,UNDER,4.0,HIT,58.3,San Antonio Spurs @ Charlotte Hornets
-0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,5,Marvin Bagley III,Rebounds,4.0,OVER,6.0,HIT,58.3,Denver Nuggets @ Minnesota Timberwolves
-0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,PENDING,0.0,0.0,6,Jake LaRavia,Rebounds,4.0,UNDER,,PENDING,57.93,Los Angeles Lakers @ New Orleans Pelicans
+0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,WON,100.0,90.0,1,Julian Champagnie,Rebounds,5.0,UNDER,2.0,HIT,59.96,San Antonio Spurs @ Charlotte Hornets
+0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,WON,100.0,90.0,2,Moussa Diabaté,Points,9.0,UNDER,8.0,HIT,59.95,San Antonio Spurs @ Charlotte Hornets
+0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,WON,100.0,90.0,3,Dennis Schröder,Assists,5.0,UNDER,3.0,HIT,59.46,San Antonio Spurs @ Charlotte Hornets
+0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,WON,100.0,90.0,4,Tobias Harris,Rebounds,5.0,UNDER,4.0,HIT,58.3,San Antonio Spurs @ Charlotte Hornets
+0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,WON,100.0,90.0,5,Marvin Bagley III,Rebounds,4.0,OVER,6.0,HIT,58.3,Denver Nuggets @ Minnesota Timberwolves
+0a1d4f80,2026-12-31 09:58:21 AM PT,dynamic_575_v1,flex_6,10.0,WON,100.0,90.0,6,Jake LaRavia,Rebounds,4.0,UNDER,4.0,PUSH,57.93,Los Angeles Lakers @ New Orleans Pelicans
