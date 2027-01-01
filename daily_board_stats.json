@@ -429,20 +429,23 @@
     "unique_550_count": 23
   },
   "2027-01-01": {
-    "scans_today": 22,
-    "last_scan_time_pt": "11:11 AM PT",
+    "scans_today": 43,
+    "last_scan_time_pt": "01:44 PM PT",
     "peak_575_count": 3,
     "unique_575_keys": [
+      "Alex Sarr|Rebounds|7.0|UNDER",
       "Brandon Ingram|Rebounds|4.0|OVER",
       "Paul George|Rebounds|5.0|OVER",
       "Victor Wembanyama|3-PT Made|2.0|UNDER",
       "Zaccharie Risacher|Rebounds|5.0|UNDER"
     ],
-    "peak_550_count": 7,
+    "peak_550_count": 8,
     "unique_550_keys": [
       "Alex Sarr|Rebounds|7.0|UNDER",
       "Amen Thompson|Rebounds|7.0|UNDER",
       "Brandon Ingram|Rebounds|4.0|OVER",
+      "Brandon Ingram|Rebounds|4.5|UNDER",
+      "Brice Sensabaugh|Rebounds|4.0|UNDER",
       "Derrick White|Assists|5.5|OVER",
       "Derrick White|Rebounds|4.0|OVER",
       "Ja'Kobe Walter|Rebounds|4.0|UNDER",
@@ -452,7 +455,7 @@
       "Victor Wembanyama|3-PT Made|2.0|UNDER",
       "Zaccharie Risacher|Rebounds|5.0|UNDER"
     ],
-    "unique_575_count": 4,
-    "unique_550_count": 11
+    "unique_575_count": 5,
+    "unique_550_count": 13
   }
 }
