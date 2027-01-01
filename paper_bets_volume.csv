@@ -353,9 +353,9 @@ b2f96668,2026-12-31 09:03:22 AM PT,accelerated_volume_3,flex_6,10.0,LOST,4.0,-6.
 7bf7ae80,2026-12-31 09:36:32 AM PT,accelerated_volume_3,flex_6,10.0,WON,100.0,90.0,4,Peyton Watson,Rebounds,4.0,UNDER,4.0,PUSH,56.89,Los Angeles Clippers @ Cleveland Cavaliers
 7bf7ae80,2026-12-31 09:36:32 AM PT,accelerated_volume_3,flex_6,10.0,WON,100.0,90.0,5,Shai Gilgeous-Alexander,Rebounds,4.0,UNDER,2.0,HIT,56.39,Miami Heat @ Oklahoma City Thunder
 7bf7ae80,2026-12-31 09:36:32 AM PT,accelerated_volume_3,flex_6,10.0,WON,100.0,90.0,6,Aaron Nesmith,Rebounds,4.0,UNDER,1.0,HIT,56.26,Orlando Magic @ Indiana Pacers
-c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,1,Nate Ament,Rebounds,4.0,UNDER,3.0,HIT,65.49,Milwaukee Bucks @ Atlanta Hawks
-c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,2,LaMelo Ball,Rebounds,5.0,UNDER,3.0,HIT,58.3,Denver Nuggets @ Minnesota Timberwolves
-c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,3,Miles Bridges,Rebounds,6.0,OVER,1.0,PENDING,56.51,New York Knicks @ Phoenix Suns
-c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,4,Ryan Dunn,Rebounds,5.0,UNDER,3.0,PENDING,56.39,New York Knicks @ Phoenix Suns
-c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,5,Trey Lyles,Rebounds,5.0,OVER,3.0,MISS,55.94,Denver Nuggets @ Minnesota Timberwolves
-c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,PENDING,0.0,0.0,6,Kris Dunn,Points,7.0,UNDER,4.0,HIT,55.87,Denver Nuggets @ Minnesota Timberwolves
+c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,1,Nate Ament,Rebounds,4.0,UNDER,3.0,HIT,65.49,Milwaukee Bucks @ Atlanta Hawks
+c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,2,LaMelo Ball,Rebounds,5.0,UNDER,3.0,HIT,58.3,Denver Nuggets @ Minnesota Timberwolves
+c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,3,Miles Bridges,Rebounds,6.0,OVER,5.0,MISS,56.51,New York Knicks @ Phoenix Suns
+c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,4,Ryan Dunn,Rebounds,5.0,UNDER,6.0,MISS,56.39,New York Knicks @ Phoenix Suns
+c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,5,Trey Lyles,Rebounds,5.0,OVER,3.0,MISS,55.94,Denver Nuggets @ Minnesota Timberwolves
+c8993b92,2026-12-31 11:42:43 AM PT,accelerated_volume_3,flex_6,10.0,LOST,0.0,-10.0,6,Kris Dunn,Points,7.0,UNDER,4.0,HIT,55.87,Denver Nuggets @ Minnesota Timberwolves
