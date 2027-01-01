@@ -4035,6 +4035,94 @@
       "slip_number": 46,
       "discord_message_id": "1588249880944582757",
       "discord_settled_notified": true
+    },
+    {
+      "id": "20c6839f",
+      "date_placed": "2027-01-01 11:11:39 AM PT",
+      "strategy": "automated_ev_bot",
+      "slip_type": "flex_6",
+      "stake": 10.0,
+      "notes": "Auto-placed at 19:11:27. Avg win rate: 58.58%. Threshold: 58.5%.",
+      "legs": [
+        {
+          "leg_id": "deea14",
+          "player_name": "Victor Wembanyama",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Washington Wizards",
+          "stat_type": "3-PT Made",
+          "line": 2.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 62.84
+        },
+        {
+          "leg_id": "874124",
+          "player_name": "Zaccharie Risacher",
+          "sport": "NBA",
+          "game": "Dallas Mavericks @ Houston Rockets",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 60.53
+        },
+        {
+          "leg_id": "4f54d3",
+          "player_name": "Paul George",
+          "sport": "NBA",
+          "game": "Boston Celtics @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 5.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 59.56
+        },
+        {
+          "leg_id": "7530f0",
+          "player_name": "Alex Sarr",
+          "sport": "NBA",
+          "game": "San Antonio Spurs @ Washington Wizards",
+          "stat_type": "Rebounds",
+          "line": 7.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.41
+        },
+        {
+          "leg_id": "e9f99b",
+          "player_name": "Derrick White",
+          "sport": "NBA",
+          "game": "Boston Celtics @ Utah Jazz",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "OVER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 56.39
+        },
+        {
+          "leg_id": "bd7af0",
+          "player_name": "Ja'Kobe Walter",
+          "sport": "NBA",
+          "game": "Los Angeles Clippers @ Toronto Raptors",
+          "stat_type": "Rebounds",
+          "line": 4.0,
+          "choice": "UNDER",
+          "actual_result": null,
+          "status": "PENDING",
+          "edge_percent": 55.77
+        }
+      ],
+      "status": "PENDING",
+      "return_payout": 0.0,
+      "net_profit": 0.0,
+      "payout_multiplier": 0.0,
+      "slip_number": 47,
+      "discord_message_id": "1588635862311378984"
     }
   ],
   "version": "1.0"
