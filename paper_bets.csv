@@ -275,9 +275,9 @@ da978abc,2026-12-31 09:37:54 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,3,
 da978abc,2026-12-31 09:37:54 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,4,Marvin Bagley III,Rebounds,4.0,OVER,6.0,HIT,58.3,Denver Nuggets @ Minnesota Timberwolves
 da978abc,2026-12-31 09:37:54 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,5,Ousmane Dieng,Assists,4.0,UNDER,8.0,MISS,58.3,Milwaukee Bucks @ Atlanta Hawks
 da978abc,2026-12-31 09:37:54 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,6,Jalen Suggs,Rebounds,5.0,UNDER,4.0,HIT,57.35,Orlando Magic @ Indiana Pacers
-20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,1,Victor Wembanyama,3-PT Made,2.0,UNDER,,PENDING,62.84,San Antonio Spurs @ Washington Wizards
-20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,2,Zaccharie Risacher,Rebounds,5.0,UNDER,,PENDING,60.53,Dallas Mavericks @ Houston Rockets
-20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,3,Paul George,Rebounds,5.0,OVER,,PENDING,59.56,Boston Celtics @ Utah Jazz
-20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,4,Alex Sarr,Rebounds,7.0,UNDER,,PENDING,56.41,San Antonio Spurs @ Washington Wizards
-20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,5,Derrick White,Rebounds,4.0,OVER,,PENDING,56.39,Boston Celtics @ Utah Jazz
-20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,PENDING,0.0,0.0,6,Ja'Kobe Walter,Rebounds,4.0,UNDER,,PENDING,55.77,Los Angeles Clippers @ Toronto Raptors
+20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,1,Victor Wembanyama,3-PT Made,2.0,UNDER,1.0,HIT,62.84,San Antonio Spurs @ Washington Wizards
+20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,2,Zaccharie Risacher,Rebounds,5.0,UNDER,7.0,MISS,60.53,Dallas Mavericks @ Houston Rockets
+20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,3,Paul George,Rebounds,5.0,OVER,8.0,HIT,59.56,Boston Celtics @ Utah Jazz
+20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,4,Alex Sarr,Rebounds,7.0,UNDER,4.0,HIT,56.41,San Antonio Spurs @ Washington Wizards
+20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,5,Derrick White,Rebounds,4.0,OVER,9.0,HIT,56.39,Boston Celtics @ Utah Jazz
+20c6839f,2027-01-01 11:11:39 AM PT,automated_ev_bot,flex_6,10.0,WON,20.0,10.0,6,Ja'Kobe Walter,Rebounds,4.0,UNDER,4.0,PUSH,55.77,Los Angeles Clippers @ Toronto Raptors

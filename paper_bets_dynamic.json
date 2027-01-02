@@ -959,8 +959,8 @@
           "stat_type": "3-PT Made",
           "line": 2.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 1.0,
+          "status": "HIT",
           "edge_percent": 62.41
         },
         {
@@ -971,8 +971,8 @@
           "stat_type": "Rebounds",
           "line": 5.0,
           "choice": "OVER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 8.0,
+          "status": "HIT",
           "edge_percent": 60.14
         },
         {
@@ -983,17 +983,18 @@
           "stat_type": "Rebounds",
           "line": 7.0,
           "choice": "UNDER",
-          "actual_result": null,
-          "status": "PENDING",
+          "actual_result": 4.0,
+          "status": "HIT",
           "edge_percent": 58.08
         }
       ],
-      "status": "PENDING",
-      "return_payout": 0.0,
-      "net_profit": 0.0,
-      "payout_multiplier": 0.0,
+      "status": "WON",
+      "return_payout": 60.0,
+      "net_profit": 50.0,
+      "payout_multiplier": 6.0,
       "slip_number": 13,
-      "discord_message_id": "1588674196865548570"
+      "discord_message_id": "1588674196865548570",
+      "discord_settled_notified": true
     }
   ],
   "version": "1.0"
